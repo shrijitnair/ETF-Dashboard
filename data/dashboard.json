@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-11-28T21:25:30.919210Z",
+  "built_at": "2026-11-29T02:26:31.738715Z",
   "snapshot": {
-    "built_at": "2026-11-28T21:25:30.919210Z",
+    "built_at": "2026-11-29T02:26:31.738715Z",
     "tabs": [
       {
         "id": "us-etfs",
@@ -11679,7 +11679,7 @@
     ]
   },
   "history": {
-    "built_at": "2026-11-28T21:25:30.919210Z",
+    "built_at": "2026-11-29T02:26:31.738715Z",
     "series": {
       "sifs:SIF-9": {
         "item_id": "sifs:SIF-9",
@@ -1797960,7 +1797960,7 @@
     }
   },
   "meta": {
-    "built_at": "2026-11-28T21:25:30.919210Z",
+    "built_at": "2026-11-29T02:26:31.738715Z",
     "return_basis": "inr_adjusted",
     "return_basis_label": "INR-adjusted",
     "period_basis": "yahoo_style_calendar",
