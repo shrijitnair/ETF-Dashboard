@@ -1,5 +1,5 @@
 {
-  "refresh_key": "2026-12-04-pm",
+  "refresh_key": "2026-12-05-am",
   "attempted_codes": [
     "118275",
     "118424",
@@ -240453,10 +240453,6 @@
       "fund_house": "SBI Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-04",
-          "close": 82.4662
-        },
         {
           "date": "2020-11-05",
           "close": 83.2557
@@ -507858,10 +507854,6 @@
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
         {
-          "date": "2020-11-04",
-          "close": 41.068
-        },
-        {
           "date": "2020-11-05",
           "close": 41.687
         },
@@ -513854,10 +513846,6 @@
       "fund_house": "Tata Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-04",
-          "close": 11.3592
-        },
         {
           "date": "2020-11-05",
           "close": 11.5146
