@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-05T13:44:39.596061Z",
+  "built_at": "2026-12-05T21:34:01.445740Z",
   "return_basis": "inr_adjusted",
   "return_basis_label": "INR-adjusted",
   "period_basis": "yahoo_style_calendar",
@@ -174,47 +174,37 @@
   ],
   "failures": [
     {
-      "source_ticker": "149104",
+      "source_ticker": "148990",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "152584",
+      "source_ticker": "148404",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "151895",
+      "source_ticker": "122639",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "120403",
+      "source_ticker": "129046",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "119071",
+      "source_ticker": "150571",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "119620",
+      "source_ticker": "152107",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "125307",
-      "stage": "mfapi",
-      "error": "The read operation timed out"
-    },
-    {
-      "source_ticker": "119589",
-      "stage": "mfapi",
-      "error": "The read operation timed out"
-    },
-    {
-      "source_ticker": "125354",
+      "source_ticker": "146196",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
