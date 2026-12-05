@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-04T23:26:26.379326Z",
+  "built_at": "2026-12-05T04:37:40.028890Z",
   "return_basis": "inr_adjusted",
   "return_basis_label": "INR-adjusted",
   "period_basis": "yahoo_style_calendar",
@@ -172,36 +172,5 @@
       ]
     }
   ],
-  "failures": [
-    {
-      "source_ticker": "152002",
-      "stage": "mfapi",
-      "error": "The read operation timed out"
-    },
-    {
-      "source_ticker": "119716",
-      "stage": "mfapi",
-      "error": "The read operation timed out"
-    },
-    {
-      "source_ticker": "151036",
-      "stage": "mfapi",
-      "error": "The read operation timed out"
-    },
-    {
-      "source_ticker": "130503",
-      "stage": "mfapi",
-      "error": "The read operation timed out"
-    },
-    {
-      "source_ticker": "145206",
-      "stage": "mfapi",
-      "error": "The read operation timed out"
-    },
-    {
-      "source_ticker": "153912",
-      "stage": "mfapi",
-      "error": "The read operation timed out"
-    }
-  ]
+  "failures": []
 }
