@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-05T21:34:01.445740Z",
+  "built_at": "2026-12-06T02:43:15.663548Z",
   "tabs": [
     {
       "id": "us-etfs",
@@ -6182,7 +6182,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-02"
             },
             {
@@ -6790,7 +6790,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-03"
             },
             {
@@ -6866,7 +6866,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-03"
             },
             {
@@ -7170,7 +7170,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-03"
             },
             {
@@ -7360,7 +7360,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-03"
             },
             {
@@ -9258,7 +9258,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-03"
             },
             {
@@ -9638,7 +9638,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-03"
             },
             {
@@ -9942,7 +9942,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-03"
             },
             {
@@ -10094,7 +10094,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-03"
             },
             {
