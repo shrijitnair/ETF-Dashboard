@@ -1,5 +1,5 @@
 {
-  "refresh_key": "2026-12-10-am",
+  "refresh_key": "2026-12-10-pm",
   "attempted_codes": [
     "118275",
     "118424",
@@ -5343,6 +5343,10 @@
         {
           "date": "2026-12-09",
           "close": 18.7007
+        },
+        {
+          "date": "2026-12-10",
+          "close": 18.5657
         }
       ]
     },
@@ -9628,6 +9632,10 @@
         {
           "date": "2026-12-09",
           "close": 20.334
+        },
+        {
+          "date": "2026-12-10",
+          "close": 20.199
         }
       ]
     },
@@ -9638,10 +9646,6 @@
       "fund_house": "Bandhan Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 99.88
-        },
         {
           "date": "2020-11-11",
           "close": 100.91
@@ -15665,6 +15669,10 @@
         {
           "date": "2026-12-09",
           "close": 246.834
+        },
+        {
+          "date": "2026-12-10",
+          "close": 245.194
         }
       ]
     },
@@ -18698,6 +18706,10 @@
         {
           "date": "2026-12-09",
           "close": 17.3
+        },
+        {
+          "date": "2026-12-10",
+          "close": 17.2
         }
       ]
     },
@@ -18708,10 +18720,6 @@
       "fund_house": "quant Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 32.8113
-        },
         {
           "date": "2020-11-11",
           "close": 32.8684
@@ -24695,6 +24703,10 @@
         {
           "date": "2026-12-09",
           "close": 120.5141
+        },
+        {
+          "date": "2026-12-10",
+          "close": 119.7243
         }
       ]
     },
@@ -24705,10 +24717,6 @@
       "fund_house": "Kotak Mahindra Mutual Fund",
       "scheme_category": "Equity Schemes - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 41.226
-        },
         {
           "date": "2020-11-11",
           "close": 41.554
@@ -30692,6 +30700,10 @@
         {
           "date": "2026-12-09",
           "close": 102.387
+        },
+        {
+          "date": "2026-12-10",
+          "close": 101.865
         }
       ]
     },
@@ -30702,10 +30714,6 @@
       "fund_house": "PGIM India Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 18.08
-        },
         {
           "date": "2020-11-11",
           "close": 18.1
@@ -36689,6 +36697,10 @@
         {
           "date": "2026-12-09",
           "close": 47.17
+        },
+        {
+          "date": "2026-12-10",
+          "close": 46.89
         }
       ]
     },
@@ -36699,10 +36711,6 @@
       "fund_house": "HSBC Mutual Fund",
       "scheme_category": "Equity Schemes - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 97.4148
-        },
         {
           "date": "2020-11-11",
           "close": 98.0633
@@ -42686,6 +42694,10 @@
         {
           "date": "2026-12-09",
           "close": 274.413
+        },
+        {
+          "date": "2026-12-10",
+          "close": 272.4836
         }
       ]
     },
@@ -42696,10 +42708,6 @@
       "fund_house": "JM Financial Mutual Fund",
       "scheme_category": "Equity Schemes - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 36.7965
-        },
         {
           "date": "2020-11-11",
           "close": 36.9404
@@ -48683,6 +48691,10 @@
         {
           "date": "2026-12-09",
           "close": 121.0177
+        },
+        {
+          "date": "2026-12-10",
+          "close": 120.218
         }
       ]
     },
@@ -50016,6 +50028,10 @@
         {
           "date": "2026-12-09",
           "close": 11.0583
+        },
+        {
+          "date": "2026-12-10",
+          "close": 10.9738
         }
       ]
     },
@@ -54761,6 +54777,10 @@
         {
           "date": "2026-12-09",
           "close": 22.56
+        },
+        {
+          "date": "2026-12-10",
+          "close": 22.36
         }
       ]
     },
@@ -55702,6 +55722,10 @@
         {
           "date": "2026-12-09",
           "close": 11.593
+        },
+        {
+          "date": "2026-12-10",
+          "close": 11.507
         }
       ]
     },
@@ -59427,6 +59451,10 @@
         {
           "date": "2026-12-09",
           "close": 18.252
+        },
+        {
+          "date": "2026-12-10",
+          "close": 18.115
         }
       ]
     },
@@ -59437,10 +59465,6 @@
       "fund_house": "Tata Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 12.1028
-        },
         {
           "date": "2020-11-11",
           "close": 12.1611
@@ -65424,6 +65448,10 @@
         {
           "date": "2026-12-09",
           "close": 27.4101
+        },
+        {
+          "date": "2026-12-10",
+          "close": 27.2049
         }
       ]
     },
@@ -65434,10 +65462,6 @@
       "fund_house": "Edelweiss Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 16.666
-        },
         {
           "date": "2020-11-11",
           "close": 16.873
@@ -71425,6 +71449,10 @@
         {
           "date": "2026-12-09",
           "close": 48.179
+        },
+        {
+          "date": "2026-12-10",
+          "close": 47.823
         }
       ]
     },
@@ -72558,6 +72586,10 @@
         {
           "date": "2026-12-09",
           "close": 10.3368
+        },
+        {
+          "date": "2026-12-10",
+          "close": 10.2397
         }
       ]
     },
@@ -72568,10 +72600,6 @@
       "fund_house": "Navi Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 11.4562
-        },
         {
           "date": "2020-11-11",
           "close": 11.5818
@@ -78559,6 +78587,10 @@
         {
           "date": "2026-12-09",
           "close": 30.3753
+        },
+        {
+          "date": "2026-12-10",
+          "close": 30.1628
         }
       ]
     },
@@ -78569,10 +78601,6 @@
       "fund_house": "Aditya Birla Sun Life Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 845.68
-        },
         {
           "date": "2020-11-11",
           "close": 855.59
@@ -84556,6 +84584,10 @@
         {
           "date": "2026-12-09",
           "close": 2319.56
+        },
+        {
+          "date": "2026-12-10",
+          "close": 2300.5
         }
       ]
     },
@@ -84566,10 +84598,6 @@
       "fund_house": "SBI Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 55.4145
-        },
         {
           "date": "2020-11-11",
           "close": 55.9238
@@ -90585,6 +90613,10 @@
         {
           "date": "2026-12-09",
           "close": 129.2943
+        },
+        {
+          "date": "2026-12-10",
+          "close": 128.5087
         }
       ]
     },
@@ -90595,10 +90627,6 @@
       "fund_house": "UTI Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 179.1552
-        },
         {
           "date": "2020-11-11",
           "close": 180.3993
@@ -96582,6 +96610,10 @@
         {
           "date": "2026-12-09",
           "close": 371.8703
+        },
+        {
+          "date": "2026-12-10",
+          "close": 368.9273
         }
       ]
     },
@@ -101903,6 +101935,10 @@
         {
           "date": "2026-12-09",
           "close": 23.04
+        },
+        {
+          "date": "2026-12-10",
+          "close": 22.87
         }
       ]
     },
@@ -101913,10 +101949,6 @@
       "fund_house": "Bank of India Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 12.32
-        },
         {
           "date": "2020-11-11",
           "close": 12.42
@@ -107900,6 +107932,10 @@
         {
           "date": "2026-12-09",
           "close": 44.02
+        },
+        {
+          "date": "2026-12-10",
+          "close": 43.73
         }
       ]
     },
@@ -107910,10 +107946,6 @@
       "fund_house": "Franklin Templeton Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 657.2031
-        },
         {
           "date": "2020-11-11",
           "close": 667.1987
@@ -113897,6 +113929,10 @@
         {
           "date": "2026-12-09",
           "close": 1905.9707
+        },
+        {
+          "date": "2026-12-10",
+          "close": 1896.4154
         }
       ]
     },
@@ -113907,10 +113943,6 @@
       "fund_house": "PPFAS Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 34.0118
-        },
         {
           "date": "2020-11-11",
           "close": 34.2409
@@ -119901,10 +119933,6 @@
       "scheme_category": "Equity Schemes - Flexi Cap Fund",
       "history": [
         {
-          "date": "2020-11-10",
-          "close": 166.21
-        },
-        {
           "date": "2020-11-11",
           "close": 167.45
         },
@@ -125887,6 +125915,10 @@
         {
           "date": "2026-12-09",
           "close": 418.57
+        },
+        {
+          "date": "2026-12-10",
+          "close": 415.24
         }
       ]
     },
@@ -125897,10 +125929,6 @@
       "fund_house": "Motilal Oswal Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 28.8028
-        },
         {
           "date": "2020-11-11",
           "close": 29.0052
@@ -131884,6 +131912,10 @@
         {
           "date": "2026-12-09",
           "close": 74.1123
+        },
+        {
+          "date": "2026-12-10",
+          "close": 73.6983
         }
       ]
     },
@@ -131894,10 +131926,6 @@
       "fund_house": "Axis Mutual Fund",
       "scheme_category": "Equity Schemes - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 14.13
-        },
         {
           "date": "2020-11-11",
           "close": 14.28
@@ -137913,6 +137941,10 @@
         {
           "date": "2026-12-09",
           "close": 33.66
+        },
+        {
+          "date": "2026-12-10",
+          "close": 33.44
         }
       ]
     },
@@ -137923,10 +137955,6 @@
       "fund_house": "DSP Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 47.556
-        },
         {
           "date": "2020-11-11",
           "close": 48.103
@@ -143910,6 +143938,10 @@
         {
           "date": "2026-12-09",
           "close": 123.015
+        },
+        {
+          "date": "2026-12-10",
+          "close": 122.308
         }
       ]
     },
@@ -143920,10 +143952,6 @@
       "fund_house": "HDFC Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 661.861
-        },
         {
           "date": "2020-11-11",
           "close": 673.823
@@ -149907,6 +149935,10 @@
         {
           "date": "2026-12-09",
           "close": 2467.368
+        },
+        {
+          "date": "2026-12-10",
+          "close": 2450.083
         }
       ]
     },
@@ -155128,6 +155160,10 @@
         {
           "date": "2026-12-09",
           "close": 18.1539
+        },
+        {
+          "date": "2026-12-10",
+          "close": 18.0201
         }
       ]
     },
@@ -158861,6 +158897,10 @@
         {
           "date": "2026-12-09",
           "close": 22.861
+        },
+        {
+          "date": "2026-12-10",
+          "close": 22.7085
         }
       ]
     },
@@ -163102,6 +163142,10 @@
         {
           "date": "2026-12-09",
           "close": 17.3003
+        },
+        {
+          "date": "2026-12-10",
+          "close": 17.214
         }
       ]
     },
@@ -163112,10 +163156,6 @@
       "fund_house": "Union Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 23.84
-        },
         {
           "date": "2020-11-11",
           "close": 24.07
@@ -169095,6 +169135,10 @@
         {
           "date": "2026-12-09",
           "close": 63.77
+        },
+        {
+          "date": "2026-12-10",
+          "close": 63.27
         }
       ]
     },
@@ -169105,10 +169149,6 @@
       "fund_house": "LIC Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 53.4658
-        },
         {
           "date": "2020-11-11",
           "close": 53.9194
@@ -175092,6 +175132,10 @@
         {
           "date": "2026-12-09",
           "close": 124.188
+        },
+        {
+          "date": "2026-12-10",
+          "close": 123.3977
         }
       ]
     },
@@ -179849,6 +179893,10 @@
         {
           "date": "2026-12-09",
           "close": 9.98
+        },
+        {
+          "date": "2026-12-10",
+          "close": 9.92
         }
       ]
     },
@@ -184046,6 +184094,10 @@
         {
           "date": "2026-12-09",
           "close": 15.99
+        },
+        {
+          "date": "2026-12-10",
+          "close": 15.8967
         }
       ]
     },
@@ -186639,6 +186691,10 @@
         {
           "date": "2026-12-09",
           "close": 13.74
+        },
+        {
+          "date": "2026-12-10",
+          "close": 13.65
         }
       ]
     },
@@ -189908,6 +189964,10 @@
         {
           "date": "2026-12-09",
           "close": 17.513
+        },
+        {
+          "date": "2026-12-10",
+          "close": 17.367
         }
       ]
     },
@@ -190677,6 +190737,10 @@
         {
           "date": "2026-12-09",
           "close": 11.29
+        },
+        {
+          "date": "2026-12-10",
+          "close": 11.2
         }
       ]
     },
@@ -193886,6 +193950,10 @@
         {
           "date": "2026-12-09",
           "close": 14.0
+        },
+        {
+          "date": "2026-12-10",
+          "close": 13.92
         }
       ]
     },
@@ -193896,10 +193964,6 @@
       "fund_house": "Shriram Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 11.5613
-        },
         {
           "date": "2020-11-11",
           "close": 11.6472
@@ -199883,6 +199947,10 @@
         {
           "date": "2026-12-09",
           "close": 23.7525
+        },
+        {
+          "date": "2026-12-10",
+          "close": 23.6277
         }
       ]
     },
@@ -199893,10 +199961,6 @@
       "fund_house": "Taurus Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 112.41
-        },
         {
           "date": "2020-11-11",
           "close": 113.52
@@ -205868,6 +205932,10 @@
         {
           "date": "2026-12-09",
           "close": 273.76
+        },
+        {
+          "date": "2026-12-10",
+          "close": 271.21
         }
       ]
     },
@@ -205878,10 +205946,6 @@
       "fund_house": "Edelweiss Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 32.579
-        },
         {
           "date": "2020-11-11",
           "close": 32.727
@@ -211869,6 +211933,10 @@
         {
           "date": "2026-12-09",
           "close": 129.353
+        },
+        {
+          "date": "2026-12-10",
+          "close": 128.465
         }
       ]
     },
@@ -213586,6 +213654,10 @@
         {
           "date": "2026-12-09",
           "close": 14.72
+        },
+        {
+          "date": "2026-12-10",
+          "close": 14.63
         }
       ]
     },
@@ -213596,10 +213668,6 @@
       "fund_house": "quant Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 68.1961
-        },
         {
           "date": "2020-11-11",
           "close": 68.1997
@@ -219583,6 +219651,10 @@
         {
           "date": "2026-12-09",
           "close": 244.7173
+        },
+        {
+          "date": "2026-12-10",
+          "close": 243.4505
         }
       ]
     },
@@ -219593,10 +219665,6 @@
       "fund_house": "UTI Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 122.5907
-        },
         {
           "date": "2020-11-11",
           "close": 122.909
@@ -225580,6 +225648,10 @@
         {
           "date": "2026-12-09",
           "close": 353.9469
+        },
+        {
+          "date": "2026-12-10",
+          "close": 351.1234
         }
       ]
     },
@@ -225590,10 +225662,6 @@
       "fund_house": "Union Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 16.35
-        },
         {
           "date": "2020-11-11",
           "close": 16.42
@@ -231573,6 +231641,10 @@
         {
           "date": "2026-12-09",
           "close": 58.33
+        },
+        {
+          "date": "2026-12-10",
+          "close": 57.77
         }
       ]
     },
@@ -231583,10 +231655,6 @@
       "fund_house": "Invesco Mutual Fund",
       "scheme_category": "Equity Schemes - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 62.18
-        },
         {
           "date": "2020-11-11",
           "close": 62.63
@@ -237570,6 +237638,10 @@
         {
           "date": "2026-12-09",
           "close": 260.08
+        },
+        {
+          "date": "2026-12-10",
+          "close": 258.07
         }
       ]
     },
@@ -240883,6 +240955,10 @@
         {
           "date": "2026-12-09",
           "close": 35.6979
+        },
+        {
+          "date": "2026-12-10",
+          "close": 35.2949
         }
       ]
     },
@@ -240893,10 +240969,6 @@
       "fund_house": "SBI Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 83.4649
-        },
         {
           "date": "2020-11-11",
           "close": 83.8812
@@ -246920,6 +246992,10 @@
         {
           "date": "2026-12-09",
           "close": 268.0919
+        },
+        {
+          "date": "2026-12-10",
+          "close": 266.6311
         }
       ]
     },
@@ -250901,6 +250977,10 @@
         {
           "date": "2026-12-09",
           "close": 550.8257
+        },
+        {
+          "date": "2026-12-10",
+          "close": 546.0498
         }
       ]
     },
@@ -250911,10 +250991,6 @@
       "fund_house": "ICICI Prudential Mutual Fund",
       "scheme_category": "Equity Schemes - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 104.32
-        },
         {
           "date": "2020-11-11",
           "close": 104.49
@@ -256898,6 +256974,10 @@
         {
           "date": "2026-12-09",
           "close": 386.69
+        },
+        {
+          "date": "2026-12-10",
+          "close": 382.19
         }
       ]
     },
@@ -261091,6 +261171,10 @@
         {
           "date": "2026-12-09",
           "close": 24.03
+        },
+        {
+          "date": "2026-12-10",
+          "close": 23.831
         }
       ]
     },
@@ -261101,10 +261185,6 @@
       "fund_house": "Mahindra Manulife Mutual Fund",
       "scheme_category": "Equity Schemes - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 10.6771
-        },
         {
           "date": "2020-11-11",
           "close": 10.7351
@@ -267088,6 +267168,10 @@
         {
           "date": "2026-12-09",
           "close": 41.0642
+        },
+        {
+          "date": "2026-12-10",
+          "close": 40.7542
         }
       ]
     },
@@ -271765,6 +271849,10 @@
         {
           "date": "2026-12-09",
           "close": 134.7322
+        },
+        {
+          "date": "2026-12-10",
+          "close": 133.6979
         }
       ]
     },
@@ -275750,6 +275838,10 @@
         {
           "date": "2026-12-09",
           "close": 23.2444
+        },
+        {
+          "date": "2026-12-10",
+          "close": 23.0958
         }
       ]
     },
@@ -275760,10 +275852,6 @@
       "fund_house": "Nippon India Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 1290.504
-        },
         {
           "date": "2020-11-11",
           "close": 1296.8697
@@ -281747,6 +281835,10 @@
         {
           "date": "2026-12-09",
           "close": 5016.9394
+        },
+        {
+          "date": "2026-12-10",
+          "close": 4977.4248
         }
       ]
     },
@@ -281757,10 +281849,6 @@
       "fund_house": "Mirae Asset Mutual Fund",
       "scheme_category": "Equity Schemes - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 12.626
-        },
         {
           "date": "2020-11-11",
           "close": 12.682
@@ -287744,6 +287832,10 @@
         {
           "date": "2026-12-09",
           "close": 44.042
+        },
+        {
+          "date": "2026-12-10",
+          "close": 43.772
         }
       ]
     },
@@ -287754,10 +287846,6 @@
       "fund_house": "Kotak Mahindra Mutual Fund",
       "scheme_category": "Equity Schemes - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 47.235
-        },
         {
           "date": "2020-11-11",
           "close": 47.478
@@ -293741,6 +293829,10 @@
         {
           "date": "2026-12-09",
           "close": 167.727
+        },
+        {
+          "date": "2026-12-10",
+          "close": 166.364
         }
       ]
     },
@@ -298026,6 +298118,10 @@
         {
           "date": "2026-12-09",
           "close": 21.113
+        },
+        {
+          "date": "2026-12-10",
+          "close": 20.945
         }
       ]
     },
@@ -303691,6 +303787,10 @@
         {
           "date": "2026-12-09",
           "close": 25.3547
+        },
+        {
+          "date": "2026-12-10",
+          "close": 25.2585
         }
       ]
     },
@@ -303701,10 +303801,6 @@
       "fund_house": "Sundaram Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 474.0577
-        },
         {
           "date": "2020-11-11",
           "close": 474.963
@@ -309684,6 +309780,10 @@
         {
           "date": "2026-12-09",
           "close": 1642.0555
+        },
+        {
+          "date": "2026-12-10",
+          "close": 1629.4166
         }
       ]
     },
@@ -309694,10 +309794,6 @@
       "fund_house": "Tata Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 166.8766
-        },
         {
           "date": "2020-11-11",
           "close": 166.7552
@@ -315681,6 +315777,10 @@
         {
           "date": "2026-12-09",
           "close": 545.3145
+        },
+        {
+          "date": "2026-12-10",
+          "close": 540.9744
         }
       ]
     },
@@ -315691,10 +315791,6 @@
       "fund_house": "HDFC Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 60.859
-        },
         {
           "date": "2020-11-11",
           "close": 61.0
@@ -321678,6 +321774,10 @@
         {
           "date": "2026-12-09",
           "close": 234.93
+        },
+        {
+          "date": "2026-12-10",
+          "close": 232.817
         }
       ]
     },
@@ -321688,10 +321788,6 @@
       "fund_house": "Axis Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 49.07
-        },
         {
           "date": "2020-11-11",
           "close": 49.08
@@ -327707,6 +327803,10 @@
         {
           "date": "2026-12-09",
           "close": 149.74
+        },
+        {
+          "date": "2026-12-10",
+          "close": 148.82
         }
       ]
     },
@@ -327717,10 +327817,6 @@
       "fund_house": "DSP Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 67.808
-        },
         {
           "date": "2020-11-11",
           "close": 68.027
@@ -333704,6 +333800,10 @@
         {
           "date": "2026-12-09",
           "close": 173.943
+        },
+        {
+          "date": "2026-12-10",
+          "close": 172.448
         }
       ]
     },
@@ -337661,6 +337761,10 @@
         {
           "date": "2026-12-09",
           "close": 20.18
+        },
+        {
+          "date": "2026-12-10",
+          "close": 20.03
         }
       ]
     },
@@ -337671,10 +337775,6 @@
       "fund_house": "Aditya Birla Sun Life Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 294.12
-        },
         {
           "date": "2020-11-11",
           "close": 294.97
@@ -343658,6 +343758,10 @@
         {
           "date": "2026-12-09",
           "close": 965.35
+        },
+        {
+          "date": "2026-12-10",
+          "close": 956.19
         }
       ]
     },
@@ -343668,10 +343772,6 @@
       "fund_house": "PGIM India Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 25.47
-        },
         {
           "date": "2020-11-11",
           "close": 25.44
@@ -349655,6 +349755,10 @@
         {
           "date": "2026-12-09",
           "close": 80.27
+        },
+        {
+          "date": "2026-12-10",
+          "close": 79.64
         }
       ]
     },
@@ -349665,10 +349769,6 @@
       "fund_house": "Franklin Templeton Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 1086.0799
-        },
         {
           "date": "2020-11-11",
           "close": 1087.1117
@@ -355652,6 +355752,10 @@
         {
           "date": "2026-12-09",
           "close": 3195.0176
+        },
+        {
+          "date": "2026-12-10",
+          "close": 3176.8176
         }
       ]
     },
@@ -355662,10 +355766,6 @@
       "fund_house": "Taurus Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 50.15
-        },
         {
           "date": "2020-11-11",
           "close": 50.41
@@ -361637,6 +361737,10 @@
         {
           "date": "2026-12-09",
           "close": 143.0
+        },
+        {
+          "date": "2026-12-10",
+          "close": 140.75
         }
       ]
     },
@@ -361647,10 +361751,6 @@
       "fund_house": "Motilal Oswal Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 28.3965
-        },
         {
           "date": "2020-11-11",
           "close": 28.3682
@@ -367634,6 +367734,10 @@
         {
           "date": "2026-12-09",
           "close": 124.1008
+        },
+        {
+          "date": "2026-12-10",
+          "close": 123.0873
         }
       ]
     },
@@ -368911,6 +369015,10 @@
         {
           "date": "2026-12-09",
           "close": 10.94
+        },
+        {
+          "date": "2026-12-10",
+          "close": 10.83
         }
       ]
     },
@@ -370988,6 +371096,10 @@
         {
           "date": "2026-12-09",
           "close": 14.41
+        },
+        {
+          "date": "2026-12-10",
+          "close": 14.31
         }
       ]
     },
@@ -370998,10 +371110,6 @@
       "fund_house": "Union Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 16.7
-        },
         {
           "date": "2020-11-11",
           "close": 16.85
@@ -376981,6 +377089,10 @@
         {
           "date": "2026-12-09",
           "close": 68.98
+        },
+        {
+          "date": "2026-12-10",
+          "close": 68.61
         }
       ]
     },
@@ -376991,10 +377103,6 @@
       "fund_house": "Bank of India Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 14.44
-        },
         {
           "date": "2020-11-11",
           "close": 14.54
@@ -382978,6 +383086,10 @@
         {
           "date": "2026-12-09",
           "close": 66.12
+        },
+        {
+          "date": "2026-12-10",
+          "close": 65.49
         }
       ]
     },
@@ -385887,6 +385999,10 @@
         {
           "date": "2026-12-09",
           "close": 18.0403
+        },
+        {
+          "date": "2026-12-10",
+          "close": 17.9435
         }
       ]
     },
@@ -385897,10 +386013,6 @@
       "fund_house": "Sundaram Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 84.286
-        },
         {
           "date": "2020-11-11",
           "close": 84.3546
@@ -391880,6 +391992,10 @@
         {
           "date": "2026-12-09",
           "close": 326.4077
+        },
+        {
+          "date": "2026-12-10",
+          "close": 323.9403
         }
       ]
     },
@@ -391890,10 +392006,6 @@
       "fund_house": "ITI Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 9.8313
-        },
         {
           "date": "2020-11-11",
           "close": 9.8437
@@ -397873,6 +397985,10 @@
         {
           "date": "2026-12-09",
           "close": 39.3616
+        },
+        {
+          "date": "2026-12-10",
+          "close": 39.019
         }
       ]
     },
@@ -401186,6 +401302,10 @@
         {
           "date": "2026-12-09",
           "close": 40.4795
+        },
+        {
+          "date": "2026-12-10",
+          "close": 40.2398
         }
       ]
     },
@@ -405119,6 +405239,10 @@
         {
           "date": "2026-12-09",
           "close": 24.234
+        },
+        {
+          "date": "2026-12-10",
+          "close": 24.0989
         }
       ]
     },
@@ -405129,10 +405253,6 @@
       "fund_house": "Aditya Birla Sun Life Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 33.7574
-        },
         {
           "date": "2020-11-11",
           "close": 33.9498
@@ -411116,6 +411236,10 @@
         {
           "date": "2026-12-09",
           "close": 118.1261
+        },
+        {
+          "date": "2026-12-10",
+          "close": 117.2503
         }
       ]
     },
@@ -411126,10 +411250,6 @@
       "fund_house": "Invesco Mutual Fund",
       "scheme_category": "Equity Schemes - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 11.63
-        },
         {
           "date": "2020-11-11",
           "close": 11.68
@@ -417113,6 +417233,10 @@
         {
           "date": "2026-12-09",
           "close": 58.94
+        },
+        {
+          "date": "2026-12-10",
+          "close": 58.64
         }
       ]
     },
@@ -422398,6 +422522,10 @@
         {
           "date": "2026-12-09",
           "close": 20.76
+        },
+        {
+          "date": "2026-12-10",
+          "close": 20.62
         }
       ]
     },
@@ -422408,10 +422536,6 @@
       "fund_house": "quant Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 62.0664
-        },
         {
           "date": "2020-11-11",
           "close": 62.7007
@@ -428395,6 +428519,10 @@
         {
           "date": "2026-12-09",
           "close": 312.4262
+        },
+        {
+          "date": "2026-12-10",
+          "close": 311.0138
         }
       ]
     },
@@ -430836,6 +430964,10 @@
         {
           "date": "2026-12-09",
           "close": 12.0768
+        },
+        {
+          "date": "2026-12-10",
+          "close": 12.0302
         }
       ]
     },
@@ -430846,10 +430978,6 @@
       "fund_house": "DSP Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 65.06
-        },
         {
           "date": "2020-11-11",
           "close": 65.102
@@ -436833,6 +436961,10 @@
         {
           "date": "2026-12-09",
           "close": 250.971
+        },
+        {
+          "date": "2026-12-10",
+          "close": 249.83
         }
       ]
     },
@@ -438662,6 +438794,10 @@
         {
           "date": "2026-12-09",
           "close": 12.925
+        },
+        {
+          "date": "2026-12-10",
+          "close": 12.842
         }
       ]
     },
@@ -441707,6 +441843,10 @@
         {
           "date": "2026-12-09",
           "close": 13.71
+        },
+        {
+          "date": "2026-12-10",
+          "close": 13.63
         }
       ]
     },
@@ -441717,10 +441857,6 @@
       "fund_house": "Bandhan Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 12.88
-        },
         {
           "date": "2020-11-11",
           "close": 12.94
@@ -447740,6 +447876,10 @@
         {
           "date": "2026-12-09",
           "close": 57.235
+        },
+        {
+          "date": "2026-12-10",
+          "close": 56.907
         }
       ]
     },
@@ -447750,10 +447890,6 @@
       "fund_house": "Nippon India Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 45.7965
-        },
         {
           "date": "2020-11-11",
           "close": 46.1118
@@ -453737,6 +453873,10 @@
         {
           "date": "2026-12-09",
           "close": 207.4953
+        },
+        {
+          "date": "2026-12-10",
+          "close": 206.3912
         }
       ]
     },
@@ -453747,10 +453887,6 @@
       "fund_house": "Edelweiss Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 13.207
-        },
         {
           "date": "2020-11-11",
           "close": 13.255
@@ -459738,6 +459874,10 @@
         {
           "date": "2026-12-09",
           "close": 53.267
+        },
+        {
+          "date": "2026-12-10",
+          "close": 52.988
         }
       ]
     },
@@ -462803,6 +462943,10 @@
         {
           "date": "2026-12-09",
           "close": 14.9746
+        },
+        {
+          "date": "2026-12-10",
+          "close": 14.9225
         }
       ]
     },
@@ -462813,10 +462957,6 @@
       "fund_house": "Axis Mutual Fund",
       "scheme_category": "Equity Schemes - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 37.58
-        },
         {
           "date": "2020-11-11",
           "close": 37.58
@@ -468832,6 +468972,10 @@
         {
           "date": "2026-12-09",
           "close": 140.13
+        },
+        {
+          "date": "2026-12-10",
+          "close": 139.22
         }
       ]
     },
@@ -472813,6 +472957,10 @@
         {
           "date": "2026-12-09",
           "close": 104.5486
+        },
+        {
+          "date": "2026-12-10",
+          "close": 104.0179
         }
       ]
     },
@@ -472823,10 +472971,6 @@
       "fund_house": "SBI Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 66.4961
-        },
         {
           "date": "2020-11-11",
           "close": 66.6685
@@ -478850,6 +478994,10 @@
         {
           "date": "2026-12-09",
           "close": 213.5726
+        },
+        {
+          "date": "2026-12-10",
+          "close": 212.7998
         }
       ]
     },
@@ -478860,10 +479008,6 @@
       "fund_house": "ICICI Prudential Mutual Fund",
       "scheme_category": "Equity Schemes - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 28.26
-        },
         {
           "date": "2020-11-11",
           "close": 28.34
@@ -484847,6 +484991,10 @@
         {
           "date": "2026-12-09",
           "close": 101.55
+        },
+        {
+          "date": "2026-12-10",
+          "close": 101.0
         }
       ]
     },
@@ -490728,6 +490876,10 @@
         {
           "date": "2026-12-09",
           "close": 30.0248
+        },
+        {
+          "date": "2026-12-10",
+          "close": 29.7608
         }
       ]
     },
@@ -490738,10 +490890,6 @@
       "fund_house": "Canara Robeco Mutual Fund",
       "scheme_category": "Equity Schemes - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 12.13
-        },
         {
           "date": "2020-11-11",
           "close": 12.17
@@ -496725,6 +496873,10 @@
         {
           "date": "2026-12-09",
           "close": 45.25
+        },
+        {
+          "date": "2026-12-10",
+          "close": 44.79
         }
       ]
     },
@@ -496735,10 +496887,6 @@
       "fund_house": "Franklin Templeton Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 54.8424
-        },
         {
           "date": "2020-11-11",
           "close": 55.0468
@@ -502722,6 +502870,10 @@
         {
           "date": "2026-12-09",
           "close": 200.9407
+        },
+        {
+          "date": "2026-12-10",
+          "close": 199.6233
         }
       ]
     },
@@ -502732,10 +502884,6 @@
       "fund_house": "Kotak Mahindra Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 92.397
-        },
         {
           "date": "2020-11-11",
           "close": 93.105
@@ -508719,6 +508867,10 @@
         {
           "date": "2026-12-09",
           "close": 325.529
+        },
+        {
+          "date": "2026-12-10",
+          "close": 323.32
         }
       ]
     },
@@ -508729,10 +508881,6 @@
       "fund_house": "HDFC Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 42.212
-        },
         {
           "date": "2020-11-11",
           "close": 42.554
@@ -514716,6 +514864,10 @@
         {
           "date": "2026-12-09",
           "close": 157.902
+        },
+        {
+          "date": "2026-12-10",
+          "close": 156.531
         }
       ]
     },
@@ -514726,10 +514878,6 @@
       "fund_house": "Tata Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-11-10",
-          "close": 11.6596
-        },
         {
           "date": "2020-11-11",
           "close": 11.7131
@@ -520713,6 +520861,10 @@
         {
           "date": "2026-12-09",
           "close": 42.6417
+        },
+        {
+          "date": "2026-12-10",
+          "close": 42.511
         }
       ]
     },
@@ -522082,6 +522234,10 @@
         {
           "date": "2026-12-09",
           "close": 11.418
+        },
+        {
+          "date": "2026-12-10",
+          "close": 11.336
         }
       ]
     },
@@ -523107,6 +523263,10 @@
         {
           "date": "2026-12-09",
           "close": 11.93
+        },
+        {
+          "date": "2026-12-10",
+          "close": 11.87
         }
       ]
     },
@@ -524104,6 +524264,10 @@
         {
           "date": "2026-12-09",
           "close": 13.05
+        },
+        {
+          "date": "2026-12-10",
+          "close": 12.97
         }
       ]
     }
