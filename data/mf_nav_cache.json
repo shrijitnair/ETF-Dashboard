@@ -1,5 +1,5 @@
 {
-  "refresh_key": "2026-12-12-pm",
+  "refresh_key": "2026-12-13-am",
   "attempted_codes": [
     "118275",
     "118424",
@@ -30691,10 +30691,6 @@
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
         {
-          "date": "2020-11-12",
-          "close": 18.09
-        },
-        {
           "date": "2020-11-13",
           "close": 18.24
         },
@@ -42672,10 +42668,6 @@
       "fund_house": "JM Financial Mutual Fund",
       "scheme_category": "Equity Schemes - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-12",
-          "close": 37.116
-        },
         {
           "date": "2020-11-13",
           "close": 37.1811
@@ -113840,10 +113832,6 @@
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
         {
-          "date": "2020-11-12",
-          "close": 34.6493
-        },
-        {
           "date": "2020-11-13",
           "close": 34.642
         },
@@ -119828,10 +119816,6 @@
       "fund_house": "Canara Robeco Mutual Fund",
       "scheme_category": "Equity Schemes - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-12",
-          "close": 167.17
-        },
         {
           "date": "2020-11-13",
           "close": 167.85
@@ -125822,10 +125806,6 @@
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
         {
-          "date": "2020-11-12",
-          "close": 28.9906
-        },
-        {
           "date": "2020-11-13",
           "close": 29.2008
         },
@@ -131814,10 +131794,6 @@
       "fund_house": "Axis Mutual Fund",
       "scheme_category": "Equity Schemes - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-12",
-          "close": 14.24
-        },
         {
           "date": "2020-11-13",
           "close": 14.29
@@ -205783,10 +205759,6 @@
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
         {
-          "date": "2020-11-12",
-          "close": 32.88
-        },
-        {
           "date": "2020-11-13",
           "close": 33.29
         },
@@ -213501,10 +213473,6 @@
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
         {
-          "date": "2020-11-12",
-          "close": 68.6813
-        },
-        {
           "date": "2020-11-13",
           "close": 68.9702
         },
@@ -219493,10 +219461,6 @@
       "fund_house": "UTI Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-12",
-          "close": 123.7189
-        },
         {
           "date": "2020-11-13",
           "close": 125.4414
@@ -315536,10 +315500,6 @@
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
         {
-          "date": "2020-11-12",
-          "close": 61.789
-        },
-        {
           "date": "2020-11-13",
           "close": 62.244
         },
@@ -321528,10 +321488,6 @@
       "fund_house": "Axis Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-12",
-          "close": 49.45
-        },
         {
           "date": "2020-11-13",
           "close": 49.73

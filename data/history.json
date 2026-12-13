@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-13T00:37:27.198958Z",
+  "built_at": "2026-12-13T13:51:52.420370Z",
   "series": {
     "sifs:SIF-9": {
       "item_id": "sifs:SIF-9",
@@ -1109843,8 +1109843,8 @@
         },
         {
           "date": "2026-12-11",
-          "close": 43.292,
-          "inr_close": 4015.1599
+          "close": 43.682,
+          "inr_close": 4051.3308
         }
       ]
     },
@@ -1117399,8 +1117399,8 @@
         },
         {
           "date": "2026-12-11",
-          "close": 84.77,
-          "inr_close": 7862.0783
+          "close": 83.04,
+          "inr_close": 7701.6281
         }
       ]
     },
@@ -1155630,11 +1155630,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.2454,
-          "inr_close": 18.09
-        },
-        {
           "date": "2020-11-13",
           "close": 0.2474,
           "inr_close": 18.24
@@ -1170606,11 +1170601,6 @@
       "name": "JM Flexi Cap Fund - Direct Plan - Growth Option",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.5034,
-          "inr_close": 37.116
-        },
         {
           "date": "2020-11-13",
           "close": 0.5043,
@@ -1259562,11 +1259552,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.47,
-          "inr_close": 34.6493
-        },
-        {
           "date": "2020-11-13",
           "close": 0.4699,
           "inr_close": 34.642
@@ -1267047,11 +1267032,6 @@
       "name": "Canara Robeco Flexi Cap Fund - Direct Plan - GROWTH OPTION",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 2.2674,
-          "inr_close": 167.17
-        },
         {
           "date": "2020-11-13",
           "close": 2.2767,
@@ -1274539,11 +1274519,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.3932,
-          "inr_close": 28.9906
-        },
-        {
           "date": "2020-11-13",
           "close": 0.3961,
           "inr_close": 29.2008
@@ -1282029,11 +1282004,6 @@
       "name": "Axis Flexi Cap Fund - Direct Plan - Growth Option",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.1931,
-          "inr_close": 14.24
-        },
         {
           "date": "2020-11-13",
           "close": 0.1938,
@@ -1374486,11 +1374456,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.446,
-          "inr_close": 32.88
-        },
-        {
           "date": "2020-11-13",
           "close": 0.4515,
           "inr_close": 33.29
@@ -1384133,11 +1384098,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.9316,
-          "inr_close": 68.6813
-        },
-        {
           "date": "2020-11-13",
           "close": 0.9355,
           "inr_close": 68.9702
@@ -1391623,11 +1391583,6 @@
       "name": "UTI - Mid Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 1.6781,
-          "inr_close": 123.7189
-        },
         {
           "date": "2020-11-13",
           "close": 1.7014,
@@ -1511672,11 +1511627,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.8381,
-          "inr_close": 61.789
-        },
-        {
           "date": "2020-11-13",
           "close": 0.8443,
           "inr_close": 62.244
@@ -1519162,11 +1519112,6 @@
       "name": "Axis Midcap Fund - Direct Plan - Growth Option",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.6707,
-          "inr_close": 49.45
-        },
         {
           "date": "2020-11-13",
           "close": 0.6745,
@@ -1778257,7 +1778202,7 @@
           "rate": 92.746
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "rate": 92.42
         }
       ]
@@ -1784512,7 +1784457,7 @@
           "rate": 99.7
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "rate": 99.638
         }
       ]
@@ -1790767,7 +1790712,7 @@
           "rate": 119.7194
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "rate": 119.4159
         }
       ]
