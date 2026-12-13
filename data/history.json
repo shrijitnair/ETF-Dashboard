@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-12T08:41:07.333673Z",
+  "built_at": "2026-12-13T00:37:27.198958Z",
   "series": {
     "sifs:SIF-9": {
       "item_id": "sifs:SIF-9",
@@ -14553,6 +14553,11 @@
           "date": "2026-12-10",
           "close": 0.1133,
           "inr_close": 10.4783
+        },
+        {
+          "date": "2026-12-11",
+          "close": 0.1133,
+          "inr_close": 10.511
         }
       ]
     },
@@ -16163,6 +16168,11 @@
           "date": "2026-12-10",
           "close": 0.1401,
           "inr_close": 12.9592
+        },
+        {
+          "date": "2026-12-11",
+          "close": 0.1396,
+          "inr_close": 12.9515
         }
       ]
     },
@@ -25938,6 +25948,11 @@
           "date": "2026-12-10",
           "close": 0.1095,
           "inr_close": 10.1331
+        },
+        {
+          "date": "2026-12-11",
+          "close": 0.1091,
+          "inr_close": 10.1156
         }
       ]
     },
@@ -328542,6 +328557,11 @@
           "date": "2026-12-10",
           "close": 770.84,
           "inr_close": 71300.85
+        },
+        {
+          "date": "2026-12-11",
+          "close": 769.57,
+          "inr_close": 71374.5416
         }
       ]
     },
@@ -336118,6 +336138,11 @@
           "date": "2026-12-10",
           "close": 138.24,
           "inr_close": 12786.8683
+        },
+        {
+          "date": "2026-12-11",
+          "close": 138.02,
+          "inr_close": 12800.8036
         }
       ]
     },
@@ -340069,6 +340094,11 @@
           "date": "2026-12-10",
           "close": 17.71,
           "inr_close": 1638.1324
+        },
+        {
+          "date": "2026-12-11",
+          "close": 17.672,
+          "inr_close": 1639.0074
         }
       ]
     },
@@ -347650,6 +347680,11 @@
           "date": "2026-12-10",
           "close": 14.364,
           "inr_close": 1328.6355
+        },
+        {
+          "date": "2026-12-11",
+          "close": 14.3405,
+          "inr_close": 1330.024
         }
       ]
     },
@@ -355196,6 +355231,11 @@
           "date": "2026-12-10",
           "close": 1517.0,
           "inr_close": 140318.8543
+        },
+        {
+          "date": "2026-12-11",
+          "close": 1521.4,
+          "inr_close": 141103.77
         }
       ]
     },
@@ -362647,6 +362687,11 @@
           "date": "2026-12-10",
           "close": 61.32,
           "inr_close": 5671.9526
+        },
+        {
+          "date": "2026-12-11",
+          "close": 61.48,
+          "inr_close": 5702.0242
         }
       ]
     },
@@ -370228,6 +370273,11 @@
           "date": "2026-12-10",
           "close": 398.005,
           "inr_close": 36814.5064
+        },
+        {
+          "date": "2026-12-11",
+          "close": 397.62,
+          "inr_close": 36877.6649
         }
       ]
     },
@@ -377809,6 +377859,11 @@
           "date": "2026-12-10",
           "close": 137.09,
           "inr_close": 12680.4952
+        },
+        {
+          "date": "2026-12-11",
+          "close": 136.59,
+          "inr_close": 12668.1761
         }
       ]
     },
@@ -385385,6 +385440,11 @@
           "date": "2026-12-10",
           "close": 178.56,
           "inr_close": 16516.3706
+        },
+        {
+          "date": "2026-12-11",
+          "close": 178.04,
+          "inr_close": 16512.4976
         }
       ]
     },
@@ -389786,6 +389846,11 @@
           "date": "2026-12-10",
           "close": 8.808,
           "inr_close": 814.7188
+        },
+        {
+          "date": "2026-12-11",
+          "close": 8.778,
+          "inr_close": 814.1244
         }
       ]
     },
@@ -397367,6 +397432,11 @@
           "date": "2026-12-10",
           "close": 47.4,
           "inr_close": 4384.3862
+        },
+        {
+          "date": "2026-12-11",
+          "close": 47.44,
+          "inr_close": 4399.8702
         }
       ]
     },
@@ -404948,6 +405018,11 @@
           "date": "2026-12-10",
           "close": 80.34,
           "inr_close": 7431.2566
+        },
+        {
+          "date": "2026-12-11",
+          "close": 80.13,
+          "inr_close": 7431.7369
         }
       ]
     },
@@ -412524,6 +412599,11 @@
           "date": "2026-12-10",
           "close": 78.12,
           "inr_close": 7225.9125
+        },
+        {
+          "date": "2026-12-11",
+          "close": 78.46,
+          "inr_close": 7276.8512
         }
       ]
     },
@@ -416040,6 +416120,11 @@
           "date": "2026-12-10",
           "close": 43.43,
           "inr_close": 4017.1707
+        },
+        {
+          "date": "2026-12-11",
+          "close": 43.115,
+          "inr_close": 3998.744
         }
       ]
     },
@@ -423621,6 +423706,11 @@
           "date": "2026-12-10",
           "close": 9.86,
           "inr_close": 912.0263
+        },
+        {
+          "date": "2026-12-11",
+          "close": 9.859,
+          "inr_close": 914.3829
         }
       ]
     },
@@ -431197,6 +431287,11 @@
           "date": "2026-12-10",
           "close": 80.22,
           "inr_close": 7420.1573
+        },
+        {
+          "date": "2026-12-11",
+          "close": 81.22,
+          "inr_close": 7532.8304
         }
       ]
     },
@@ -438773,6 +438868,11 @@
           "date": "2026-12-10",
           "close": 158.24,
           "inr_close": 14636.8202
+        },
+        {
+          "date": "2026-12-11",
+          "close": 157.9,
+          "inr_close": 14644.5932
         }
       ]
     },
@@ -446354,6 +446454,11 @@
           "date": "2026-12-10",
           "close": 122.43,
           "inr_close": 11324.4808
+        },
+        {
+          "date": "2026-12-11",
+          "close": 121.89,
+          "inr_close": 11304.8102
         }
       ]
     },
@@ -453935,6 +454040,11 @@
           "date": "2026-12-10",
           "close": 43.34,
           "inr_close": 4008.8459
+        },
+        {
+          "date": "2026-12-11",
+          "close": 43.19,
+          "inr_close": 4005.6997
         }
       ]
     },
@@ -461516,6 +461626,11 @@
           "date": "2026-12-10",
           "close": 14.615,
           "inr_close": 1351.8524
+        },
+        {
+          "date": "2026-12-11",
+          "close": 14.67,
+          "inr_close": 1360.5839
         }
       ]
     },
@@ -469097,6 +469212,11 @@
           "date": "2026-12-10",
           "close": 10.94,
           "inr_close": 1011.9237
+        },
+        {
+          "date": "2026-12-11",
+          "close": 10.975,
+          "inr_close": 1017.8874
         }
       ]
     },
@@ -476678,6 +476798,11 @@
           "date": "2026-12-10",
           "close": 99.34,
           "inr_close": 9188.7109
+        },
+        {
+          "date": "2026-12-11",
+          "close": 98.28,
+          "inr_close": 9115.077
         }
       ]
     },
@@ -478669,6 +478794,11 @@
           "date": "2026-12-10",
           "close": 24.37,
           "inr_close": 2254.1665
+        },
+        {
+          "date": "2026-12-11",
+          "close": 23.85,
+          "inr_close": 2211.9922
         }
       ]
     },
@@ -483550,6 +483680,11 @@
           "date": "2026-12-10",
           "close": 37.84,
           "inr_close": 3500.1091
+        },
+        {
+          "date": "2026-12-11",
+          "close": 37.815,
+          "inr_close": 3507.1899
         }
       ]
     },
@@ -489416,6 +489551,11 @@
           "date": "2026-12-10",
           "close": 16.87,
           "inr_close": 1560.4345
+        },
+        {
+          "date": "2026-12-11",
+          "close": 16.713,
+          "inr_close": 1550.0639
         }
       ]
     },
@@ -496007,6 +496147,11 @@
           "date": "2026-12-10",
           "close": 8.776,
           "inr_close": 811.7589
+        },
+        {
+          "date": "2026-12-11",
+          "close": 8.684,
+          "inr_close": 805.4063
         }
       ]
     },
@@ -502393,6 +502538,11 @@
           "date": "2026-12-10",
           "close": 48.065,
           "inr_close": 4445.8969
+        },
+        {
+          "date": "2026-12-11",
+          "close": 47.865,
+          "inr_close": 4439.2876
         }
       ]
     },
@@ -509969,6 +510119,11 @@
           "date": "2026-12-10",
           "close": 89.78,
           "inr_close": 8304.4341
+        },
+        {
+          "date": "2026-12-11",
+          "close": 90.19,
+          "inr_close": 8364.7622
         }
       ]
     },
@@ -515790,6 +515945,11 @@
           "date": "2026-12-10",
           "close": 33.11,
           "inr_close": 3062.5955
+        },
+        {
+          "date": "2026-12-11",
+          "close": 32.89,
+          "inr_close": 3050.416
         }
       ]
     },
@@ -523356,6 +523516,11 @@
           "date": "2026-12-10",
           "close": 8.3033,
           "inr_close": 767.6714
+        },
+        {
+          "date": "2026-12-11",
+          "close": 8.2545,
+          "inr_close": 765.6054
         }
       ]
     },
@@ -530937,6 +531102,11 @@
           "date": "2026-12-10",
           "close": 73.0561,
           "inr_close": 6754.3014
+        },
+        {
+          "date": "2026-12-11",
+          "close": 71.9089,
+          "inr_close": 6669.5664
         }
       ]
     },
@@ -538508,6 +538678,11 @@
           "date": "2026-12-10",
           "close": 206.35,
           "inr_close": 19086.8797
+        },
+        {
+          "date": "2026-12-11",
+          "close": 205.6,
+          "inr_close": 19068.5786
         }
       ]
     },
@@ -546089,6 +546264,11 @@
           "date": "2026-12-10",
           "close": 9.384,
           "inr_close": 867.9974
+        },
+        {
+          "date": "2026-12-11",
+          "close": 9.575,
+          "inr_close": 888.043
         }
       ]
     },
@@ -553660,6 +553840,11 @@
           "date": "2026-12-10",
           "close": 401.6,
           "inr_close": 37147.0354
+        },
+        {
+          "date": "2026-12-11",
+          "close": 393.45,
+          "inr_close": 36490.9157
         }
       ]
     },
@@ -561236,6 +561421,11 @@
           "date": "2026-12-10",
           "close": 81.61,
           "inr_close": 7548.7289
+        },
+        {
+          "date": "2026-12-11",
+          "close": 80.19,
+          "inr_close": 7437.3021
         }
       ]
     },
@@ -567212,6 +567402,11 @@
           "date": "2026-12-10",
           "close": 56.23,
           "inr_close": 5201.1398
+        },
+        {
+          "date": "2026-12-11",
+          "close": 55.12,
+          "inr_close": 5112.1595
         }
       ]
     },
@@ -574788,6 +574983,11 @@
           "date": "2026-12-10",
           "close": 25.595,
           "inr_close": 2367.4759
+        },
+        {
+          "date": "2026-12-11",
+          "close": 25.9875,
+          "inr_close": 2410.2367
         }
       ]
     },
@@ -856151,6 +856351,11 @@
           "date": "2026-12-10",
           "close": 127.3,
           "inr_close": 11774.9443
+        },
+        {
+          "date": "2026-12-11",
+          "close": 127.3,
+          "inr_close": 11806.5664
         }
       ]
     },
@@ -863732,6 +863937,11 @@
           "date": "2026-12-10",
           "close": 6.496,
           "inr_close": 600.8644
+        },
+        {
+          "date": "2026-12-11",
+          "close": 6.494,
+          "inr_close": 602.2925
         }
       ]
     },
@@ -871313,6 +871523,11 @@
           "date": "2026-12-10",
           "close": 6.412,
           "inr_close": 593.0946
+        },
+        {
+          "date": "2026-12-11",
+          "close": 6.413,
+          "inr_close": 594.7801
         }
       ]
     },
@@ -878894,6 +879109,11 @@
           "date": "2026-12-10",
           "close": 4.483,
           "inr_close": 414.6667
+        },
+        {
+          "date": "2026-12-11",
+          "close": 4.514,
+          "inr_close": 418.6554
         }
       ]
     },
@@ -886475,6 +886695,11 @@
           "date": "2026-12-10",
           "close": 7.322,
           "inr_close": 677.2674
+        },
+        {
+          "date": "2026-12-11",
+          "close": 7.317,
+          "inr_close": 678.6225
         }
       ]
     },
@@ -894056,6 +894281,11 @@
           "date": "2026-12-10",
           "close": 7.136,
           "inr_close": 660.0629
+        },
+        {
+          "date": "2026-12-11",
+          "close": 7.13,
+          "inr_close": 661.279
         }
       ]
     },
@@ -901637,6 +901867,11 @@
           "date": "2026-12-10",
           "close": 6.19,
           "inr_close": 572.5601
+        },
+        {
+          "date": "2026-12-11",
+          "close": 6.207,
+          "inr_close": 575.6744
         }
       ]
     },
@@ -909213,6 +909448,11 @@
           "date": "2026-12-10",
           "close": 60.132,
           "inr_close": 5562.0655
+        },
+        {
+          "date": "2026-12-11",
+          "close": 60.145,
+          "inr_close": 5578.2083
         }
       ]
     },
@@ -916789,6 +917029,11 @@
           "date": "2026-12-10",
           "close": 60.92,
           "inr_close": 5634.9534
+        },
+        {
+          "date": "2026-12-11",
+          "close": 60.91,
+          "inr_close": 5649.159
         }
       ]
     },
@@ -924370,6 +924615,11 @@
           "date": "2026-12-10",
           "close": 5.818,
           "inr_close": 538.151
+        },
+        {
+          "date": "2026-12-11",
+          "close": 5.815,
+          "inr_close": 539.318
         }
       ]
     },
@@ -931951,6 +932201,11 @@
           "date": "2026-12-10",
           "close": 122.96,
           "inr_close": 11373.5044
+        },
+        {
+          "date": "2026-12-11",
+          "close": 122.98,
+          "inr_close": 11405.9037
         }
       ]
     },
@@ -939522,6 +939777,11 @@
           "date": "2026-12-10",
           "close": 142.71,
           "inr_close": 13200.3327
+        },
+        {
+          "date": "2026-12-11",
+          "close": 143.1,
+          "inr_close": 13271.9535
         }
       ]
     },
@@ -947098,6 +947358,11 @@
           "date": "2026-12-10",
           "close": 27.106,
           "inr_close": 2507.2399
+        },
+        {
+          "date": "2026-12-11",
+          "close": 27.192,
+          "inr_close": 2521.9492
         }
       ]
     },
@@ -954669,6 +954934,11 @@
           "date": "2026-12-10",
           "close": 152.7,
           "inr_close": 14124.3827
+        },
+        {
+          "date": "2026-12-11",
+          "close": 153.26,
+          "inr_close": 14214.2518
         }
       ]
     },
@@ -962245,6 +962515,11 @@
           "date": "2026-12-10",
           "close": 62.384,
           "inr_close": 5770.37
+        },
+        {
+          "date": "2026-12-11",
+          "close": 62.428,
+          "inr_close": 5789.9476
         }
       ]
     },
@@ -969826,6 +970101,11 @@
           "date": "2026-12-10",
           "close": 5.712,
           "inr_close": 528.3463
+        },
+        {
+          "date": "2026-12-11",
+          "close": 5.724,
+          "inr_close": 530.8781
         }
       ]
     },
@@ -977407,6 +977687,11 @@
           "date": "2026-12-10",
           "close": 5.865,
           "inr_close": 542.4984
+        },
+        {
+          "date": "2026-12-11",
+          "close": 5.876,
+          "inr_close": 544.9755
         }
       ]
     },
@@ -1129041,11 +1129326,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 1.3691,
-          "inr_close": 100.94
-        },
-        {
           "date": "2020-11-13",
           "close": 1.3775,
           "inr_close": 101.56
@@ -1140378,11 +1140658,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.4494,
-          "inr_close": 33.1359
-        },
-        {
           "date": "2020-11-13",
           "close": 0.4511,
           "inr_close": 33.2577
@@ -1147868,16 +1148143,6 @@
       "name": "Kotak Flexi Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-11",
-          "close": 0.5636,
-          "inr_close": 41.554
-        },
-        {
-          "date": "2020-11-12",
-          "close": 0.5623,
-          "inr_close": 41.459
-        },
         {
           "date": "2020-11-13",
           "close": 0.5658,
@@ -1162855,16 +1163120,6 @@
       "name": "HSBC Flexi Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-11",
-          "close": 1.3301,
-          "inr_close": 98.0633
-        },
-        {
-          "date": "2020-11-12",
-          "close": 1.3272,
-          "inr_close": 97.8533
-        },
         {
           "date": "2020-11-13",
           "close": 1.3344,
@@ -1191292,16 +1191547,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-11",
-          "close": 0.1649,
-          "inr_close": 12.1611
-        },
-        {
-          "date": "2020-11-12",
-          "close": 0.165,
-          "inr_close": 12.1652
-        },
-        {
           "date": "2020-11-13",
           "close": 0.1662,
           "inr_close": 12.2558
@@ -1198787,11 +1199032,6 @@
       "name": "Edelweiss Flexi Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.2284,
-          "inr_close": 16.84
-        },
         {
           "date": "2020-11-13",
           "close": 0.2296,
@@ -1207705,11 +1207945,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.1566,
-          "inr_close": 11.5466
-        },
-        {
           "date": "2020-11-13",
           "close": 0.1582,
           "inr_close": 11.6665
@@ -1215201,11 +1215436,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 11.57,
-          "inr_close": 853.02
-        },
-        {
           "date": "2020-11-13",
           "close": 11.6576,
           "inr_close": 859.48
@@ -1222691,11 +1222921,6 @@
       "name": "SBI FLEXICAP FUND - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.7587,
-          "inr_close": 55.9383
-        },
         {
           "date": "2020-11-13",
           "close": 0.7596,
@@ -1230222,11 +1230447,6 @@
       "name": "UTI - Flexi Cap Fund. - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 2.4532,
-          "inr_close": 180.8691
-        },
         {
           "date": "2020-11-13",
           "close": 2.4701,
@@ -1244370,11 +1244590,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.169,
-          "inr_close": 12.46
-        },
-        {
           "date": "2020-11-13",
           "close": 0.1698,
           "inr_close": 12.52
@@ -1251860,11 +1252075,6 @@
       "name": "Franklin India Flexi Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 9.0183,
-          "inr_close": 664.8867
-        },
         {
           "date": "2020-11-13",
           "close": 9.0385,
@@ -1289351,11 +1289561,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.6513,
-          "inr_close": 48.017
-        },
-        {
           "date": "2020-11-13",
           "close": 0.6557,
           "inr_close": 48.339
@@ -1296841,11 +1297046,6 @@
       "name": "HDFC Flexi Cap Fund - Direct Plan - Growth Option",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 9.091,
-          "inr_close": 670.249
-        },
         {
           "date": "2020-11-13",
           "close": 9.1503,
@@ -1320841,16 +1321041,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-11",
-          "close": 0.3265,
-          "inr_close": 24.07
-        },
-        {
-          "date": "2020-11-12",
-          "close": 0.3255,
-          "inr_close": 24.0
-        },
-        {
           "date": "2020-11-13",
           "close": 0.3269,
           "inr_close": 24.1
@@ -1328331,16 +1328521,6 @@
       "name": "LIC MF Flexi Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-11",
-          "close": 0.7313,
-          "inr_close": 53.9194
-        },
-        {
-          "date": "2020-11-12",
-          "close": 0.7303,
-          "inr_close": 53.8456
-        },
         {
           "date": "2020-11-13",
           "close": 0.7334,
@@ -1359349,11 +1359529,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.1575,
-          "inr_close": 11.6117
-        },
-        {
           "date": "2020-11-13",
           "close": 0.1584,
           "inr_close": 11.6782
@@ -1366839,11 +1367014,6 @@
       "name": "Taurus Flexi Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 1.5404,
-          "inr_close": 113.57
-        },
         {
           "date": "2020-11-13",
           "close": 1.5448,
@@ -1398945,11 +1399115,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.2238,
-          "inr_close": 16.5
-        },
-        {
           "date": "2020-11-13",
           "close": 0.2258,
           "inr_close": 16.65
@@ -1406430,11 +1406595,6 @@
       "name": "Invesco India Mid Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.8506,
-          "inr_close": 62.71
-        },
         {
           "date": "2020-11-13",
           "close": 0.8602,
@@ -1418067,11 +1418227,6 @@
       "name": "SBI MIDCAP FUND - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 1.1488,
-          "inr_close": 84.6985
-        },
         {
           "date": "2020-11-13",
           "close": 1.1541,
@@ -1430589,11 +1430744,6 @@
       "name": "ICICI Prudential Mid Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 1.4255,
-          "inr_close": 105.1
-        },
         {
           "date": "2020-11-13",
           "close": 1.4329,
@@ -1443326,11 +1443476,6 @@
       "name": "Mahindra Manulife Mid Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.1463,
-          "inr_close": 10.7829
-        },
         {
           "date": "2020-11-13",
           "close": 0.1474,
@@ -1461655,11 +1461800,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 17.6562,
-          "inr_close": 1301.7344
-        },
-        {
           "date": "2020-11-13",
           "close": 17.8081,
           "inr_close": 1312.9289
@@ -1469146,16 +1469286,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-11",
-          "close": 0.172,
-          "inr_close": 12.682
-        },
-        {
-          "date": "2020-11-12",
-          "close": 0.1718,
-          "inr_close": 12.669
-        },
-        {
           "date": "2020-11-13",
           "close": 0.1731,
           "inr_close": 12.764
@@ -1476641,11 +1476771,6 @@
       "name": "Kotak Mid Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.6464,
-          "inr_close": 47.655
-        },
         {
           "date": "2020-11-13",
           "close": 0.6521,
@@ -1496580,11 +1496705,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 6.457,
-          "inr_close": 476.055
-        },
-        {
           "date": "2020-11-13",
           "close": 6.5203,
           "inr_close": 480.7214
@@ -1504065,11 +1504185,6 @@
       "name": "Tata Mid Cap Fund - Direct Plan - Growth Option",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 2.2712,
-          "inr_close": 167.4511
-        },
         {
           "date": "2020-11-13",
           "close": 2.286,
@@ -1526579,11 +1526694,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.9286,
-          "inr_close": 68.462
-        },
-        {
           "date": "2020-11-13",
           "close": 0.9355,
           "inr_close": 68.973
@@ -1539021,11 +1539131,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 4.0071,
-          "inr_close": 295.43
-        },
-        {
           "date": "2020-11-13",
           "close": 4.0325,
           "inr_close": 297.3
@@ -1546511,11 +1546616,6 @@
       "name": "PGIM India Midcap Fund - Direct Plan - Direct Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.3464,
-          "inr_close": 25.54
-        },
         {
           "date": "2020-11-13",
           "close": 0.3497,
@@ -1554003,11 +1554103,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 14.7927,
-          "inr_close": 1090.617
-        },
-        {
           "date": "2020-11-13",
           "close": 14.9362,
           "inr_close": 1101.198
@@ -1561493,11 +1561588,6 @@
       "name": "Taurus Mid Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.6893,
-          "inr_close": 50.82
-        },
         {
           "date": "2020-11-13",
           "close": 0.6968,
@@ -1580663,11 +1580753,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.2292,
-          "inr_close": 16.9
-        },
-        {
           "date": "2020-11-13",
           "close": 0.2317,
           "inr_close": 17.08
@@ -1588148,11 +1588233,6 @@
       "name": "BANK OF INDIA SMALL CAP FUND - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.1991,
-          "inr_close": 14.68
-        },
         {
           "date": "2020-11-13",
           "close": 0.2013,
@@ -1599281,11 +1599361,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 1.1618,
-          "inr_close": 85.6528
-        },
-        {
           "date": "2020-11-13",
           "close": 1.171,
           "inr_close": 86.334
@@ -1606766,11 +1606841,6 @@
       "name": "ITI Small Cap Fund - Direct Plan - Growth Option",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.1342,
-          "inr_close": 9.8955
-        },
         {
           "date": "2020-11-13",
           "close": 0.1355,
@@ -1623320,11 +1623390,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.4657,
-          "inr_close": 34.3365
-        },
-        {
           "date": "2020-11-13",
           "close": 0.4717,
           "inr_close": 34.7734
@@ -1630810,11 +1630875,6 @@
       "name": "Invesco India Small Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.1594,
-          "inr_close": 11.75
-        },
         {
           "date": "2020-11-13",
           "close": 0.1615,
@@ -1644913,16 +1644973,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-11",
-          "close": 0.8504,
-          "inr_close": 62.7007
-        },
-        {
-          "date": "2020-11-12",
-          "close": 0.86,
-          "inr_close": 63.4036
-        },
-        {
           "date": "2020-11-13",
           "close": 0.8704,
           "inr_close": 64.1751
@@ -1655464,16 +1655514,6 @@
       "name": "DSP Small Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-11",
-          "close": 0.883,
-          "inr_close": 65.102
-        },
-        {
-          "date": "2020-11-12",
-          "close": 0.8923,
-          "inr_close": 65.784
-        },
         {
           "date": "2020-11-13",
           "close": 0.9065,
@@ -1669063,11 +1669103,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.1769,
-          "inr_close": 13.04
-        },
-        {
           "date": "2020-11-13",
           "close": 0.1785,
           "inr_close": 13.16
@@ -1676599,11 +1676634,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.6322,
-          "inr_close": 46.6131
-        },
-        {
           "date": "2020-11-13",
           "close": 0.6385,
           "inr_close": 47.0735
@@ -1684089,11 +1684119,6 @@
       "name": "Edelweiss Small Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.1814,
-          "inr_close": 13.373
-        },
         {
           "date": "2020-11-13",
           "close": 0.1837,
@@ -1695421,11 +1695446,6 @@
       "name": "Axis Small Cap Fund - Direct Plan - Growth Option",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.5143,
-          "inr_close": 37.92
-        },
         {
           "date": "2020-11-13",
           "close": 0.5207,
@@ -1707934,16 +1707954,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-11",
-          "close": 0.9043,
-          "inr_close": 66.6685
-        },
-        {
-          "date": "2020-11-12",
-          "close": 0.9099,
-          "inr_close": 67.0874
-        },
-        {
           "date": "2020-11-13",
           "close": 0.9209,
           "inr_close": 67.8975
@@ -1715479,11 +1715489,6 @@
       "name": "ICICI Prudential Small Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.387,
-          "inr_close": 28.53
-        },
         {
           "date": "2020-11-13",
           "close": 0.3914,
@@ -1730327,11 +1730332,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-12",
-          "close": 0.1668,
-          "inr_close": 12.3
-        },
-        {
           "date": "2020-11-13",
           "close": 0.1683,
           "inr_close": 12.41
@@ -1737817,11 +1737817,6 @@
       "name": "Franklin India Small Cap Fund - Direct Plan - Growth",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.7509,
-          "inr_close": 55.3612
-        },
         {
           "date": "2020-11-13",
           "close": 0.7568,
@@ -1745309,16 +1745304,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-11",
-          "close": 1.2628,
-          "inr_close": 93.105
-        },
-        {
-          "date": "2020-11-12",
-          "close": 1.2729,
-          "inr_close": 93.846
-        },
-        {
           "date": "2020-11-13",
           "close": 1.2847,
           "inr_close": 94.72
@@ -1752805,16 +1752790,6 @@
       "currency": "INR",
       "points": [
         {
-          "date": "2020-11-11",
-          "close": 0.5772,
-          "inr_close": 42.554
-        },
-        {
-          "date": "2020-11-12",
-          "close": 0.5869,
-          "inr_close": 43.272
-        },
-        {
           "date": "2020-11-13",
           "close": 0.5934,
           "inr_close": 43.751
@@ -1760300,11 +1760275,6 @@
       "name": "Tata Small Cap Fund - Direct Plan - Growth Option",
       "currency": "INR",
       "points": [
-        {
-          "date": "2020-11-12",
-          "close": 0.1614,
-          "inr_close": 11.8995
-        },
         {
           "date": "2020-11-13",
           "close": 0.1626,
