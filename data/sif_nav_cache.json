@@ -1,6 +1,6 @@
 {
-  "refresh_key": "2026-12-16-pm",
-  "fetched_at": "2026-12-16T18:21:16.333405Z",
+  "refresh_key": "2026-12-17-am",
+  "fetched_at": "2026-12-17T06:27:41.341906Z",
   "schemes": [
     {
       "row_number": 2,
@@ -8,16 +8,16 @@
       "Scheme Name": "Altiva Hybrid Long-Short Fund - Direct Plan - Growth",
       "inception_date": "24-10-2025",
       "inception_nav": 10,
-      "current_nav": 11.1899,
-      "current_date": "14-12-2026",
-      "val_1m": 10.0577,
-      "val_3m": 10.0512,
-      "val_6m": 10.43,
-      "return_ytd": 8.6,
-      "return_1m": 0.58,
-      "return_3m": 0.51,
-      "return_6m": 4.3,
-      "return_si": 11.9,
+      "current_nav": 11.1805,
+      "current_date": "16-12-2026",
+      "val_1m": 10.0489,
+      "val_3m": 10.0964,
+      "val_6m": 10.3992,
+      "return_ytd": 8.51,
+      "return_1m": 0.49,
+      "return_3m": 0.96,
+      "return_6m": 3.99,
+      "return_si": 11.81,
       "AMC": "Edelweiss Mutual Fund",
       "amc_short": "Edelweiss"
     },
@@ -27,16 +27,16 @@
       "Scheme Name": "Diviniti Equity Long Short Fund - Direct Plan Growth Option",
       "inception_date": "03-12-2025",
       "inception_nav": 1000,
-      "current_nav": 950.5058,
-      "current_date": "14-12-2026",
-      "val_1m": 10.2254,
-      "val_3m": 10.3735,
-      "val_6m": 10.2772,
-      "return_ytd": -5.4,
-      "return_1m": 2.25,
-      "return_3m": 3.73,
-      "return_6m": 2.77,
-      "return_si": -4.95,
+      "current_nav": 943.8586,
+      "current_date": "16-12-2026",
+      "val_1m": 10.169,
+      "val_3m": 10.4505,
+      "val_6m": 10.0886,
+      "return_ytd": -6.06,
+      "return_1m": 1.69,
+      "return_3m": 4.5,
+      "return_6m": 0.89,
+      "return_si": -5.61,
       "AMC": "ITI Mutual Funds",
       "amc_short": "ITI"
     },
@@ -46,16 +46,16 @@
       "Scheme Name": "Titanium Hybrid Long-Short Fund Direct Plan Growth",
       "inception_date": "17-12-2025",
       "inception_nav": 10,
-      "current_nav": 10.7868,
-      "current_date": "14-12-2026",
-      "val_1m": 10.1349,
-      "val_3m": 10.5813,
-      "val_6m": 10.7777,
-      "return_ytd": 7.18,
-      "return_1m": 1.35,
+      "current_nav": 10.73,
+      "current_date": "16-12-2026",
+      "val_1m": 10.0418,
+      "val_3m": 10.5811,
+      "val_6m": 10.5963,
+      "return_ytd": 6.61,
+      "return_1m": 0.42,
       "return_3m": 5.81,
-      "return_6m": 7.78,
-      "return_si": 7.87,
+      "return_6m": 5.96,
+      "return_si": 7.3,
       "AMC": "Tata Asset Management",
       "amc_short": "Tata"
     },
@@ -65,16 +65,16 @@
       "Scheme Name": "Magnum Hybrid Long Short Fund - Direct  Plan - Growth",
       "inception_date": "29-10-2025",
       "inception_nav": 10,
-      "current_nav": 10.7052,
-      "current_date": "14-12-2026",
-      "val_1m": 10.1561,
-      "val_3m": 10.1673,
-      "val_6m": 10.373,
-      "return_ytd": 4.56,
-      "return_1m": 1.56,
-      "return_3m": 1.67,
-      "return_6m": 3.73,
-      "return_si": 7.05,
+      "current_nav": 10.6889,
+      "current_date": "16-12-2026",
+      "val_1m": 10.1173,
+      "val_3m": 10.2081,
+      "val_6m": 10.2856,
+      "return_ytd": 4.41,
+      "return_1m": 1.17,
+      "return_3m": 2.08,
+      "return_6m": 2.86,
+      "return_si": 6.89,
       "AMC": "SBI Mutual Fund",
       "amc_short": "SBI"
     },
@@ -84,16 +84,16 @@
       "Scheme Name": "qsif Equity Ex-Top 100 Long-Short Fund - Growth Option - Direct Plan",
       "inception_date": "13-11-2025",
       "inception_nav": 10,
-      "current_nav": 11.5281,
-      "current_date": "14-12-2026",
-      "val_1m": 9.6549,
-      "val_3m": 10.0354,
-      "val_6m": 11.4592,
-      "return_ytd": 16.47,
-      "return_1m": -3.45,
-      "return_3m": 0.35,
-      "return_6m": 14.59,
-      "return_si": 15.28,
+      "current_nav": 11.4885,
+      "current_date": "16-12-2026",
+      "val_1m": 9.7768,
+      "val_3m": 10.0531,
+      "val_6m": 11.112,
+      "return_ytd": 16.07,
+      "return_1m": -2.23,
+      "return_3m": 0.53,
+      "return_6m": 11.12,
+      "return_si": 14.89,
       "AMC": "Quant Mutual Fund",
       "amc_short": "Quant"
     },
@@ -103,16 +103,16 @@
       "Scheme Name": "qsif Hybrid Long-Short Fund - Growth Option - Direct Plan",
       "inception_date": "20-10-2025",
       "inception_nav": 10,
-      "current_nav": 12.9285,
-      "current_date": "14-12-2026",
-      "val_1m": 9.7989,
-      "val_3m": 9.7831,
-      "val_6m": 12.3327,
-      "return_ytd": 29.08,
-      "return_1m": -2.01,
-      "return_3m": -2.17,
-      "return_6m": 23.33,
-      "return_si": 29.28,
+      "current_nav": 12.8644,
+      "current_date": "16-12-2026",
+      "val_1m": 9.7844,
+      "val_3m": 9.7452,
+      "val_6m": 12.1829,
+      "return_ytd": 28.44,
+      "return_1m": -2.16,
+      "return_3m": -2.55,
+      "return_6m": 21.83,
+      "return_si": 28.64,
       "AMC": "Quant Mutual Fund",
       "amc_short": "Quant"
     },
@@ -122,16 +122,16 @@
       "Scheme Name": "qsif Equity Long Short Fund - Growth Option - Direct Plan",
       "inception_date": "08-10-2025",
       "inception_nav": 10,
-      "current_nav": 11.2081,
-      "current_date": "14-12-2026",
-      "val_1m": 9.7578,
-      "val_3m": 10.1389,
-      "val_6m": 10.7946,
-      "return_ytd": 10.88,
-      "return_1m": -2.42,
-      "return_3m": 1.39,
-      "return_6m": 7.95,
-      "return_si": 12.08,
+      "current_nav": 11.1421,
+      "current_date": "16-12-2026",
+      "val_1m": 9.6757,
+      "val_3m": 10.1081,
+      "val_6m": 10.6145,
+      "return_ytd": 10.23,
+      "return_1m": -3.24,
+      "return_3m": 1.08,
+      "return_6m": 6.14,
+      "return_si": 11.42,
       "AMC": "Quant Mutual Fund",
       "amc_short": "Quant"
     },
@@ -144,12 +144,12 @@
       "current_nav": 10.6442,
       "current_date": "23-09-2026",
       "val_1m": 10,
-      "val_3m": 10.0637,
-      "val_6m": 10.6891,
+      "val_3m": 10.2205,
+      "val_6m": 10.5069,
       "return_ytd": "",
       "return_1m": "",
-      "return_3m": 0.64,
-      "return_6m": 6.89,
+      "return_3m": 2.2,
+      "return_6m": 5.07,
       "return_si": 6.44,
       "AMC": "ICICI Prudential Mutual Fund",
       "amc_short": "ICICI"
@@ -163,12 +163,12 @@
       "current_nav": 10.48,
       "current_date": "23-09-2026",
       "val_1m": 10,
-      "val_3m": 10.1158,
-      "val_6m": 10.5645,
+      "val_3m": 10.2644,
+      "val_6m": 10.4071,
       "return_ytd": "",
       "return_1m": "",
-      "return_3m": 1.16,
-      "return_6m": 5.65,
+      "return_3m": 2.64,
+      "return_6m": 4.07,
       "return_si": 4.8,
       "AMC": "ICICI Prudential Mutual Fund",
       "amc_short": "ICICI"
@@ -179,16 +179,16 @@
       "Scheme Name": "Arudha Hybrid Long-Short Fund-Direct Plan-Growth",
       "inception_date": "04-02-2026",
       "inception_nav": 10,
-      "current_nav": 10.528,
-      "current_date": "14-12-2026",
-      "val_1m": 10.0487,
-      "val_3m": 10.1202,
-      "val_6m": 10.2863,
+      "current_nav": 10.522,
+      "current_date": "16-12-2026",
+      "val_1m": 10.0334,
+      "val_3m": 10.1115,
+      "val_6m": 10.2634,
       "return_ytd": "",
-      "return_1m": 0.49,
-      "return_3m": 1.2,
-      "return_6m": 2.86,
-      "return_si": 5.28,
+      "return_1m": 0.33,
+      "return_3m": 1.11,
+      "return_6m": 2.63,
+      "return_si": 5.22,
       "AMC": "Bandhan Mutual Fund",
       "amc_short": "Bandhan"
     },
@@ -198,16 +198,16 @@
       "Scheme Name": "DynaSIF Equity Long - Short Fund - Direct Plan - Growth Option",
       "inception_date": "4-Mar-2026",
       "inception_nav": 10,
-      "current_nav": 10.6573,
-      "current_date": "14-12-2026",
-      "val_1m": 9.999,
-      "val_3m": 10.1636,
-      "val_6m": 10.4019,
+      "current_nav": 10.5631,
+      "current_date": "16-12-2026",
+      "val_1m": 9.9511,
+      "val_3m": 10.1965,
+      "val_6m": 10.1127,
       "return_ytd": "",
-      "return_1m": -0.01,
-      "return_3m": 1.64,
-      "return_6m": 4.02,
-      "return_si": 6.57,
+      "return_1m": -0.49,
+      "return_3m": 1.97,
+      "return_6m": 1.13,
+      "return_si": 5.63,
       "AMC": "360 ONE Mutual Fund",
       "amc_short": "360ONE"
     },
@@ -217,16 +217,16 @@
       "Scheme Name": "Arudha Equity Long-Short Fund-Direct Plan-Growth",
       "inception_date": "30-03-2026",
       "inception_nav": 10,
-      "current_nav": 10.753,
-      "current_date": "14-12-2026",
-      "val_1m": 10.1043,
-      "val_3m": 10.3166,
-      "val_6m": 10.6328,
+      "current_nav": 10.69,
+      "current_date": "16-12-2026",
+      "val_1m": 10.0432,
+      "val_3m": 10.3565,
+      "val_6m": 10.4446,
       "return_ytd": "",
-      "return_1m": 1.04,
-      "return_3m": 3.17,
-      "return_6m": 6.33,
-      "return_si": 7.53,
+      "return_1m": 0.43,
+      "return_3m": 3.57,
+      "return_6m": 4.45,
+      "return_si": 6.9,
       "AMC": "Bandhan Mutual Fund",
       "amc_short": "Bandhan"
     },
@@ -236,16 +236,16 @@
       "Scheme Name": "DynaSIF Active Asset Allocator Long- Short Fund - Direct Plan - Growth Option",
       "inception_date": "30-03-2026",
       "inception_nav": 10,
-      "current_nav": 10.511,
-      "current_date": "11-12-2026",
-      "val_1m": 9.997,
-      "val_3m": 9.9624,
-      "val_6m": 10.3204,
+      "current_nav": 10.4974,
+      "current_date": "15-12-2026",
+      "val_1m": 9.9943,
+      "val_3m": 9.966,
+      "val_6m": 10.209,
       "return_ytd": "",
-      "return_1m": -0.03,
-      "return_3m": -0.38,
-      "return_6m": 3.2,
-      "return_si": 5.11,
+      "return_1m": -0.06,
+      "return_3m": -0.34,
+      "return_6m": 2.09,
+      "return_si": 4.97,
       "AMC": "360 ONE Asset",
       "amc_short": "360ONE"
     },
@@ -255,16 +255,16 @@
       "Scheme Name": "Apex Hybrid Long-Short Fund-Direct Growth",
       "inception_date": "31-03-2026",
       "inception_nav": 10,
-      "current_nav": 11.1009,
-      "current_date": "14-12-2026",
-      "val_1m": 10.0919,
-      "val_3m": 10.3171,
-      "val_6m": 10.9046,
+      "current_nav": 11.0787,
+      "current_date": "16-12-2026",
+      "val_1m": 10.0663,
+      "val_3m": 10.3199,
+      "val_6m": 10.8402,
       "return_ytd": "",
-      "return_1m": 0.92,
-      "return_3m": 3.17,
-      "return_6m": 9.05,
-      "return_si": 11.01,
+      "return_1m": 0.66,
+      "return_3m": 3.2,
+      "return_6m": 8.4,
+      "return_si": 10.79,
       "AMC": "Aditya Birla Capital Asset Management",
       "amc_short": "AdityaBirla"
     },
@@ -274,16 +274,16 @@
       "Scheme Name": "qsif Active Asset Allocator Long-Short Fund - Growth Option - Direct Plan",
       "inception_date": "24-04-2026",
       "inception_nav": 10,
-      "current_nav": 12.9515,
-      "current_date": "11-12-2026",
-      "val_1m": 9.8274,
-      "val_3m": 9.7595,
-      "val_6m": 12.6679,
+      "current_nav": 12.898,
+      "current_date": "15-12-2026",
+      "val_1m": 9.8309,
+      "val_3m": 9.726,
+      "val_6m": 12.4533,
       "return_ytd": "",
-      "return_1m": -1.73,
-      "return_3m": -2.4,
-      "return_6m": 26.68,
-      "return_si": 29.51,
+      "return_1m": -1.69,
+      "return_3m": -2.74,
+      "return_6m": 24.53,
+      "return_si": 28.98,
       "AMC": "Quant Mutual Fund",
       "amc_short": "Quant"
     },
@@ -293,16 +293,16 @@
       "Scheme Name": "WSIF Equity Long-Short Fund - Direct Growth",
       "inception_date": "11-05-2026",
       "inception_nav": 10,
-      "current_nav": 11.038,
-      "current_date": "14-12-2026",
-      "val_1m": 10.1942,
-      "val_3m": 10.5997,
-      "val_6m": 11.0581,
+      "current_nav": 10.9992,
+      "current_date": "16-12-2026",
+      "val_1m": 10.24,
+      "val_3m": 10.6786,
+      "val_6m": 10.7216,
       "return_ytd": "",
-      "return_1m": 1.94,
-      "return_3m": 6,
-      "return_6m": 10.58,
-      "return_si": 10.38,
+      "return_1m": 2.4,
+      "return_3m": 6.79,
+      "return_6m": 7.22,
+      "return_si": 9.99,
       "AMC": "The Wealth Company Mutual Fund",
       "amc_short": "Wealth"
     },
@@ -312,16 +312,16 @@
       "Scheme Name": "qsif Sector Rotation Long-Short Fund - Growth Option - Direct Plan",
       "inception_date": "18-05-2026",
       "inception_nav": 10,
-      "current_nav": 10.5212,
-      "current_date": "14-12-2026",
-      "val_1m": 9.7316,
-      "val_3m": 10.1363,
-      "val_6m": 10.4758,
+      "current_nav": 10.6076,
+      "current_date": "16-12-2026",
+      "val_1m": 9.8761,
+      "val_3m": 10.3043,
+      "val_6m": 10.4576,
       "return_ytd": "",
-      "return_1m": -2.68,
-      "return_3m": 1.36,
-      "return_6m": 4.76,
-      "return_si": 5.21,
+      "return_1m": -1.24,
+      "return_3m": 3.04,
+      "return_6m": 4.58,
+      "return_si": 6.08,
       "AMC": "Quant Mutual Fund",
       "amc_short": "Quant"
     },
@@ -331,16 +331,16 @@
       "Scheme Name": "Titanium Equity Long-Short Fund Direct Growth",
       "inception_date": "20-05-2026",
       "inception_nav": 10,
-      "current_nav": 10.9269,
-      "current_date": "14-12-2026",
-      "val_1m": 10.1117,
-      "val_3m": 10.4872,
-      "val_6m": 10.8962,
+      "current_nav": 10.8586,
+      "current_date": "16-12-2026",
+      "val_1m": 10.0242,
+      "val_3m": 10.4833,
+      "val_6m": 10.6374,
       "return_ytd": "",
-      "return_1m": 1.12,
-      "return_3m": 4.87,
-      "return_6m": 8.96,
-      "return_si": 9.27,
+      "return_1m": 0.24,
+      "return_3m": 4.83,
+      "return_6m": 6.37,
+      "return_si": 8.59,
       "AMC": "Tata Mutual Fund",
       "amc_short": "Tata"
     },
@@ -350,16 +350,16 @@
       "Scheme Name": "Arthaya Equity Long Short Fund - Direct Plan - Growth Option",
       "inception_date": "29-05-2026",
       "inception_nav": 10,
-      "current_nav": 10.7729,
-      "current_date": "14-12-2026",
-      "val_1m": 10.3139,
-      "val_3m": 10.9109,
-      "val_6m": 10.7191,
+      "current_nav": 10.6252,
+      "current_date": "16-12-2026",
+      "val_1m": 10.1504,
+      "val_3m": 10.8219,
+      "val_6m": 10.5342,
       "return_ytd": "",
-      "return_1m": 3.14,
-      "return_3m": 9.11,
-      "return_6m": 7.19,
-      "return_si": 7.73,
+      "return_1m": 1.5,
+      "return_3m": 8.22,
+      "return_6m": 5.34,
+      "return_si": 6.25,
       "AMC": "Union Mutual Fund",
       "amc_short": "Union"
     },
@@ -369,16 +369,16 @@
       "Scheme Name": "Sapphire Equity Long-Short SIF - Direct - Growth",
       "inception_date": "29-04-2026",
       "inception_nav": 1000,
-      "current_nav": 1043.1332,
-      "current_date": "14-12-2026",
-      "val_1m": 10.1523,
-      "val_3m": 10.4925,
-      "val_6m": 10.5453,
+      "current_nav": 1031.4247,
+      "current_date": "16-12-2026",
+      "val_1m": 10.0467,
+      "val_3m": 10.5183,
+      "val_6m": 10.2898,
       "return_ytd": "",
-      "return_1m": 1.52,
-      "return_3m": 4.92,
-      "return_6m": 5.45,
-      "return_si": 4.31,
+      "return_1m": 0.47,
+      "return_3m": 5.18,
+      "return_6m": 2.9,
+      "return_si": 3.14,
       "AMC": "Franklin Templeton Mutual Fund",
       "amc_short": "Franklin"
     },
@@ -388,16 +388,16 @@
       "Scheme Name": "Platinum Hybrid Long-Short Fund - Direct Plan - Growth",
       "inception_date": "11-06-2026",
       "inception_nav": 10,
-      "current_nav": 10.409,
-      "current_date": "14-12-2026",
-      "val_1m": 10.1235,
-      "val_3m": 10.236,
-      "val_6m": 10.3799,
+      "current_nav": 10.379,
+      "current_date": "16-12-2026",
+      "val_1m": 10.063,
+      "val_3m": 10.2418,
+      "val_6m": 10.3099,
       "return_ytd": "",
-      "return_1m": 1.24,
-      "return_3m": 2.36,
-      "return_6m": 3.8,
-      "return_si": 4.09,
+      "return_1m": 0.63,
+      "return_3m": 2.42,
+      "return_6m": 3.1,
+      "return_si": 3.79,
       "AMC": "Mirae Asset Mutual Fund",
       "amc_short": "Mirae"
     },
@@ -407,16 +407,16 @@
       "Scheme Name": "WSIF Equity Ex-Top 100 Long-Short Fund - Direct Growth",
       "inception_date": "11-05-2026",
       "inception_nav": 10,
-      "current_nav": 11.0564,
-      "current_date": "14-12-2026",
-      "val_1m": 10.2196,
-      "val_3m": 10.3676,
-      "val_6m": 11.0292,
+      "current_nav": 11.0359,
+      "current_date": "16-12-2026",
+      "val_1m": 10.2705,
+      "val_3m": 10.4699,
+      "val_6m": 10.6949,
       "return_ytd": "",
-      "return_1m": 2.2,
-      "return_3m": 3.68,
-      "return_6m": 10.29,
-      "return_si": 10.56,
+      "return_1m": 2.71,
+      "return_3m": 4.7,
+      "return_6m": 6.95,
+      "return_si": 10.36,
       "AMC": "The Wealth Company Mutual Fund",
       "amc_short": "Wealth"
     },
@@ -429,12 +429,12 @@
       "current_nav": 10.4491,
       "current_date": "23-09-2026",
       "val_1m": 10,
-      "val_3m": 10.0833,
-      "val_6m": 10.4221,
+      "val_3m": 10.1065,
+      "val_6m": 10.397,
       "return_ytd": "",
       "return_1m": "",
-      "return_3m": 0.83,
-      "return_6m": 4.22,
+      "return_3m": 1.06,
+      "return_6m": 3.97,
       "return_si": 4.49,
       "AMC": "ICICI Prudential Mutual Fund",
       "amc_short": "ICICI"
@@ -448,12 +448,12 @@
       "current_nav": 10.87,
       "current_date": "23-09-2026",
       "val_1m": 10,
-      "val_3m": 10.0555,
-      "val_6m": 10.8483,
+      "val_3m": 10.2644,
+      "val_6m": 10.7517,
       "return_ytd": "",
       "return_1m": "",
-      "return_3m": 0.56,
-      "return_6m": 8.48,
+      "return_3m": 2.64,
+      "return_6m": 7.52,
       "return_si": 8.7,
       "AMC": "ICICI Prudential Mutual Fund",
       "amc_short": "ICICI"
@@ -464,16 +464,16 @@
       "Scheme Name": "Altiva Equity Ex- Top 100 Long - Short Fund - Direct Plan - Growth",
       "inception_date": "10-06-2026",
       "inception_nav": 10,
-      "current_nav": 10.888,
-      "current_date": "14-12-2026",
-      "val_1m": 10.155,
-      "val_3m": 9.8543,
-      "val_6m": 10.7481,
+      "current_nav": 10.8363,
+      "current_date": "16-12-2026",
+      "val_1m": 10.1412,
+      "val_3m": 10.1062,
+      "val_6m": 10.4914,
       "return_ytd": "",
-      "return_1m": 1.55,
-      "return_3m": -1.46,
-      "return_6m": 7.48,
-      "return_si": 8.88,
+      "return_1m": 1.41,
+      "return_3m": 1.06,
+      "return_6m": 4.91,
+      "return_si": 8.36,
       "AMC": "Edelweiss Mutual Fund",
       "amc_short": "Edelweiss"
     },
@@ -483,16 +483,16 @@
       "Scheme Name": "Prism Hybrid Long-Short Fund - Direct Plan - Growth Option",
       "inception_date": "27-07-2026",
       "inception_nav": 10,
-      "current_nav": 10.3865,
-      "current_date": "14-12-2026",
-      "val_1m": 10.056,
-      "val_3m": 10.1775,
+      "current_nav": 10.3585,
+      "current_date": "16-12-2026",
+      "val_1m": 10.0248,
+      "val_3m": 10.1564,
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 0.56,
-      "return_3m": 1.77,
+      "return_1m": 0.25,
+      "return_3m": 1.56,
       "return_6m": "",
-      "return_si": 3.86,
+      "return_si": 3.58,
       "AMC": "Jio BlackRock Asset Management Private Limited",
       "amc_short": "JioBlackRock"
     },
@@ -502,16 +502,16 @@
       "Scheme Name": "RedHex Hybrid Long-Short Fund - Direct - Growth",
       "inception_date": "25-06-2026",
       "inception_nav": 10,
-      "current_nav": 10.3764,
-      "current_date": "14-12-2026",
-      "val_1m": 10.0529,
-      "val_3m": 10.1525,
+      "current_nav": 10.3682,
+      "current_date": "16-12-2026",
+      "val_1m": 10.035,
+      "val_3m": 10.1333,
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 0.53,
-      "return_3m": 1.53,
+      "return_1m": 0.35,
+      "return_3m": 1.33,
       "return_6m": "",
-      "return_si": 3.76,
+      "return_si": 3.68,
       "AMC": "HSBC Mutual Fund",
       "amc_short": "HSBC"
     },
@@ -521,16 +521,16 @@
       "Scheme Name": "Summit Equity Long-Short Fund - Direct Plan - Growth",
       "inception_date": "24-07-2026",
       "inception_nav": 10,
-      "current_nav": 11.37,
-      "current_date": "14-12-2026",
-      "val_1m": 10.327,
-      "val_3m": 10.8908,
+      "current_nav": 11.3,
+      "current_date": "16-12-2026",
+      "val_1m": 10.2821,
+      "val_3m": 11.0029,
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 3.27,
-      "return_3m": 8.91,
+      "return_1m": 2.82,
+      "return_3m": 10.03,
       "return_6m": "",
-      "return_si": 13.7,
+      "return_si": 13,
       "AMC": "Invesco Mutual Fund",
       "amc_short": "Invesco"
     },
@@ -540,16 +540,16 @@
       "Scheme Name": "DynaSIF Equity Ex-Top 100 Long - Short Fund - Direct Plan - Growth Option",
       "inception_date": "29-06-2026",
       "inception_nav": 10,
-      "current_nav": 11.3785,
-      "current_date": "14-12-2026",
-      "val_1m": 9.8759,
-      "val_3m": 9.9919,
+      "current_nav": 11.2134,
+      "current_date": "16-12-2026",
+      "val_1m": 9.8639,
+      "val_3m": 10.164,
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": -1.24,
-      "return_3m": -0.08,
+      "return_1m": -1.36,
+      "return_3m": 1.64,
       "return_6m": "",
-      "return_si": 13.79,
+      "return_si": 12.13,
       "AMC": "360 ONE Mutual Fund",
       "amc_short": "360ONE"
     },
@@ -559,16 +559,16 @@
       "Scheme Name": "INFINITY HYBRID LONG-SHORT FUND-DIRECT - GROWTH",
       "inception_date": "09-07-2026",
       "inception_nav": 10,
-      "current_nav": 10.68,
-      "current_date": "14-12-2026",
-      "val_1m": 10.1136,
-      "val_3m": 10.3059,
+      "current_nav": 10.672,
+      "current_date": "16-12-2026",
+      "val_1m": 10.0946,
+      "val_3m": 10.3361,
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 1.14,
-      "return_3m": 3.06,
+      "return_1m": 0.95,
+      "return_3m": 3.36,
       "return_6m": "",
-      "return_si": 6.8,
+      "return_si": 6.72,
       "AMC": "Kotak Mutual Fund",
       "amc_short": "Kotak"
     },
@@ -578,16 +578,16 @@
       "Scheme Name": "Apex Equity Ex-Top 100 Long-short Fund",
       "inception_date": "24 Sep 2026",
       "inception_nav": 10,
-      "current_nav": 10.36,
-      "current_date": "14-12-2026",
-      "val_1m": 10.2982,
+      "current_nav": 10.35,
+      "current_date": "16-12-2026",
+      "val_1m": 10.2475,
       "val_3m": "",
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 2.98,
+      "return_1m": 2.48,
       "return_3m": "",
       "return_6m": "",
-      "return_si": 3.6,
+      "return_si": 3.5,
       "AMC": "Aditya Birla Sun Life AMC Limited",
       "amc_short": "ABSL"
     },
@@ -597,16 +597,16 @@
       "Scheme Name": "Magnum Equity Ex-Top 100 Long Short Fund",
       "inception_date": "24 Sep 2026",
       "inception_nav": 10,
-      "current_nav": 10.2601,
-      "current_date": "14-12-2026",
-      "val_1m": 10.1574,
+      "current_nav": 10.1758,
+      "current_date": "16-12-2026",
+      "val_1m": 10.1517,
       "val_3m": "",
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 1.57,
+      "return_1m": 1.52,
       "return_3m": "",
       "return_6m": "",
-      "return_si": 2.6,
+      "return_si": 1.76,
       "AMC": "SBI Funds Management Limited",
       "amc_short": "SBI"
     },
@@ -616,16 +616,16 @@
       "Scheme Name": "Apex Equity Long-Short Fund",
       "inception_date": "24 Sep 2026",
       "inception_nav": 10,
-      "current_nav": 10.77,
-      "current_date": "14-12-2026",
-      "val_1m": 10.2279,
+      "current_nav": 10.75,
+      "current_date": "16-12-2026",
+      "val_1m": 10.1799,
       "val_3m": "",
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 2.28,
+      "return_1m": 1.8,
       "return_3m": "",
       "return_6m": "",
-      "return_si": 7.7,
+      "return_si": 7.5,
       "AMC": "Aditya Birla Sun Life AMC Limited",
       "amc_short": "ABSL"
     },
@@ -635,16 +635,16 @@
       "Scheme Name": "Summit Active Asset Allocator Long-Short Fund",
       "inception_date": "04 Nov 2026",
       "inception_nav": 10,
-      "current_nav": 10.1156,
-      "current_date": "11-12-2026",
-      "val_1m": 10.0954,
+      "current_nav": 10.1135,
+      "current_date": "15-12-2026",
+      "val_1m": 10.0732,
       "val_3m": "",
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 0.95,
+      "return_1m": 0.73,
       "return_3m": "",
       "return_6m": "",
-      "return_si": 1.16,
+      "return_si": 1.14,
       "AMC": "Invesco Mutual Fund",
       "amc_short": "Invesco"
     },
@@ -654,16 +654,16 @@
       "Scheme Name": "Select Equity Ex-Top 100 Long-Short Fund",
       "inception_date": "11 Nov 2026",
       "inception_nav": 10,
-      "current_nav": 10.3094,
-      "current_date": "14-12-2026",
-      "val_1m": 10.1377,
+      "current_nav": 10.2116,
+      "current_date": "16-12-2026",
+      "val_1m": 10.0742,
       "val_3m": "",
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 1.38,
+      "return_1m": 0.74,
       "return_3m": "",
       "return_6m": "",
-      "return_si": 3.09,
+      "return_si": 2.12,
       "AMC": "Sundaram Mutual Fund",
       "amc_short": "Sundaram"
     },
@@ -673,16 +673,16 @@
       "Scheme Name": "MSIF Equity Long-Short Fund",
       "inception_date": "26 Oct 2026",
       "inception_nav": 10,
-      "current_nav": 10.5166,
-      "current_date": "14-12-2026",
-      "val_1m": 10.1218,
+      "current_nav": 10.4641,
+      "current_date": "16-12-2026",
+      "val_1m": 10.0492,
       "val_3m": "",
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 1.22,
+      "return_1m": 0.49,
       "return_3m": "",
       "return_6m": "",
-      "return_si": 5.17,
+      "return_si": 4.64,
       "AMC": "Mahindra Manulife Mutual Fund",
       "amc_short": "Mahindra"
     },
@@ -692,16 +692,16 @@
       "Scheme Name": "Eminence Hybrid Long Short Fund",
       "inception_date": "09 Nov 2026",
       "inception_nav": 10,
-      "current_nav": 10.0458,
-      "current_date": "14-12-2026",
-      "val_1m": 10.0336,
+      "current_nav": 10.0373,
+      "current_date": "16-12-2026",
+      "val_1m": 10.0271,
       "val_3m": "",
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 0.34,
+      "return_1m": 0.27,
       "return_3m": "",
       "return_6m": "",
-      "return_si": 0.46,
+      "return_si": 0.37,
       "AMC": "AlphaGrep Mutual Fund",
       "amc_short": "AlphaGrep"
     }
@@ -2199,6 +2199,10 @@
       {
         "date": "2026-12-14",
         "nav": 11.2081
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 11.1421
       }
     ],
     "SIF-107": [
@@ -3021,6 +3025,10 @@
       {
         "date": "2026-12-14",
         "nav": 11.0564
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 11.0359
       }
     ],
     "SIF-108": [
@@ -3843,6 +3851,10 @@
       {
         "date": "2026-12-14",
         "nav": 11.038
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.9992
       }
     ],
     "SIF-112": [
@@ -4589,6 +4601,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.7729
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.6252
       }
     ],
     "SIF-116": [
@@ -5379,6 +5395,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.5212
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.6076
       }
     ],
     "SIF-120": [
@@ -6077,6 +6097,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.888
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.8363
       }
     ],
     "SIF-125": [
@@ -7463,6 +7487,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.3764
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.3682
       }
     ],
     "SIF-134": [
@@ -8157,6 +8185,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.409
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.379
       }
     ],
     "SIF-139": [
@@ -8663,6 +8695,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.3865
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.3585
       }
     ],
     "SIF-14": [
@@ -10117,6 +10153,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.7052
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.6889
       }
     ],
     "SIF-140": [
@@ -10735,6 +10775,10 @@
       {
         "date": "2026-12-14",
         "nav": 11.3785
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 11.2134
       }
     ],
     "SIF-145": [
@@ -11309,6 +11353,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.68
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.672
       }
     ],
     "SIF-149": [
@@ -11827,6 +11875,10 @@
       {
         "date": "2026-12-14",
         "nav": 11.37
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 11.3
       }
     ],
     "SIF-153": [
@@ -12153,6 +12205,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.77
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.75
       }
     ],
     "SIF-155": [
@@ -12479,6 +12535,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.36
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.35
       }
     ],
     "SIF-159": [
@@ -12805,6 +12865,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.2601
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.1758
       }
     ],
     "SIF-172": [
@@ -13007,6 +13071,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.5166
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.4641
       }
     ],
     "SIF-175": [
@@ -13169,6 +13237,10 @@
       {
         "date": "2026-12-11",
         "nav": 10.1156
+      },
+      {
+        "date": "2026-12-15",
+        "nav": 10.1135
       }
     ],
     "SIF-181": [
@@ -13315,6 +13387,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.0458
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.0373
       }
     ],
     "SIF-186": [
@@ -13453,6 +13529,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.3094
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.2116
       }
     ],
     "SIF-19": [
@@ -14799,6 +14879,10 @@
       {
         "date": "2026-12-14",
         "nav": 950.5058
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 943.8586
       }
     ],
     "SIF-23": [
@@ -16201,6 +16285,10 @@
       {
         "date": "2026-12-14",
         "nav": 11.5281
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 11.4885
       }
     ],
     "SIF-32": [
@@ -17507,6 +17595,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.7868
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.73
       }
     ],
     "SIF-33": [
@@ -20657,6 +20749,10 @@
       {
         "date": "2026-12-14",
         "nav": 12.9285
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 12.8644
       }
     ],
     "SIF-54": [
@@ -21839,6 +21935,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.528
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.522
       }
     ],
     "SIF-57": [
@@ -22945,6 +23045,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.6573
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.5631
       }
     ],
     "SIF-61": [
@@ -23935,6 +24039,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.753
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.69
       }
     ],
     "SIF-79": [
@@ -24921,6 +25029,10 @@
       {
         "date": "2026-12-14",
         "nav": 11.1009
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 11.0787
       }
     ],
     "SIF-88": [
@@ -25911,6 +26023,10 @@
       {
         "date": "2026-12-11",
         "nav": 10.511
+      },
+      {
+        "date": "2026-12-15",
+        "nav": 10.4974
       }
     ],
     "SIF-9": [
@@ -27365,6 +27481,10 @@
       {
         "date": "2026-12-14",
         "nav": 11.1899
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 11.1805
       }
     ],
     "SIF-90": [
@@ -28255,6 +28375,10 @@
       {
         "date": "2026-12-11",
         "nav": 12.9515
+      },
+      {
+        "date": "2026-12-15",
+        "nav": 12.898
       }
     ],
     "SIF-95": [
@@ -29125,6 +29249,10 @@
       {
         "date": "2026-12-14",
         "nav": 1043.1332
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 1031.4247
       }
     ],
     "SIF-99": [
@@ -29907,6 +30035,10 @@
       {
         "date": "2026-12-14",
         "nav": 10.9269
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 10.8586
       }
     ]
   },
