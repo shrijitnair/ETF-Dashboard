@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-18T18:49:52.402648Z",
+  "built_at": "2026-12-18T22:30:25.008880Z",
   "series": {
     "sifs:SIF-9": {
       "item_id": "sifs:SIF-9",
@@ -26861,11 +26861,6 @@
       "currency": "USD",
       "points": [
         {
-          "date": "2020-12-18",
-          "close": 60.28,
-          "inr_close": 4432.3763
-        },
-        {
           "date": "2020-12-21",
           "close": 58.95,
           "inr_close": 4338.9322
@@ -34392,8 +34387,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 77.11,
-          "inr_close": 7116.8674
+          "close": 76.92,
+          "inr_close": 7099.3311
         }
       ]
     },
@@ -34406,11 +34401,6 @@
       "name": "Vanguard FTSE Europe ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 60.56,
-          "inr_close": 4452.9648
-        },
         {
           "date": "2020-12-21",
           "close": 59.36,
@@ -41938,8 +41928,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 82.765,
-          "inr_close": 7638.7955
+          "close": 82.62,
+          "inr_close": 7625.413
         }
       ]
     },
@@ -41952,11 +41942,6 @@
       "name": "iShares Core MSCI Europe ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 51.22,
-          "inr_close": 3766.1965
-        },
         {
           "date": "2020-12-21",
           "close": 50.51,
@@ -49484,8 +49469,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 70.585,
-          "inr_close": 6514.6424
+          "close": 70.47,
+          "inr_close": 6504.0286
         }
       ]
     },
@@ -49498,11 +49483,6 @@
       "name": "Vanguard Information Technology Index Fund ETF Shares",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 43.6325,
-          "inr_close": 3208.289
-        },
         {
           "date": "2020-12-21",
           "close": 43.7487,
@@ -57030,8 +57010,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 108.595,
-          "inr_close": 10022.7754
+          "close": 109.06,
+          "inr_close": 10065.6923
         }
       ]
     },
@@ -57044,11 +57024,6 @@
       "name": "Global X Robotics & Artificial Intelligence ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 32.8,
-          "inr_close": 2411.7774
-        },
         {
           "date": "2020-12-21",
           "close": 32.62,
@@ -64576,8 +64551,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 31.0757,
-          "inr_close": 2868.1317
+          "close": 31.06,
+          "inr_close": 2866.6826
         }
       ]
     },
@@ -64590,11 +64565,6 @@
       "name": "Global X Artificial Intelligence & Technology ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 27.158,
-          "inr_close": 1996.9224
-        },
         {
           "date": "2020-12-21",
           "close": 27.04,
@@ -72122,8 +72092,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 58.94,
-          "inr_close": 5439.8671
+          "close": 59.18,
+          "inr_close": 5462.018
         }
       ]
     },
@@ -76778,8 +76748,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 58.35,
-          "inr_close": 5385.413
+          "close": 58.4305,
+          "inr_close": 5392.8429
         }
       ]
     },
@@ -76792,11 +76762,6 @@
       "name": "Defiance Quantum ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 40.94,
-          "inr_close": 3010.3099
-        },
         {
           "date": "2020-12-21",
           "close": 40.87,
@@ -84324,8 +84289,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 133.42,
-          "inr_close": 12313.9985
+          "close": 134.0,
+          "inr_close": 12367.5298
         }
       ]
     },
@@ -84338,11 +84303,6 @@
       "name": "ARK Autonomous Technology & Robotics ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 73.98,
-          "inr_close": 5439.7349
-        },
         {
           "date": "2020-12-21",
           "close": 74.69,
@@ -91870,8 +91830,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 106.24,
-          "inr_close": 9805.4204
+          "close": 107.51,
+          "inr_close": 9922.6355
         }
       ]
     },
@@ -91884,11 +91844,6 @@
       "name": "First Trust RBA American Industrial RenaissanceTM ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 33.406,
-          "inr_close": 2456.3364
-        },
         {
           "date": "2020-12-21",
           "close": 33.19,
@@ -99416,8 +99371,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 95.01,
-          "inr_close": 8768.948
+          "close": 95.16,
+          "inr_close": 8782.7924
         }
       ]
     },
@@ -101297,8 +101252,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 29.48,
-          "inr_close": 2720.8565
+          "close": 29.58,
+          "inr_close": 2730.086
         }
       ]
     },
@@ -101311,11 +101266,6 @@
       "name": "ARK Innovation ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 127.3,
-          "inr_close": 9360.3438
-        },
         {
           "date": "2020-12-21",
           "close": 131.34,
@@ -108843,8 +108793,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 76.3,
-          "inr_close": 7042.1086
+          "close": 76.7,
+          "inr_close": 7079.0261
         }
       ]
     },
@@ -108857,11 +108807,6 @@
       "name": "iShares U.S. Aerospace & Defense ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 31.4,
-          "inr_close": 2308.8357
-        },
         {
           "date": "2020-12-21",
           "close": 31.1633,
@@ -116389,8 +116334,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 72.83,
-          "inr_close": 6721.8449
+          "close": 73.25,
+          "inr_close": 6760.6086
         }
       ]
     },
@@ -116403,11 +116348,6 @@
       "name": "Invesco Aerospace & Defense ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 67.05,
-          "inr_close": 4930.1733
-        },
         {
           "date": "2020-12-21",
           "close": 66.46,
@@ -123935,8 +123875,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 163.08,
-          "inr_close": 15051.4685
+          "close": 163.63,
+          "inr_close": 15102.231
         }
       ]
     },
@@ -128046,8 +127986,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 63.3701,
-          "inr_close": 5848.7431
+          "close": 63.56,
+          "inr_close": 5866.2702
         }
       ]
     },
@@ -128060,11 +128000,6 @@
       "name": "iShares Semiconductor ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 41.6489,
-          "inr_close": 3062.4344
-        },
         {
           "date": "2020-12-21",
           "close": 41.4633,
@@ -135592,8 +135527,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 148.265,
-          "inr_close": 13684.1178
+          "close": 148.74,
+          "inr_close": 13727.9585
         }
       ]
     },
@@ -135606,11 +135541,6 @@
       "name": "First Trust NASDAQ Cybersecurity ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 43.84,
-          "inr_close": 3223.5465
-        },
         {
           "date": "2020-12-21",
           "close": 44.14,
@@ -143138,8 +143068,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 116.05,
-          "inr_close": 10710.8348
+          "close": 116.36,
+          "inr_close": 10739.446
         }
       ]
     },
@@ -144054,8 +143984,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 42.025,
-          "inr_close": 3878.6974
+          "close": 41.96,
+          "inr_close": 3872.698
         }
       ]
     },
@@ -144068,11 +143998,6 @@
       "name": "iShares U.S. Pharmaceuticals ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 59.21,
-          "inr_close": 4353.6994
-        },
         {
           "date": "2020-12-21",
           "close": 58.4967,
@@ -151600,8 +151525,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 102.6001,
-          "inr_close": 9469.4758
+          "close": 102.67,
+          "inr_close": 9475.9273
         }
       ]
     },
@@ -151614,11 +151539,6 @@
       "name": "First Trust Nasdaq Pharmaceuticals ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 25.787,
-          "inr_close": 1896.113
-        },
         {
           "date": "2020-12-21",
           "close": 25.45,
@@ -159161,11 +159081,6 @@
       "currency": "USD",
       "points": [
         {
-          "date": "2020-12-18",
-          "close": 66.62,
-          "inr_close": 4898.5555
-        },
-        {
           "date": "2020-12-21",
           "close": 65.7,
           "inr_close": 4835.7563
@@ -166692,8 +166607,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 115.005,
-          "inr_close": 10614.386
+          "close": 114.83,
+          "inr_close": 10598.2348
         }
       ]
     },
@@ -166706,11 +166621,6 @@
       "name": "iShares Biotechnology ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 155.75,
-          "inr_close": 11452.2664
-        },
         {
           "date": "2020-12-21",
           "close": 156.3,
@@ -174238,8 +174148,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 221.38,
-          "inr_close": 20432.2671
+          "close": 220.73,
+          "inr_close": 20372.2746
         }
       ]
     },
@@ -174252,11 +174162,6 @@
       "name": "State Street SPDR S&P Biotech ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 147.55,
-          "inr_close": 10849.3223
-        },
         {
           "date": "2020-12-21",
           "close": 149.85,
@@ -181784,8 +181689,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 158.875,
-          "inr_close": 14663.3678
+          "close": 158.43,
+          "inr_close": 14622.2959
         }
       ]
     },
@@ -181798,11 +181703,6 @@
       "name": "Vanguard Energy Index Fund ETF Shares",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 53.06,
-          "inr_close": 3901.4913
-        },
         {
           "date": "2020-12-21",
           "close": 52.12,
@@ -189330,8 +189230,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 164.9128,
-          "inr_close": 15220.6262
+          "close": 165.38,
+          "inr_close": 15263.7472
         }
       ]
     },
@@ -189344,11 +189244,6 @@
       "name": "Global X Uranium ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 14.97,
-          "inr_close": 1100.7411
-        },
         {
           "date": "2020-12-21",
           "close": 14.76,
@@ -196876,8 +196771,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 30.365,
-          "inr_close": 2802.5376
+          "close": 30.29,
+          "inr_close": 2795.6156
         }
       ]
     },
@@ -196890,11 +196785,6 @@
       "name": "VanEck Uranium and Nuclear ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 50.02,
-          "inr_close": 3677.9607
-        },
         {
           "date": "2020-12-21",
           "close": 48.08,
@@ -204422,8 +204312,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 83.93,
-          "inr_close": 7746.3192
+          "close": 84.29,
+          "inr_close": 7779.5455
         }
       ]
     },
@@ -208083,8 +207973,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 55.69,
-          "inr_close": 5139.9083
+          "close": 55.78,
+          "inr_close": 5148.2149
         }
       ]
     },
@@ -208097,11 +207987,6 @@
       "name": "Global X Lithium & Battery Tech ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 57.27,
-          "inr_close": 4211.0517
-        },
         {
           "date": "2020-12-21",
           "close": 59.16,
@@ -215629,8 +215514,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 55.74,
-          "inr_close": 5144.5234
+          "close": 55.65,
+          "inr_close": 5136.2168
         }
       ]
     },
@@ -215643,11 +215528,6 @@
       "name": "iShares Global Clean Energy ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 25.91,
-          "inr_close": 1905.1571
-        },
         {
           "date": "2020-12-21",
           "close": 26.36,
@@ -223175,8 +223055,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 14.8596,
-          "inr_close": 1371.4668
+          "close": 14.89,
+          "inr_close": 1374.2726
         }
       ]
     },
@@ -223189,11 +223069,6 @@
       "name": "Global X Copper Miners ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 29.77,
-          "inr_close": 2188.9822
-        },
         {
           "date": "2020-12-21",
           "close": 29.7,
@@ -230721,8 +230596,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 61.25,
-          "inr_close": 5653.0686
+          "close": 60.99,
+          "inr_close": 5629.0721
         }
       ]
     },
@@ -235112,8 +234987,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 40.55,
-          "inr_close": 3742.5621
+          "close": 40.6,
+          "inr_close": 3747.1768
         }
       ]
     },
@@ -235126,11 +235001,6 @@
       "name": "iShares MSCI Global Metals & Mining Producers ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 36.75,
-          "inr_close": 2702.2202
-        },
         {
           "date": "2020-12-21",
           "close": 36.45,
@@ -242658,8 +242528,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 48.9125,
-          "inr_close": 4514.379
+          "close": 48.83,
+          "inr_close": 4506.7649
         }
       ]
     },
@@ -242672,11 +242542,6 @@
       "name": "State Street SPDR S&P Metals & Mining ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 32.42,
-          "inr_close": 2383.836
-        },
         {
           "date": "2020-12-21",
           "close": 32.66,
@@ -250204,8 +250069,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 86.17,
-          "inr_close": 7953.0598
+          "close": 86.46,
+          "inr_close": 7979.8255
         }
       ]
     },
@@ -250218,11 +250083,6 @@
       "name": "VanEck Rare Earth and Strategic Metals ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 60.49,
-          "inr_close": 4447.8178
-        },
         {
           "date": "2020-12-21",
           "close": 62.02,
@@ -257750,8 +257610,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 46.01,
-          "inr_close": 4246.4927
+          "close": 46.03,
+          "inr_close": 4248.3387
         }
       ]
     },
@@ -257764,11 +257624,6 @@
       "name": "VanEck Gold Miners ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 36.58,
-          "inr_close": 2689.7202
-        },
         {
           "date": "2020-12-21",
           "close": 36.35,
@@ -265296,8 +265151,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 77.485,
-          "inr_close": 7151.478
+          "close": 77.07,
+          "inr_close": 7113.1755
         }
       ]
     },
@@ -265310,11 +265165,6 @@
       "name": "SPDR Gold Shares",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 176.44,
-          "inr_close": 12973.5982
-        },
         {
           "date": "2020-12-21",
           "close": 175.88,
@@ -272842,8 +272692,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 334.835,
-          "inr_close": 30903.5949
+          "close": 333.99,
+          "inr_close": 30825.6055
         }
       ]
     },
@@ -272856,11 +272706,6 @@
       "name": "iShares Gold Trust",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 35.86,
-          "inr_close": 2636.7787
-        },
         {
           "date": "2020-12-21",
           "close": 35.78,
@@ -280388,8 +280233,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 68.695,
-          "inr_close": 6340.2049
+          "close": 68.5,
+          "inr_close": 6322.2074
         }
       ]
     },
@@ -280402,11 +280247,6 @@
       "name": "iShares Silver Trust",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 23.96,
-          "inr_close": 1761.774
-        },
         {
           "date": "2020-12-21",
           "close": 24.38,
@@ -287934,8 +287774,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 38.665,
-          "inr_close": 3568.5862
+          "close": 38.51,
+          "inr_close": 3554.2802
         }
       ]
     },
@@ -287948,11 +287788,6 @@
       "name": "abrdn Physical Palladium Shares ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 44.394,
-          "inr_close": 3264.282
-        },
         {
           "date": "2020-12-21",
           "close": 43.45,
@@ -295480,8 +295315,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 16.6601,
-          "inr_close": 1537.644
+          "close": 16.62,
+          "inr_close": 1533.9429
         }
       ]
     },
@@ -295494,11 +295329,6 @@
       "name": "abrdn Physical Platinum Shares ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 9.699,
-          "inr_close": 713.1656
-        },
         {
           "date": "2020-12-21",
           "close": 9.526,
@@ -303026,8 +302856,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 11.9901,
-          "inr_close": 1106.6262
+          "close": 11.94,
+          "inr_close": 1102.0022
         }
       ]
     },
@@ -303040,11 +302870,6 @@
       "name": "abrdn Physical Precious Metals Basket Shares ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 97.17,
-          "inr_close": 7144.8906
-        },
         {
           "date": "2020-12-21",
           "close": 97.03,
@@ -310572,8 +310397,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 152.2713,
-          "inr_close": 14053.8795
+          "close": 151.7,
+          "inr_close": 14001.1509
         }
       ]
     },
@@ -314273,8 +314098,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 25.935,
-          "inr_close": 2393.6707
+          "close": 25.82,
+          "inr_close": 2383.0568
         }
       ]
     },
@@ -314287,11 +314112,6 @@
       "name": "VanEck Semiconductor ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 108.58,
-          "inr_close": 7983.8659
-        },
         {
           "date": "2020-12-21",
           "close": 107.285,
@@ -321819,8 +321639,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 468.48,
-          "inr_close": 43238.3618
+          "close": 470.61,
+          "inr_close": 43434.9477
         }
       ]
     },
@@ -524604,8 +524424,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 8.5216,
-          "inr_close": 786.4236
+          "close": 8.5145,
+          "inr_close": 785.7742
         }
       ]
     },
@@ -532190,8 +532010,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 70.7293,
-          "inr_close": 6527.2865
+          "close": 70.6697,
+          "inr_close": 6521.8966
         }
       ]
     },
@@ -576106,11 +575926,6 @@
       "currency": "USD",
       "points": [
         {
-          "date": "2020-12-18",
-          "close": 126.66,
-          "inr_close": 9313.2848
-        },
-        {
           "date": "2020-12-21",
           "close": 128.23,
           "inr_close": 9438.1893
@@ -583637,8 +583452,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 338.05,
-          "inr_close": 31200.323
+          "close": 337.76,
+          "inr_close": 31173.5595
         }
       ]
     },
@@ -583651,11 +583466,6 @@
       "name": "Alphabet",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 86.5505,
-          "inr_close": 6364.0409
-        },
         {
           "date": "2020-12-21",
           "close": 86.9685,
@@ -591183,8 +590993,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 278.09,
-          "inr_close": 25666.3157
+          "close": 278.61,
+          "inr_close": 25714.3081
         }
       ]
     },
@@ -591197,11 +591007,6 @@
       "name": "Microsoft",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 218.59,
-          "inr_close": 16072.8788
-        },
         {
           "date": "2020-12-21",
           "close": 222.59,
@@ -598729,8 +598534,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 449.53,
-          "inr_close": 41489.3704
+          "close": 452.15,
+          "inr_close": 41731.1829
         }
       ]
     },
@@ -598743,11 +598548,6 @@
       "name": "Amazon",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 160.0825,
-          "inr_close": 11770.8346
-        },
         {
           "date": "2020-12-21",
           "close": 160.309,
@@ -606275,8 +606075,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 266.23,
-          "inr_close": 24571.6984
+          "close": 264.38,
+          "inr_close": 24400.9521
         }
       ]
     },
@@ -606289,11 +606089,6 @@
       "name": "Meta",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 276.4,
-          "inr_close": 20323.6364
-        },
         {
           "date": "2020-12-21",
           "close": 272.79,
@@ -613821,8 +613616,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 714.4001,
-          "inr_close": 65935.5546
+          "close": 712.46,
+          "inr_close": 65756.4964
         }
       ]
     },
@@ -613835,11 +613630,6 @@
       "name": "Tesla",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 231.6667,
-          "inr_close": 17034.4041
-        },
         {
           "date": "2020-12-21",
           "close": 216.62,
@@ -621367,8 +621157,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 388.49,
-          "inr_close": 35855.6829
+          "close": 393.33,
+          "inr_close": 36302.3904
         }
       ]
     },
@@ -621381,11 +621171,6 @@
       "name": "Palantir",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 25.97,
-          "inr_close": 1909.5689
-        },
         {
           "date": "2020-12-21",
           "close": 28.51,
@@ -628913,8 +628698,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 203.637,
-          "inr_close": 18794.6759
+          "close": 204.26,
+          "inr_close": 18852.1758
         }
       ]
     },
@@ -628927,11 +628712,6 @@
       "name": "Oracle",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 65.06,
-          "inr_close": 4783.8486
-        },
         {
           "date": "2020-12-21",
           "close": 64.48,
@@ -636459,8 +636239,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 119.87,
-          "inr_close": 11063.4017
+          "close": 120.46,
+          "inr_close": 11117.8554
         }
       ]
     },
@@ -636473,11 +636253,6 @@
       "name": "Broadcom",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 43.456,
-          "inr_close": 3195.3111
-        },
         {
           "date": "2020-12-21",
           "close": 42.888,
@@ -644005,8 +643780,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 389.69,
-          "inr_close": 35966.4381
+          "close": 391.05,
+          "inr_close": 36091.9579
         }
       ]
     },
@@ -644019,11 +643794,6 @@
       "name": "Intel",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 47.46,
-          "inr_close": 3489.7243
-        },
         {
           "date": "2020-12-21",
           "close": 46.36,
@@ -651551,8 +651321,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 58.2916,
-          "inr_close": 5380.023
+          "close": 58.8,
+          "inr_close": 5426.9458
         }
       ]
     },
@@ -651565,11 +651335,6 @@
       "name": "Marvell",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 47.51,
-          "inr_close": 3493.4007
-        },
         {
           "date": "2020-12-21",
           "close": 47.25,
@@ -659097,8 +658862,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 174.48,
-          "inr_close": 16103.6309
+          "close": 175.2,
+          "inr_close": 16170.0834
         }
       ]
     },
@@ -659111,11 +658876,6 @@
       "name": "AMD",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 95.92,
-          "inr_close": 7052.9783
-        },
         {
           "date": "2020-12-21",
           "close": 93.23,
@@ -666643,8 +666403,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 514.18,
-          "inr_close": 47456.2415
+          "close": 512.84,
+          "inr_close": 47332.5693
         }
       ]
     },
@@ -666657,11 +666417,6 @@
       "name": "NVIDIA",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 13.272,
-          "inr_close": 975.8875
-        },
         {
           "date": "2020-12-21",
           "close": 13.3322,
@@ -674189,8 +673944,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 138.8899,
-          "inr_close": 12818.8424
+          "close": 141.22,
+          "inr_close": 13033.8998
         }
       ]
     },
@@ -674203,11 +673958,6 @@
       "name": "Qualcomm",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 147.42,
-          "inr_close": 10839.763
-        },
         {
           "date": "2020-12-21",
           "close": 146.8,
@@ -681735,8 +681485,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 169.625,
-          "inr_close": 15655.5391
+          "close": 168.85,
+          "inr_close": 15584.011
         }
       ]
     },
@@ -681749,11 +681499,6 @@
       "name": "TSMC",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 104.28,
-          "inr_close": 7667.6875
-        },
         {
           "date": "2020-12-21",
           "close": 104.83,
@@ -689281,8 +689026,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 356.8101,
-          "inr_close": 32931.7865
+          "close": 355.06,
+          "inr_close": 32770.2618
         }
       ]
     },
@@ -689295,11 +689040,6 @@
       "name": "Micron",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 71.46,
-          "inr_close": 5254.4395
-        },
         {
           "date": "2020-12-21",
           "close": 71.47,
@@ -696827,8 +696567,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 809.38,
-          "inr_close": 74701.7261
+          "close": 806.37,
+          "inr_close": 74423.9172
         }
       ]
     },
@@ -699163,8 +698903,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 89.885,
-          "inr_close": 8295.9361
+          "close": 92.32,
+          "inr_close": 8520.6742
         }
       ]
     },
@@ -699177,11 +698917,6 @@
       "name": "ASML",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 477.24,
-          "inr_close": 35091.3612
-        },
         {
           "date": "2020-12-21",
           "close": 472.26,
@@ -706709,8 +706444,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 1431.625,
-          "inr_close": 132131.8268
+          "close": 1434.4301,
+          "inr_close": 132390.7192
         }
       ]
     },
@@ -706723,11 +706458,6 @@
       "name": "Applied Materials",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 86.09,
-          "inr_close": 6330.1802
-        },
         {
           "date": "2020-12-21",
           "close": 86.41,
@@ -714255,8 +713985,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 325.17,
-          "inr_close": 30011.5658
+          "close": 328.26,
+          "inr_close": 30296.757
         }
       ]
     },
@@ -714269,11 +713999,6 @@
       "name": "CrowdStrike",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 50.9375,
-          "inr_close": 3745.4242
-        },
         {
           "date": "2020-12-21",
           "close": 52.6625,
@@ -721801,8 +721526,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 255.91,
-          "inr_close": 23619.2133
+          "close": 255.14,
+          "inr_close": 23548.1458
         }
       ]
     },
@@ -721815,11 +721540,6 @@
       "name": "Walmart",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 48.65,
-          "inr_close": 3577.2249
-        },
         {
           "date": "2020-12-21",
           "close": 48.6567,
@@ -729347,8 +729067,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 121.72,
-          "inr_close": 11234.1473
+          "close": 121.78,
+          "inr_close": 11239.6848
         }
       ]
     },
@@ -729361,11 +729081,6 @@
       "name": "HP",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 24.46,
-          "inr_close": 1798.5389
-        },
         {
           "date": "2020-12-21",
           "close": 24.0,
@@ -736893,8 +736608,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 29.895,
-          "inr_close": 2759.159
+          "close": 29.85,
+          "inr_close": 2755.0057
         }
       ]
     },
@@ -736907,11 +736622,6 @@
       "name": "Dell",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 36.9589,
-          "inr_close": 2717.5839
-        },
         {
           "date": "2020-12-21",
           "close": 37.0299,
@@ -744439,8 +744149,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 354.44,
-          "inr_close": 32713.0394
+          "close": 354.25,
+          "inr_close": 32695.5031
         }
       ]
     },
@@ -744453,11 +744163,6 @@
       "name": "Arista",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 17.9825,
-          "inr_close": 1322.2496
-        },
         {
           "date": "2020-12-21",
           "close": 17.9538,
@@ -751985,8 +751690,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 225.8001,
-          "inr_close": 20840.2193
+          "close": 226.2,
+          "inr_close": 20877.1283
         }
       ]
     },
@@ -751999,11 +751704,6 @@
       "name": "Super Micro",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 3.049,
-          "inr_close": 224.1924
-        },
         {
           "date": "2020-12-21",
           "close": 2.997,
@@ -759531,8 +759231,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 25.82,
-          "inr_close": 2383.0568
+          "close": 26.06,
+          "inr_close": 2405.2076
         }
       ]
     },
@@ -759545,11 +759245,6 @@
       "name": "Cisco",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 45.44,
-          "inr_close": 3341.194
-        },
         {
           "date": "2020-12-21",
           "close": 44.88,
@@ -767077,8 +766772,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 130.915,
-          "inr_close": 12082.7991
+          "close": 130.97,
+          "inr_close": 12087.876
         }
       ]
     },
@@ -767091,11 +766786,6 @@
       "name": "Eli Lilly",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 171.4,
-          "inr_close": 12603.0073
-        },
         {
           "date": "2020-12-21",
           "close": 168.78,
@@ -774623,8 +774313,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 1315.235,
-          "inr_close": 121389.6106
+          "close": 1315.0,
+          "inr_close": 121367.9226
         }
       ]
     },
@@ -774637,11 +774327,6 @@
       "name": "AbbVie",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 104.45,
-          "inr_close": 7680.1874
-        },
         {
           "date": "2020-12-21",
           "close": 103.71,
@@ -782169,8 +781854,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 284.925,
-          "inr_close": 26297.1512
+          "close": 285.17,
+          "inr_close": 26319.7659
         }
       ]
     },
@@ -782183,11 +781868,6 @@
       "name": "Merck",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 75.8874,
-          "inr_close": 5579.9858
-        },
         {
           "date": "2020-12-21",
           "close": 75.6584,
@@ -789715,8 +789395,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 136.59,
-          "inr_close": 12606.5735
+          "close": 136.02,
+          "inr_close": 12553.966
         }
       ]
     },
@@ -789729,11 +789409,6 @@
       "name": "Pfizer",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 37.68,
-          "inr_close": 2770.6029
-        },
         {
           "date": "2020-12-21",
           "close": 37.38,
@@ -797261,8 +796936,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 25.815,
-          "inr_close": 2382.5954
+          "close": 25.79,
+          "inr_close": 2380.2881
         }
       ]
     },
@@ -797275,11 +796950,6 @@
       "name": "Johnson & Johnson",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 154.51,
-          "inr_close": 11361.0891
-        },
         {
           "date": "2020-12-21",
           "close": 153.02,
@@ -804807,8 +804477,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 254.51,
-          "inr_close": 23489.9995
+          "close": 254.11,
+          "inr_close": 23453.082
         }
       ]
     },
@@ -804821,11 +804491,6 @@
       "name": "Novo Nordisk",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 36.9,
-          "inr_close": 2713.2497
-        },
         {
           "date": "2020-12-21",
           "close": 35.95,
@@ -812353,8 +812018,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 38.735,
-          "inr_close": 3575.0468
+          "close": 38.49,
+          "inr_close": 3552.4346
         }
       ]
     },
@@ -812367,11 +812032,6 @@
       "name": "Amgen",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 228.49,
-          "inr_close": 16800.8245
-        },
         {
           "date": "2020-12-21",
           "close": 227.31,
@@ -819899,8 +819559,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 474.89,
-          "inr_close": 43829.973
+          "close": 475.54,
+          "inr_close": 43889.9642
         }
       ]
     },
@@ -819913,11 +819573,6 @@
       "name": "Gilead Sciences",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 59.08,
-          "inr_close": 4344.1407
-        },
         {
           "date": "2020-12-21",
           "close": 58.54,
@@ -827445,8 +827100,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 155.48,
-          "inr_close": 14350.0259
+          "close": 156.56,
+          "inr_close": 14449.7047
         }
       ]
     },
@@ -827459,11 +827114,6 @@
       "name": "Regeneron",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 498.89,
-          "inr_close": 36683.2832
-        },
         {
           "date": "2020-12-21",
           "close": 496.74,
@@ -834991,8 +834641,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 1029.97,
-          "inr_close": 95061.0766
+          "close": 1029.9,
+          "inr_close": 95054.6209
         }
       ]
     },
@@ -835005,11 +834655,6 @@
       "name": "Vertex Pharmaceuticals",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 236.72,
-          "inr_close": 17405.9744
-        },
         {
           "date": "2020-12-21",
           "close": 234.55,
@@ -842537,8 +842182,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 526.66,
-          "inr_close": 48608.0813
+          "close": 524.96,
+          "inr_close": 48451.1843
         }
       ]
     },
@@ -842551,11 +842196,6 @@
       "name": "Moderna",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 140.23,
-          "inr_close": 10311.0836
-        },
         {
           "date": "2020-12-21",
           "close": 138.3,
@@ -850083,8 +849723,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 244.5599,
-          "inr_close": 22571.6561
+          "close": 240.76,
+          "inr_close": 22220.9433
         }
       ]
     },
@@ -984001,8 +983641,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 119.46,
-          "inr_close": 11025.5604
+          "close": 119.48,
+          "inr_close": 11027.4067
         }
       ]
     },
@@ -1050620,11 +1050260,6 @@
       "currency": "USD",
       "points": [
         {
-          "date": "2020-12-18",
-          "close": 3709.4099,
-          "inr_close": 272752.1705
-        },
-        {
           "date": "2020-12-21",
           "close": 3694.9199,
           "inr_close": 271959.4063
@@ -1058151,8 +1057786,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 7294.79,
-          "inr_close": 673272.6333
+          "close": 7301.3301,
+          "inr_close": 673876.2462
         }
       ]
     },
@@ -1058165,11 +1057800,6 @@
       "name": "NASDAQ-100",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 12738.1797,
-          "inr_close": 936635.8101
-        },
         {
           "date": "2020-12-21",
           "close": 12690.2598,
@@ -1065697,8 +1065327,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 27762.623,
-          "inr_close": 2562351.2433
+          "close": 27826.7617,
+          "inr_close": 2568270.9219
         }
       ]
     },
@@ -1065711,11 +1065341,6 @@
       "name": "Russell 2000",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-18",
-          "close": 1969.99,
-          "inr_close": 144852.9708
-        },
         {
           "date": "2020-12-21",
           "close": 1970.33,
@@ -1073243,8 +1072868,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 2689.9561,
-          "inr_close": 248269.4891
+          "close": 2687.1677,
+          "inr_close": 248012.1402
         }
       ]
     },
@@ -1080824,8 +1080449,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 13656.1437,
-          "inr_close": 1260264.0285
+          "close": 13644.6342,
+          "inr_close": 1259223.3588
         }
       ]
     },
@@ -1088480,8 +1088105,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 27211.8825,
-          "inr_close": 2511476.4004
+          "close": 27174.1341,
+          "inr_close": 2507363.847
         }
       ]
     },
@@ -1096041,8 +1095666,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 687.8927,
-          "inr_close": 63487.9332
+          "close": 686.9384,
+          "inr_close": 63383.9714
         }
       ]
     },
@@ -1103602,8 +1103227,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 3675.8,
-          "inr_close": 339257.9588
+          "close": 3675.1001,
+          "inr_close": 339193.3568
         }
       ]
     },
@@ -1111158,8 +1110783,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 43.085,
-          "inr_close": 3976.5299
+          "close": 43.105,
+          "inr_close": 3978.3759
         }
       ]
     },
@@ -1118719,8 +1118344,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 88.12,
-          "inr_close": 8133.0355
+          "close": 88.23,
+          "inr_close": 8143.188
         }
       ]
     },
@@ -1787465,7 +1787090,7 @@
         },
         {
           "date": "2026-12-18",
-          "rate": 98.6251
+          "rate": 98.4636
         }
       ]
     },
@@ -1793716,7 +1793341,7 @@
         },
         {
           "date": "2026-12-18",
-          "rate": 117.9488
+          "rate": 117.8514
         }
       ]
     }
