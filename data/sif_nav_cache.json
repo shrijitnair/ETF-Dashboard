@@ -1,6 +1,6 @@
 {
-  "refresh_key": "2026-12-19-am",
-  "fetched_at": "2026-12-19T06:56:05.824503Z",
+  "refresh_key": "2026-12-19-pm",
+  "fetched_at": "2026-12-19T20:28:06.055650Z",
   "schemes": [
     {
       "row_number": 2,
@@ -10,13 +10,13 @@
       "inception_nav": 10,
       "current_nav": 11.1929,
       "current_date": "18-12-2026",
-      "val_1m": 10.0571,
+      "val_1m": 10.0493,
       "val_3m": 10.0463,
-      "val_6m": 10.3825,
+      "val_6m": 10.3797,
       "return_ytd": 8.63,
-      "return_1m": 0.57,
+      "return_1m": 0.49,
       "return_3m": 0.46,
-      "return_6m": 3.83,
+      "return_6m": 3.8,
       "return_si": 11.93,
       "AMC": "Edelweiss Mutual Fund",
       "amc_short": "Edelweiss"
@@ -29,13 +29,13 @@
       "inception_nav": 1000,
       "current_nav": 950.7352,
       "current_date": "18-12-2026",
-      "val_1m": 10.2874,
+      "val_1m": 10.1933,
       "val_3m": 10.4147,
-      "val_6m": 10.0823,
+      "val_6m": 10.1027,
       "return_ytd": -5.38,
-      "return_1m": 2.87,
+      "return_1m": 1.93,
       "return_3m": 4.15,
-      "return_6m": 0.82,
+      "return_6m": 1.03,
       "return_si": -4.93,
       "AMC": "ITI Mutual Funds",
       "amc_short": "ITI"
@@ -48,13 +48,13 @@
       "inception_nav": 10,
       "current_nav": 10.7394,
       "current_date": "18-12-2026",
-      "val_1m": 10.1057,
+      "val_1m": 10.0107,
       "val_3m": 10.54,
-      "val_6m": 10.5456,
+      "val_6m": 10.5656,
       "return_ytd": 6.71,
-      "return_1m": 1.06,
+      "return_1m": 0.11,
       "return_3m": 5.4,
-      "return_6m": 5.46,
+      "return_6m": 5.66,
       "return_si": 7.39,
       "AMC": "Tata Asset Management",
       "amc_short": "Tata"
@@ -67,13 +67,13 @@
       "inception_nav": 10,
       "current_nav": 10.6849,
       "current_date": "18-12-2026",
-      "val_1m": 10.1105,
+      "val_1m": 10.0969,
       "val_3m": 10.1596,
-      "val_6m": 10.254,
+      "val_6m": 10.2599,
       "return_ytd": 4.37,
-      "return_1m": 1.11,
+      "return_1m": 0.97,
       "return_3m": 1.6,
-      "return_6m": 2.54,
+      "return_6m": 2.6,
       "return_si": 6.85,
       "AMC": "SBI Mutual Fund",
       "amc_short": "SBI"
@@ -86,13 +86,13 @@
       "inception_nav": 10,
       "current_nav": 11.6331,
       "current_date": "18-12-2026",
-      "val_1m": 10.0511,
+      "val_1m": 10.0336,
       "val_3m": 10.0738,
-      "val_6m": 11.1313,
+      "val_6m": 11.1295,
       "return_ytd": 17.53,
-      "return_1m": 0.51,
+      "return_1m": 0.34,
       "return_3m": 0.74,
-      "return_6m": 11.31,
+      "return_6m": 11.29,
       "return_si": 16.33,
       "AMC": "Quant Mutual Fund",
       "amc_short": "Quant"
@@ -105,13 +105,13 @@
       "inception_nav": 10,
       "current_nav": 12.9839,
       "current_date": "18-12-2026",
-      "val_1m": 9.9303,
+      "val_1m": 9.9174,
       "val_3m": 9.9629,
-      "val_6m": 12.304,
+      "val_6m": 12.3141,
       "return_ytd": 29.63,
-      "return_1m": -0.7,
+      "return_1m": -0.83,
       "return_3m": -0.37,
-      "return_6m": 23.04,
+      "return_6m": 23.14,
       "return_si": 29.84,
       "AMC": "Quant Mutual Fund",
       "amc_short": "Quant"
@@ -124,13 +124,13 @@
       "inception_nav": 10,
       "current_nav": 11.2569,
       "current_date": "18-12-2026",
-      "val_1m": 9.8341,
+      "val_1m": 9.7621,
       "val_3m": 10.0981,
-      "val_6m": 10.6544,
+      "val_6m": 10.6554,
       "return_ytd": 11.36,
-      "return_1m": -1.66,
+      "return_1m": -2.38,
       "return_3m": 0.98,
-      "return_6m": 6.54,
+      "return_6m": 6.55,
       "return_si": 12.57,
       "AMC": "Quant Mutual Fund",
       "amc_short": "Quant"
@@ -145,11 +145,11 @@
       "current_date": "23-09-2026",
       "val_1m": 10,
       "val_3m": 10.0982,
-      "val_6m": 10.4357,
+      "val_6m": 10.4578,
       "return_ytd": "",
       "return_1m": "",
       "return_3m": 0.98,
-      "return_6m": 4.36,
+      "return_6m": 4.58,
       "return_si": 6.44,
       "AMC": "ICICI Prudential Mutual Fund",
       "amc_short": "ICICI"
@@ -164,11 +164,11 @@
       "current_date": "23-09-2026",
       "val_1m": 10,
       "val_3m": 10.0769,
-      "val_6m": 10.3557,
+      "val_6m": 10.3455,
       "return_ytd": "",
       "return_1m": "",
       "return_3m": 0.77,
-      "return_6m": 3.56,
+      "return_6m": 3.46,
       "return_si": 4.8,
       "AMC": "ICICI Prudential Mutual Fund",
       "amc_short": "ICICI"
@@ -181,13 +181,13 @@
       "inception_nav": 10,
       "current_nav": 10.521,
       "current_date": "18-12-2026",
-      "val_1m": 10.0353,
+      "val_1m": 10.0362,
       "val_3m": 10.094,
-      "val_6m": 10.2534,
+      "val_6m": 10.2524,
       "return_ytd": "",
-      "return_1m": 0.35,
+      "return_1m": 0.36,
       "return_3m": 0.94,
-      "return_6m": 2.53,
+      "return_6m": 2.52,
       "return_si": 5.21,
       "AMC": "Bandhan Mutual Fund",
       "amc_short": "Bandhan"
@@ -200,13 +200,13 @@
       "inception_nav": 10,
       "current_nav": 10.6389,
       "current_date": "18-12-2026",
-      "val_1m": 10.0529,
+      "val_1m": 9.9884,
       "val_3m": 10.1056,
-      "val_6m": 10.0644,
+      "val_6m": 10.0529,
       "return_ytd": "",
-      "return_1m": 0.53,
+      "return_1m": -0.12,
       "return_3m": 1.06,
-      "return_6m": 0.64,
+      "return_6m": 0.53,
       "return_si": 6.39,
       "AMC": "360 ONE Mutual Fund",
       "amc_short": "360ONE"
@@ -219,13 +219,13 @@
       "inception_nav": 10,
       "current_nav": 10.72,
       "current_date": "18-12-2026",
-      "val_1m": 10.0686,
+      "val_1m": 9.9907,
       "val_3m": 10.2998,
-      "val_6m": 10.4138,
+      "val_6m": 10.424,
       "return_ytd": "",
-      "return_1m": 0.69,
+      "return_1m": -0.09,
       "return_3m": 3,
-      "return_6m": 4.14,
+      "return_6m": 4.24,
       "return_si": 7.2,
       "AMC": "Bandhan Mutual Fund",
       "amc_short": "Bandhan"
@@ -236,16 +236,16 @@
       "Scheme Name": "DynaSIF Active Asset Allocator Long- Short Fund - Direct Plan - Growth Option",
       "inception_date": "30-03-2026",
       "inception_nav": 10,
-      "current_nav": 10.4934,
-      "current_date": "17-12-2026",
-      "val_1m": 10.0078,
-      "val_3m": 9.9179,
-      "val_6m": 10.1433,
+      "current_nav": 10.4853,
+      "current_date": "18-12-2026",
+      "val_1m": 10.009,
+      "val_3m": 9.9102,
+      "val_6m": 10.1575,
       "return_ytd": "",
-      "return_1m": 0.08,
-      "return_3m": -0.82,
-      "return_6m": 1.43,
-      "return_si": 4.93,
+      "return_1m": 0.09,
+      "return_3m": -0.9,
+      "return_6m": 1.58,
+      "return_si": 4.85,
       "AMC": "360 ONE Asset",
       "amc_short": "360ONE"
     },
@@ -257,13 +257,13 @@
       "inception_nav": 10,
       "current_nav": 11.0955,
       "current_date": "18-12-2026",
-      "val_1m": 10.0586,
+      "val_1m": 10.0479,
       "val_3m": 10.3071,
-      "val_6m": 10.8113,
+      "val_6m": 10.7993,
       "return_ytd": "",
-      "return_1m": 0.59,
+      "return_1m": 0.48,
       "return_3m": 3.07,
-      "return_6m": 8.11,
+      "return_6m": 7.99,
       "return_si": 10.95,
       "AMC": "Aditya Birla Capital Asset Management",
       "amc_short": "AdityaBirla"
@@ -274,16 +274,16 @@
       "Scheme Name": "qsif Active Asset Allocator Long-Short Fund - Growth Option - Direct Plan",
       "inception_date": "24-04-2026",
       "inception_nav": 10,
-      "current_nav": 13.0274,
-      "current_date": "17-12-2026",
-      "val_1m": 9.9916,
-      "val_3m": 9.9006,
-      "val_6m": 12.4643,
+      "current_nav": 13.0729,
+      "current_date": "18-12-2026",
+      "val_1m": 10.0489,
+      "val_3m": 9.9352,
+      "val_6m": 12.5028,
       "return_ytd": "",
-      "return_1m": -0.08,
-      "return_3m": -0.99,
-      "return_6m": 24.64,
-      "return_si": 30.27,
+      "return_1m": 0.49,
+      "return_3m": -0.65,
+      "return_6m": 25.03,
+      "return_si": 30.73,
       "AMC": "Quant Mutual Fund",
       "amc_short": "Quant"
     },
@@ -295,13 +295,13 @@
       "inception_nav": 10,
       "current_nav": 11.0292,
       "current_date": "18-12-2026",
-      "val_1m": 10.3083,
+      "val_1m": 10.1887,
       "val_3m": 10.5411,
-      "val_6m": 10.5817,
+      "val_6m": 10.6248,
       "return_ytd": "",
-      "return_1m": 3.08,
+      "return_1m": 1.89,
       "return_3m": 5.41,
-      "return_6m": 5.82,
+      "return_6m": 6.25,
       "return_si": 10.29,
       "AMC": "The Wealth Company Mutual Fund",
       "amc_short": "Wealth"
@@ -314,13 +314,13 @@
       "inception_nav": 10,
       "current_nav": 10.7638,
       "current_date": "18-12-2026",
-      "val_1m": 10.1057,
+      "val_1m": 10.0539,
       "val_3m": 10.3137,
-      "val_6m": 10.5683,
+      "val_6m": 10.5784,
       "return_ytd": "",
-      "return_1m": 1.06,
+      "return_1m": 0.54,
       "return_3m": 3.14,
-      "return_6m": 5.68,
+      "return_6m": 5.78,
       "return_si": 7.64,
       "AMC": "Quant Mutual Fund",
       "amc_short": "Quant"
@@ -333,13 +333,13 @@
       "inception_nav": 10,
       "current_nav": 10.8586,
       "current_date": "18-12-2026",
-      "val_1m": 10.0853,
+      "val_1m": 9.9533,
       "val_3m": 10.3766,
-      "val_6m": 10.5666,
+      "val_6m": 10.5932,
       "return_ytd": "",
-      "return_1m": 0.85,
+      "return_1m": -0.47,
       "return_3m": 3.77,
-      "return_6m": 5.67,
+      "return_6m": 5.93,
       "return_si": 8.59,
       "AMC": "Tata Mutual Fund",
       "amc_short": "Tata"
@@ -352,13 +352,13 @@
       "inception_nav": 10,
       "current_nav": 10.6763,
       "current_date": "18-12-2026",
-      "val_1m": 10.1966,
+      "val_1m": 10.078,
       "val_3m": 10.8667,
-      "val_6m": 10.5256,
+      "val_6m": 10.5139,
       "return_ytd": "",
-      "return_1m": 1.97,
+      "return_1m": 0.78,
       "return_3m": 8.67,
-      "return_6m": 5.26,
+      "return_6m": 5.14,
       "return_si": 6.76,
       "AMC": "Union Mutual Fund",
       "amc_short": "Union"
@@ -371,13 +371,13 @@
       "inception_nav": 1000,
       "current_nav": 1040.583,
       "current_date": "18-12-2026",
-      "val_1m": 10.1703,
+      "val_1m": 10.0653,
       "val_3m": 10.4674,
-      "val_6m": 10.2902,
+      "val_6m": 10.2885,
       "return_ytd": "",
-      "return_1m": 1.7,
+      "return_1m": 0.65,
       "return_3m": 4.67,
-      "return_6m": 2.9,
+      "return_6m": 2.88,
       "return_si": 4.06,
       "AMC": "Franklin Templeton Mutual Fund",
       "amc_short": "Franklin"
@@ -390,13 +390,13 @@
       "inception_nav": 10,
       "current_nav": 10.387,
       "current_date": "18-12-2026",
-      "val_1m": 10.0903,
+      "val_1m": 10.061,
       "val_3m": 10.2053,
-      "val_6m": 10.2923,
+      "val_6m": 10.2954,
       "return_ytd": "",
-      "return_1m": 0.9,
+      "return_1m": 0.61,
       "return_3m": 2.05,
-      "return_6m": 2.92,
+      "return_6m": 2.95,
       "return_si": 3.87,
       "AMC": "Mirae Asset Mutual Fund",
       "amc_short": "Mirae"
@@ -409,13 +409,13 @@
       "inception_nav": 10,
       "current_nav": 11.0853,
       "current_date": "18-12-2026",
-      "val_1m": 10.3723,
+      "val_1m": 10.2584,
       "val_3m": 10.3109,
-      "val_6m": 10.5834,
+      "val_6m": 10.5878,
       "return_ytd": "",
-      "return_1m": 3.72,
+      "return_1m": 2.58,
       "return_3m": 3.11,
-      "return_6m": 5.83,
+      "return_6m": 5.88,
       "return_si": 10.85,
       "AMC": "The Wealth Company Mutual Fund",
       "amc_short": "Wealth"
@@ -430,11 +430,11 @@
       "current_date": "23-09-2026",
       "val_1m": 10,
       "val_3m": 10.0235,
-      "val_6m": 10.375,
+      "val_6m": 10.3817,
       "return_ytd": "",
       "return_1m": "",
       "return_3m": 0.24,
-      "return_6m": 3.75,
+      "return_6m": 3.82,
       "return_si": 4.49,
       "AMC": "ICICI Prudential Mutual Fund",
       "amc_short": "ICICI"
@@ -449,11 +449,11 @@
       "current_date": "23-09-2026",
       "val_1m": 10,
       "val_3m": 10.0835,
-      "val_6m": 10.6569,
+      "val_6m": 10.6464,
       "return_ytd": "",
       "return_1m": "",
       "return_3m": 0.83,
-      "return_6m": 6.57,
+      "return_6m": 6.46,
       "return_si": 8.7,
       "AMC": "ICICI Prudential Mutual Fund",
       "amc_short": "ICICI"
@@ -466,13 +466,13 @@
       "inception_nav": 10,
       "current_nav": 10.9975,
       "current_date": "18-12-2026",
-      "val_1m": 10.313,
+      "val_1m": 10.2398,
       "val_3m": 10.0278,
-      "val_6m": 10.5146,
+      "val_6m": 10.4731,
       "return_ytd": "",
-      "return_1m": 3.13,
+      "return_1m": 2.4,
       "return_3m": 0.28,
-      "return_6m": 5.15,
+      "return_6m": 4.73,
       "return_si": 9.98,
       "AMC": "Edelweiss Mutual Fund",
       "amc_short": "Edelweiss"
@@ -485,11 +485,11 @@
       "inception_nav": 10,
       "current_nav": 10.3714,
       "current_date": "18-12-2026",
-      "val_1m": 10.0392,
+      "val_1m": 10.0398,
       "val_3m": 10.1212,
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 0.39,
+      "return_1m": 0.4,
       "return_3m": 1.21,
       "return_6m": "",
       "return_si": 3.71,
@@ -504,11 +504,11 @@
       "inception_nav": 10,
       "current_nav": 10.3717,
       "current_date": "18-12-2026",
-      "val_1m": 10.0384,
+      "val_1m": 10.0404,
       "val_3m": 10.1248,
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 0.38,
+      "return_1m": 0.4,
       "return_3m": 1.25,
       "return_6m": "",
       "return_si": 3.72,
@@ -523,11 +523,11 @@
       "inception_nav": 10,
       "current_nav": 11.42,
       "current_date": "18-12-2026",
-      "val_1m": 10.4483,
+      "val_1m": 10.3724,
       "val_3m": 10.9178,
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 4.48,
+      "return_1m": 3.72,
       "return_3m": 9.18,
       "return_6m": "",
       "return_si": 14.2,
@@ -542,11 +542,11 @@
       "inception_nav": 10,
       "current_nav": 11.3258,
       "current_date": "18-12-2026",
-      "val_1m": 10.0378,
+      "val_1m": 9.9944,
       "val_3m": 9.9863,
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 0.38,
+      "return_1m": -0.06,
       "return_3m": -0.14,
       "return_6m": "",
       "return_si": 13.26,
@@ -561,11 +561,11 @@
       "inception_nav": 10,
       "current_nav": 10.723,
       "current_date": "18-12-2026",
-      "val_1m": 10.1237,
+      "val_1m": 10.1094,
       "val_3m": 10.3344,
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 1.24,
+      "return_1m": 1.09,
       "return_3m": 3.34,
       "return_6m": "",
       "return_si": 7.23,
@@ -580,11 +580,11 @@
       "inception_nav": 10,
       "current_nav": 10.42,
       "current_date": "18-12-2026",
-      "val_1m": 10.266,
+      "val_1m": 10.2863,
       "val_3m": "",
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 2.66,
+      "return_1m": 2.86,
       "return_3m": "",
       "return_6m": "",
       "return_si": 4.2,
@@ -599,11 +599,11 @@
       "inception_nav": 10,
       "current_nav": 10.2511,
       "current_date": "18-12-2026",
-      "val_1m": 10.2956,
+      "val_1m": 10.261,
       "val_3m": "",
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 2.96,
+      "return_1m": 2.61,
       "return_3m": "",
       "return_6m": "",
       "return_si": 2.51,
@@ -618,11 +618,11 @@
       "inception_nav": 10,
       "current_nav": 10.79,
       "current_date": "18-12-2026",
-      "val_1m": 10.2081,
+      "val_1m": 10.1315,
       "val_3m": "",
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 2.08,
+      "return_1m": 1.31,
       "return_3m": "",
       "return_6m": "",
       "return_si": 7.9,
@@ -635,16 +635,16 @@
       "Scheme Name": "Summit Active Asset Allocator Long-Short Fund",
       "inception_date": "04 Nov 2026",
       "inception_nav": 10,
-      "current_nav": 10.1287,
-      "current_date": "17-12-2026",
-      "val_1m": 10.0483,
+      "current_nav": 10.1238,
+      "current_date": "18-12-2026",
+      "val_1m": 10.0435,
       "val_3m": "",
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 0.48,
+      "return_1m": 0.43,
       "return_3m": "",
       "return_6m": "",
-      "return_si": 1.29,
+      "return_si": 1.24,
       "AMC": "Invesco Mutual Fund",
       "amc_short": "Invesco"
     },
@@ -656,11 +656,11 @@
       "inception_nav": 10,
       "current_nav": 10.3615,
       "current_date": "18-12-2026",
-      "val_1m": 10.3022,
+      "val_1m": 10.2344,
       "val_3m": "",
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 3.02,
+      "return_1m": 2.34,
       "return_3m": "",
       "return_6m": "",
       "return_si": 3.61,
@@ -675,11 +675,11 @@
       "inception_nav": 10,
       "current_nav": 10.5295,
       "current_date": "18-12-2026",
-      "val_1m": 10.1673,
+      "val_1m": 10.1221,
       "val_3m": "",
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 1.67,
+      "return_1m": 1.22,
       "return_3m": "",
       "return_6m": "",
       "return_si": 5.3,
@@ -694,11 +694,11 @@
       "inception_nav": 10,
       "current_nav": 10.0586,
       "current_date": "18-12-2026",
-      "val_1m": 10.0646,
+      "val_1m": 10.0532,
       "val_3m": "",
       "val_6m": "",
       "return_ytd": "",
-      "return_1m": 0.65,
+      "return_1m": 0.53,
       "return_3m": "",
       "return_6m": "",
       "return_si": 0.59,
@@ -2211,6 +2211,10 @@
       {
         "date": "2026-12-18",
         "nav": 11.2569
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 11.2569
       }
     ],
     "SIF-107": [
@@ -3041,6 +3045,10 @@
       {
         "date": "2026-12-17",
         "nav": 11.0524
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 11.0853
       },
       {
         "date": "2026-12-18",
@@ -3879,6 +3887,10 @@
       {
         "date": "2026-12-18",
         "nav": 11.0292
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 11.0292
       }
     ],
     "SIF-112": [
@@ -4633,6 +4645,10 @@
       {
         "date": "2026-12-17",
         "nav": 10.63
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.6763
       },
       {
         "date": "2026-12-18",
@@ -5439,6 +5455,10 @@
       {
         "date": "2026-12-18",
         "nav": 10.7638
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.7638
       }
     ],
     "SIF-120": [
@@ -6145,6 +6165,10 @@
       {
         "date": "2026-12-17",
         "nav": 10.902
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.9975
       },
       {
         "date": "2026-12-18",
@@ -7547,6 +7571,10 @@
       {
         "date": "2026-12-18",
         "nav": 10.3717
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.3717
       }
     ],
     "SIF-134": [
@@ -8253,6 +8281,10 @@
       {
         "date": "2026-12-18",
         "nav": 10.387
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.387
       }
     ],
     "SIF-139": [
@@ -8767,6 +8799,10 @@
       {
         "date": "2026-12-17",
         "nav": 10.3823
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.3714
       },
       {
         "date": "2026-12-18",
@@ -10237,6 +10273,10 @@
       {
         "date": "2026-12-18",
         "nav": 10.6849
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.6849
       }
     ],
     "SIF-140": [
@@ -10867,6 +10907,10 @@
       {
         "date": "2026-12-18",
         "nav": 11.3258
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 11.3258
       }
     ],
     "SIF-145": [
@@ -11453,6 +11497,10 @@
       {
         "date": "2026-12-18",
         "nav": 10.723
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.723
       }
     ],
     "SIF-149": [
@@ -11983,6 +12031,10 @@
       {
         "date": "2026-12-18",
         "nav": 11.42
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 11.42
       }
     ],
     "SIF-153": [
@@ -12317,6 +12369,10 @@
       {
         "date": "2026-12-17",
         "nav": 10.76
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.79
       },
       {
         "date": "2026-12-18",
@@ -12659,6 +12715,10 @@
       {
         "date": "2026-12-18",
         "nav": 10.42
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.42
       }
     ],
     "SIF-159": [
@@ -12997,6 +13057,10 @@
       {
         "date": "2026-12-18",
         "nav": 10.2511
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.2511
       }
     ],
     "SIF-172": [
@@ -13211,6 +13275,10 @@
       {
         "date": "2026-12-18",
         "nav": 10.5295
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.5295
       }
     ],
     "SIF-175": [
@@ -13385,6 +13453,10 @@
       {
         "date": "2026-12-17",
         "nav": 10.1287
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.1238
       }
     ],
     "SIF-181": [
@@ -13543,6 +13615,10 @@
       {
         "date": "2026-12-18",
         "nav": 10.0586
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.0586
       }
     ],
     "SIF-186": [
@@ -13689,6 +13765,10 @@
       {
         "date": "2026-12-17",
         "nav": 10.3249
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.3615
       },
       {
         "date": "2026-12-18",
@@ -15047,6 +15127,10 @@
       {
         "date": "2026-12-17",
         "nav": 948.1802
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 950.7352
       },
       {
         "date": "2026-12-18",
@@ -16465,6 +16549,10 @@
       {
         "date": "2026-12-18",
         "nav": 11.6331
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 11.6331
       }
     ],
     "SIF-32": [
@@ -17779,6 +17867,10 @@
       {
         "date": "2026-12-17",
         "nav": 10.7381
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.7394
       },
       {
         "date": "2026-12-18",
@@ -20945,6 +21037,10 @@
       {
         "date": "2026-12-18",
         "nav": 12.9839
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 12.9839
       }
     ],
     "SIF-54": [
@@ -22139,6 +22235,10 @@
       {
         "date": "2026-12-18",
         "nav": 10.521
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.521
       }
     ],
     "SIF-57": [
@@ -23257,6 +23357,10 @@
       {
         "date": "2026-12-18",
         "nav": 10.6389
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.6389
       }
     ],
     "SIF-61": [
@@ -24259,6 +24363,10 @@
       {
         "date": "2026-12-18",
         "nav": 10.72
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.72
       }
     ],
     "SIF-79": [
@@ -25253,6 +25361,10 @@
       {
         "date": "2026-12-17",
         "nav": 11.0843
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 11.0955
       },
       {
         "date": "2026-12-18",
@@ -26259,6 +26371,10 @@
       {
         "date": "2026-12-17",
         "nav": 10.4934
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.4853
       }
     ],
     "SIF-9": [
@@ -27725,6 +27841,10 @@
       {
         "date": "2026-12-18",
         "nav": 11.1929
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 11.1929
       }
     ],
     "SIF-90": [
@@ -28627,6 +28747,10 @@
       {
         "date": "2026-12-17",
         "nav": 13.0274
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 13.0729
       }
     ],
     "SIF-95": [
@@ -29509,6 +29633,10 @@
       {
         "date": "2026-12-18",
         "nav": 1040.583
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 1040.583
       }
     ],
     "SIF-99": [
@@ -30299,6 +30427,10 @@
       {
         "date": "2026-12-17",
         "nav": 10.8594
+      },
+      {
+        "date": "2026-12-18",
+        "nav": 10.8586
       },
       {
         "date": "2026-12-18",
