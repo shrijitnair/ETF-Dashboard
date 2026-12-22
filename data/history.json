@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-22T17:58:30.428216Z",
+  "built_at": "2026-12-22T22:52:54.625319Z",
   "series": {
     "sifs:SIF-9": {
       "item_id": "sifs:SIF-9",
@@ -1373,6 +1373,11 @@
           "date": "2026-12-21",
           "close": 0.121,
           "inr_close": 11.1664
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1202,
+          "inr_close": 11.1484
         }
       ]
     },
@@ -2648,6 +2653,11 @@
           "date": "2026-12-21",
           "close": 10.2062,
           "inr_close": 942.0661
+        },
+        {
+          "date": "2026-12-22",
+          "close": 10.1079,
+          "inr_close": 937.8154
         }
       ]
     },
@@ -3863,6 +3873,11 @@
           "date": "2026-12-21",
           "close": 0.1161,
           "inr_close": 10.7137
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1154,
+          "inr_close": 10.7044
         }
       ]
     },
@@ -5268,6 +5283,11 @@
           "date": "2026-12-21",
           "close": 0.1156,
           "inr_close": 10.6676
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1148,
+          "inr_close": 10.6527
         }
       ]
     },
@@ -6613,6 +6633,11 @@
           "date": "2026-12-21",
           "close": 0.125,
           "inr_close": 11.5387
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1228,
+          "inr_close": 11.3972
         }
       ]
     },
@@ -8033,6 +8058,11 @@
           "date": "2026-12-21",
           "close": 0.1398,
           "inr_close": 12.8999
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1384,
+          "inr_close": 12.8448
         }
       ]
     },
@@ -9493,6 +9523,11 @@
           "date": "2026-12-21",
           "close": 0.1204,
           "inr_close": 11.1165
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1182,
+          "inr_close": 10.9662
         }
       ]
     },
@@ -10258,11 +10293,6 @@
           "date": "2026-09-23",
           "close": 0.1112,
           "inr_close": 10.6442
-        },
-        {
-          "date": "2026-12-21",
-          "close": 0.1199,
-          "inr_close": 11.0708
         }
       ]
     },
@@ -11023,11 +11053,6 @@
           "date": "2026-09-23",
           "close": 0.1095,
           "inr_close": 10.48
-        },
-        {
-          "date": "2026-12-21",
-          "close": 0.1114,
-          "inr_close": 10.28
         }
       ]
     },
@@ -12093,6 +12118,11 @@
           "date": "2026-12-21",
           "close": 0.1141,
           "inr_close": 10.532
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1135,
+          "inr_close": 10.531
         }
       ]
     },
@@ -13068,6 +13098,11 @@
           "date": "2026-12-21",
           "close": 0.1139,
           "inr_close": 10.5133
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1125,
+          "inr_close": 10.4338
         }
       ]
     },
@@ -13968,6 +14003,11 @@
           "date": "2026-12-21",
           "close": 0.1156,
           "inr_close": 10.666
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1144,
+          "inr_close": 10.61
         }
       ]
     },
@@ -15713,6 +15753,11 @@
           "date": "2026-12-21",
           "close": 0.1201,
           "inr_close": 11.0847
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1193,
+          "inr_close": 11.0698
         }
       ]
     },
@@ -17263,6 +17308,11 @@
           "date": "2026-12-21",
           "close": 0.1191,
           "inr_close": 10.9959
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1176,
+          "inr_close": 10.9114
         }
       ]
     },
@@ -17993,6 +18043,11 @@
           "date": "2026-12-21",
           "close": 0.1154,
           "inr_close": 10.6506
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1144,
+          "inr_close": 10.612
         }
       ]
     },
@@ -18708,6 +18763,11 @@
           "date": "2026-12-21",
           "close": 0.1171,
           "inr_close": 10.8132
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.116,
+          "inr_close": 10.7628
         }
       ]
     },
@@ -19398,6 +19458,11 @@
           "date": "2026-12-21",
           "close": 0.1148,
           "inr_close": 10.5969
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1135,
+          "inr_close": 10.5313
         }
       ]
     },
@@ -20183,6 +20248,11 @@
           "date": "2026-12-21",
           "close": 11.1422,
           "inr_close": 1028.4544
+        },
+        {
+          "date": "2026-12-22",
+          "close": 11.0473,
+          "inr_close": 1024.966
         }
       ]
     },
@@ -20818,6 +20888,11 @@
           "date": "2026-12-21",
           "close": 0.1125,
           "inr_close": 10.383
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1118,
+          "inr_close": 10.372
         }
       ]
     },
@@ -21573,6 +21648,11 @@
           "date": "2026-12-21",
           "close": 0.1198,
           "inr_close": 11.0575
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1181,
+          "inr_close": 10.9542
         }
       ]
     },
@@ -21933,11 +22013,6 @@
           "date": "2026-09-23",
           "close": 0.1092,
           "inr_close": 10.4491
-        },
-        {
-          "date": "2026-12-21",
-          "close": 0.1146,
-          "inr_close": 10.5768
         }
       ]
     },
@@ -22303,11 +22378,6 @@
           "date": "2026-09-23",
           "close": 0.1136,
           "inr_close": 10.87
-        },
-        {
-          "date": "2026-12-21",
-          "close": 0.1195,
-          "inr_close": 11.03
         }
       ]
     },
@@ -22953,6 +23023,11 @@
           "date": "2026-12-21",
           "close": 0.1175,
           "inr_close": 10.8484
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1161,
+          "inr_close": 10.7731
         }
       ]
     },
@@ -23433,6 +23508,11 @@
           "date": "2026-12-21",
           "close": 0.1125,
           "inr_close": 10.3805
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1118,
+          "inr_close": 10.3743
         }
       ]
     },
@@ -24023,6 +24103,11 @@
           "date": "2026-12-21",
           "close": 0.1125,
           "inr_close": 10.3797
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1119,
+          "inr_close": 10.3779
         }
       ]
     },
@@ -24518,6 +24603,11 @@
           "date": "2026-12-21",
           "close": 0.1229,
           "inr_close": 11.34
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1213,
+          "inr_close": 11.25
         }
       ]
     },
@@ -25108,6 +25198,11 @@
           "date": "2026-12-21",
           "close": 0.1211,
           "inr_close": 11.177
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1195,
+          "inr_close": 11.0852
         }
       ]
     },
@@ -25653,6 +25748,11 @@
           "date": "2026-12-21",
           "close": 0.1159,
           "inr_close": 10.697
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1151,
+          "inr_close": 10.676
         }
       ]
     },
@@ -25953,6 +26053,11 @@
           "date": "2026-12-21",
           "close": 0.1127,
           "inr_close": 10.4
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1122,
+          "inr_close": 10.41
         }
       ]
     },
@@ -26258,6 +26363,11 @@
           "date": "2026-12-21",
           "close": 0.1102,
           "inr_close": 10.1676
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1086,
+          "inr_close": 10.0805
         }
       ]
     },
@@ -26558,6 +26668,11 @@
           "date": "2026-12-21",
           "close": 0.1167,
           "inr_close": 10.77
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1162,
+          "inr_close": 10.78
         }
       ]
     },
@@ -26868,6 +26983,11 @@
           "date": "2026-12-21",
           "close": 0.1115,
           "inr_close": 10.2947
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.11,
+          "inr_close": 10.2076
         }
       ]
     },
@@ -27068,6 +27188,11 @@
           "date": "2026-12-21",
           "close": 0.1132,
           "inr_close": 10.4471
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1121,
+          "inr_close": 10.4032
         }
       ]
     },
@@ -27213,6 +27338,11 @@
           "date": "2026-12-21",
           "close": 0.109,
           "inr_close": 10.0569
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1084,
+          "inr_close": 10.0534
         }
       ]
     },
@@ -27478,6 +27608,11 @@
           "date": "2026-12-21",
           "close": 0.1224,
           "inr_close": 11.2998
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1213,
+          "inr_close": 11.2512
         }
       ]
     },
@@ -27828,6 +27963,11 @@
           "date": "2026-12-21",
           "close": 0.1094,
           "inr_close": 10.102
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1085,
+          "inr_close": 10.062
         }
       ]
     },
@@ -27843,6 +27983,11 @@
           "date": "2026-12-21",
           "close": 0.1085,
           "inr_close": 10.0167
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.108,
+          "inr_close": 10.0162
         }
       ]
     },
@@ -27855,11 +28000,6 @@
       "name": "Vanguard Total International Stock Index Fund ETF Shares",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 58.78,
-          "inr_close": 4345.917
-        },
         {
           "date": "2020-12-23",
           "close": 59.33,
@@ -35387,8 +35527,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 77.255,
-          "inr_close": 7167.7186
+          "close": 77.55,
+          "inr_close": 7195.0892
         }
       ]
     },
@@ -35401,11 +35541,6 @@
       "name": "Vanguard FTSE Europe ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 59.25,
-          "inr_close": 4380.6667
-        },
         {
           "date": "2020-12-23",
           "close": 60.04,
@@ -42933,8 +43068,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 83.855,
-          "inr_close": 7780.0671
+          "close": 84.02,
+          "inr_close": 7795.3752
         }
       ]
     },
@@ -42947,11 +43082,6 @@
       "name": "iShares Core MSCI Europe ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 50.39,
-          "inr_close": 3725.5999
-        },
         {
           "date": "2020-12-23",
           "close": 51.09,
@@ -50479,8 +50609,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 71.5099,
-          "inr_close": 6634.6887
+          "close": 71.68,
+          "inr_close": 6650.4703
         }
       ]
     },
@@ -50493,11 +50623,6 @@
       "name": "Vanguard Information Technology Index Fund ETF Shares",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 44.2212,
-          "inr_close": 3269.5114
-        },
         {
           "date": "2020-12-23",
           "close": 43.8187,
@@ -58025,8 +58150,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 106.43,
-          "inr_close": 9874.5753
+          "close": 107.13,
+          "inr_close": 9939.521
         }
       ]
     },
@@ -58039,11 +58164,6 @@
       "name": "Global X Robotics & Artificial Intelligence ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 32.83,
-          "inr_close": 2427.2961
-        },
         {
           "date": "2020-12-23",
           "close": 33.08,
@@ -65571,8 +65691,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 31.145,
-          "inr_close": 2889.6331
+          "close": 31.31,
+          "inr_close": 2904.9417
         }
       ]
     },
@@ -65585,11 +65705,6 @@
       "name": "Global X Artificial Intelligence & Technology ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 27.18,
-          "inr_close": 2009.5616
-        },
         {
           "date": "2020-12-23",
           "close": 27.12,
@@ -73117,8 +73232,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 58.1759,
-          "inr_close": 5397.5599
+          "close": 58.61,
+          "inr_close": 5437.8358
         }
       ]
     },
@@ -77783,8 +77898,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 56.54,
-          "inr_close": 5245.7812
+          "close": 56.7839,
+          "inr_close": 5268.4103
         }
       ]
     },
@@ -77797,11 +77912,6 @@
       "name": "Defiance Quantum ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 40.96,
-          "inr_close": 3028.3899
-        },
         {
           "date": "2020-12-23",
           "close": 41.03,
@@ -85329,8 +85439,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 127.3995,
-          "inr_close": 11820.1253
+          "close": 128.35,
+          "inr_close": 11908.3134
         }
       ]
     },
@@ -85343,11 +85453,6 @@
       "name": "ARK Autonomous Technology & Robotics ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 76.55,
-          "inr_close": 5659.7476
-        },
         {
           "date": "2020-12-23",
           "close": 77.3,
@@ -92875,8 +92980,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 105.3451,
-          "inr_close": 9773.9183
+          "close": 105.93,
+          "inr_close": 9828.1853
         }
       ]
     },
@@ -92889,11 +92994,6 @@
       "name": "First Trust RBA American Industrial RenaissanceTM ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 33.468,
-          "inr_close": 2474.4666
-        },
         {
           "date": "2020-12-23",
           "close": 33.91,
@@ -100421,8 +100521,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 94.775,
-          "inr_close": 8793.2245
+          "close": 95.19,
+          "inr_close": 8831.7283
         }
       ]
     },
@@ -102312,8 +102412,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 30.545,
-          "inr_close": 2833.9651
+          "close": 30.67,
+          "inr_close": 2845.5626
         }
       ]
     },
@@ -102326,11 +102426,6 @@
       "name": "ARK Innovation ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 135.05,
-          "inr_close": 9984.9629
-        },
         {
           "date": "2020-12-23",
           "close": 134.96,
@@ -109858,8 +109953,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 75.12,
-          "inr_close": 6969.6338
+          "close": 75.71,
+          "inr_close": 7024.3736
         }
       ]
     },
@@ -109872,11 +109967,6 @@
       "name": "iShares U.S. Aerospace & Defense ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 31.0633,
-          "inr_close": 2296.677
-        },
         {
           "date": "2020-12-23",
           "close": 31.6033,
@@ -117404,8 +117494,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 74.21,
-          "inr_close": 6885.2036
+          "close": 74.33,
+          "inr_close": 6896.3375
         }
       ]
     },
@@ -117418,11 +117508,6 @@
       "name": "Invesco Aerospace & Defense ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 66.24,
-          "inr_close": 4897.4743
-        },
         {
           "date": "2020-12-23",
           "close": 67.38,
@@ -124950,8 +125035,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 165.55,
-          "inr_close": 15359.7291
+          "close": 166.02,
+          "inr_close": 15403.3358
         }
       ]
     },
@@ -129071,8 +129156,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 65.345,
-          "inr_close": 6062.7091
+          "close": 65.6,
+          "inr_close": 6086.3678
         }
       ]
     },
@@ -129085,11 +129170,6 @@
       "name": "iShares Semiconductor ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 41.4022,
-          "inr_close": 3061.0858
-        },
         {
           "date": "2020-12-23",
           "close": 41.0911,
@@ -136617,8 +136697,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 138.99,
-          "inr_close": 12895.4925
+          "close": 140.61,
+          "inr_close": 13045.7957
         }
       ]
     },
@@ -136631,11 +136711,6 @@
       "name": "First Trust NASDAQ Cybersecurity ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 45.5,
-          "inr_close": 3364.0563
-        },
         {
           "date": "2020-12-23",
           "close": 45.35,
@@ -144163,8 +144238,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 116.58,
-          "inr_close": 10816.2924
+          "close": 116.94,
+          "inr_close": 10849.6933
         }
       ]
     },
@@ -145089,8 +145164,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 39.855,
-          "inr_close": 3697.7468
+          "close": 40.25,
+          "inr_close": 3734.395
         }
       ]
     },
@@ -145103,11 +145178,6 @@
       "name": "iShares U.S. Pharmaceuticals ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 58.7633,
-          "inr_close": 4344.6848
-        },
         {
           "date": "2020-12-23",
           "close": 58.9267,
@@ -152635,8 +152705,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 103.13,
-          "inr_close": 9568.401
+          "close": 102.94,
+          "inr_close": 9550.7733
         }
       ]
     },
@@ -152649,11 +152719,6 @@
       "name": "First Trust Nasdaq Pharmaceuticals ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 25.541,
-          "inr_close": 1888.3816
-        },
         {
           "date": "2020-12-23",
           "close": 25.6,
@@ -160181,8 +160246,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 43.38,
-          "inr_close": 4024.7964
+          "close": 43.31,
+          "inr_close": 4018.3019
         }
       ]
     },
@@ -160195,11 +160260,6 @@
       "name": "VanEck Pharmaceutical ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 65.4,
-          "inr_close": 4835.3689
-        },
         {
           "date": "2020-12-23",
           "close": 65.43,
@@ -167727,8 +167787,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 116.13,
-          "inr_close": 10774.541
+          "close": 116.07,
+          "inr_close": 10768.9744
         }
       ]
     },
@@ -167741,11 +167801,6 @@
       "name": "iShares Biotechnology ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 156.6,
-          "inr_close": 11578.2689
-        },
         {
           "date": "2020-12-23",
           "close": 157.31,
@@ -175273,8 +175328,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 219.842,
-          "inr_close": 20396.94
+          "close": 219.48,
+          "inr_close": 20363.3537
         }
       ]
     },
@@ -175287,11 +175342,6 @@
       "name": "State Street SPDR S&P Biotech ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 151.13,
-          "inr_close": 11173.8427
-        },
         {
           "date": "2020-12-23",
           "close": 151.14,
@@ -182819,8 +182869,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 156.186,
-          "inr_close": 14490.9373
+          "close": 155.5,
+          "inr_close": 14427.2898
         }
       ]
     },
@@ -182833,11 +182883,6 @@
       "name": "Vanguard Energy Index Fund ETF Shares",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 51.3,
-          "inr_close": 3792.881
-        },
         {
           "date": "2020-12-23",
           "close": 52.6,
@@ -190365,8 +190410,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 169.82,
-          "inr_close": 15755.9001
+          "close": 170.06,
+          "inr_close": 15778.1664
         }
       ]
     },
@@ -190379,11 +190424,6 @@
       "name": "Global X Uranium ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 14.7,
-          "inr_close": 1086.8489
-        },
         {
           "date": "2020-12-23",
           "close": 15.16,
@@ -197911,8 +197951,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 29.68,
-          "inr_close": 2753.7104
+          "close": 30.03,
+          "inr_close": 2786.1834
         }
       ]
     },
@@ -197925,11 +197965,6 @@
       "name": "VanEck Uranium and Nuclear ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 48.0,
-          "inr_close": 3548.8945
-        },
         {
           "date": "2020-12-23",
           "close": 48.43,
@@ -205457,8 +205492,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 82.29,
-          "inr_close": 7634.8662
+          "close": 82.95,
+          "inr_close": 7696.1006
         }
       ]
     },
@@ -209128,8 +209163,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 55.8801,
-          "inr_close": 5184.5556
+          "close": 56.04,
+          "inr_close": 5199.3912
         }
       ]
     },
@@ -209142,11 +209177,6 @@
       "name": "Global X Lithium & Battery Tech ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 58.9,
-          "inr_close": 4354.7894
-        },
         {
           "date": "2020-12-23",
           "close": 59.72,
@@ -216674,8 +216704,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 55.47,
-          "inr_close": 5146.5066
+          "close": 55.57,
+          "inr_close": 5155.7845
         }
       ]
     },
@@ -216688,11 +216718,6 @@
       "name": "iShares Global Clean Energy ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 27.32,
-          "inr_close": 2019.9124
-        },
         {
           "date": "2020-12-23",
           "close": 27.76,
@@ -224220,8 +224245,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 14.7401,
-          "inr_close": 1367.5865
+          "close": 14.82,
+          "inr_close": 1374.9996
         }
       ]
     },
@@ -224234,11 +224259,6 @@
       "name": "Global X Copper Miners ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 28.93,
-          "inr_close": 2138.9483
-        },
         {
           "date": "2020-12-23",
           "close": 29.81,
@@ -231766,8 +231786,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 59.82,
-          "inr_close": 5550.0995
+          "close": 60.26,
+          "inr_close": 5590.9226
         }
       ]
     },
@@ -236167,8 +236187,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 39.87,
-          "inr_close": 3699.1385
+          "close": 40.0797,
+          "inr_close": 3718.5946
         }
       ]
     },
@@ -236181,11 +236201,6 @@
       "name": "iShares MSCI Global Metals & Mining Producers ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 35.9,
-          "inr_close": 2654.2775
-        },
         {
           "date": "2020-12-23",
           "close": 36.56,
@@ -243713,8 +243728,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 48.7,
-          "inr_close": 4518.386
+          "close": 48.88,
+          "inr_close": 4535.0864
         }
       ]
     },
@@ -243727,11 +243742,6 @@
       "name": "State Street SPDR S&P Metals & Mining ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 32.1,
-          "inr_close": 2373.3231
-        },
         {
           "date": "2020-12-23",
           "close": 32.6,
@@ -251259,8 +251269,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 86.93,
-          "inr_close": 8065.3653
+          "close": 87.91,
+          "inr_close": 8156.29
         }
       ]
     },
@@ -251273,11 +251283,6 @@
       "name": "VanEck Rare Earth and Strategic Metals ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 61.37,
-          "inr_close": 4537.4094
-        },
         {
           "date": "2020-12-23",
           "close": 62.56,
@@ -258805,8 +258810,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 46.3296,
-          "inr_close": 4298.4604
+          "close": 46.59,
+          "inr_close": 4322.6202
         }
       ]
     },
@@ -258819,11 +258824,6 @@
       "name": "VanEck Gold Miners ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 35.29,
-          "inr_close": 2609.1769
-        },
         {
           "date": "2020-12-23",
           "close": 35.92,
@@ -266351,8 +266351,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 75.5954,
-          "inr_close": 7013.7423
+          "close": 76.05,
+          "inr_close": 7055.9192
         }
       ]
     },
@@ -266365,11 +266365,6 @@
       "name": "SPDR Gold Shares",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 174.49,
-          "inr_close": 12900.9714
-        },
         {
           "date": "2020-12-23",
           "close": 175.65,
@@ -273897,8 +273892,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 328.52,
-          "inr_close": 30480.0842
+          "close": 329.68,
+          "inr_close": 30587.7093
         }
       ]
     },
@@ -273911,11 +273906,6 @@
       "name": "iShares Gold Trust",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 35.52,
-          "inr_close": 2626.182
-        },
         {
           "date": "2020-12-23",
           "close": 35.72,
@@ -281443,8 +281433,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 67.385,
-          "inr_close": 6251.9804
+          "close": 67.62,
+          "inr_close": 6273.7838
         }
       ]
     },
@@ -281457,11 +281447,6 @@
       "name": "iShares Silver Trust",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 23.43,
-          "inr_close": 1732.3042
-        },
         {
           "date": "2020-12-23",
           "close": 23.8,
@@ -288989,8 +288974,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 37.03,
-          "inr_close": 3435.6432
+          "close": 37.42,
+          "inr_close": 3471.8274
         }
       ]
     },
@@ -289003,11 +288988,6 @@
       "name": "abrdn Physical Palladium Shares ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 43.476,
-          "inr_close": 3214.4114
-        },
         {
           "date": "2020-12-23",
           "close": 43.74,
@@ -296535,8 +296515,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 16.27,
-          "inr_close": 1509.5306
+          "close": 16.4,
+          "inr_close": 1521.5919
         }
       ]
     },
@@ -296549,11 +296529,6 @@
       "name": "abrdn Physical Platinum Shares ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 9.432,
-          "inr_close": 697.3578
-        },
         {
           "date": "2020-12-23",
           "close": 9.563,
@@ -304081,8 +304056,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 11.86,
-          "inr_close": 1100.3708
+          "close": 11.91,
+          "inr_close": 1105.0098
         }
       ]
     },
@@ -304095,11 +304070,6 @@
       "name": "abrdn Physical Precious Metals Basket Shares ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 9.549,
-          "inr_close": 706.0082
-        },
         {
           "date": "2020-12-23",
           "close": 9.651,
@@ -311627,8 +311597,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 14.83,
-          "inr_close": 1375.9274
+          "close": 14.92,
+          "inr_close": 1384.2776
         }
       ]
     },
@@ -315338,8 +315308,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 25.475,
-          "inr_close": 2363.5705
+          "close": 26.59,
+          "inr_close": 2467.0202
         }
       ]
     },
@@ -315352,11 +315322,6 @@
       "name": "VanEck Semiconductor ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 107.095,
-          "inr_close": 7918.1013
-        },
         {
           "date": "2020-12-23",
           "close": 106.295,
@@ -322884,8 +322849,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 439.28,
-          "inr_close": 40756.3978
+          "close": 443.85,
+          "inr_close": 41180.403
         }
       ]
     },
@@ -525474,8 +525439,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 8.4679,
-          "inr_close": 785.9754
+          "close": 8.4664,
+          "inr_close": 785.567
         }
       ]
     },
@@ -533050,8 +533015,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 69.7383,
-          "inr_close": 6473.0179
+          "close": 69.7267,
+          "inr_close": 6469.6541
         }
       ]
     },
@@ -576921,11 +576886,6 @@
       "currency": "USD",
       "points": [
         {
-          "date": "2020-12-22",
-          "close": 131.88,
-          "inr_close": 9750.5881
-        },
-        {
           "date": "2020-12-23",
           "close": 130.96,
           "inr_close": 9726.3993
@@ -584452,8 +584412,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 341.14,
-          "inr_close": 31650.9701
+          "close": 341.54,
+          "inr_close": 31688.0816
         }
       ]
     },
@@ -584466,11 +584426,6 @@
       "name": "Alphabet",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 86.175,
-          "inr_close": 6371.3749
-        },
         {
           "date": "2020-12-23",
           "close": 86.619,
@@ -591998,8 +591953,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 283.8655,
-          "inr_close": 26337.0416
+          "close": 286.02,
+          "inr_close": 26536.9342
         }
       ]
     },
@@ -592012,11 +591967,6 @@
       "name": "Microsoft",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 223.94,
-          "inr_close": 16557.0719
-        },
         {
           "date": "2020-12-23",
           "close": 221.02,
@@ -599544,8 +599494,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 456.36,
-          "inr_close": 42341.0789
+          "close": 458.91,
+          "inr_close": 42577.6696
         }
       ]
     },
@@ -599558,11 +599508,6 @@
       "name": "Amazon",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 160.326,
-          "inr_close": 11853.7516
-        },
         {
           "date": "2020-12-23",
           "close": 159.2635,
@@ -607090,8 +607035,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 271.02,
-          "inr_close": 25145.2342
+          "close": 272.83,
+          "inr_close": 25313.1658
         }
       ]
     },
@@ -607104,11 +607049,6 @@
       "name": "Meta",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 267.09,
-          "inr_close": 19747.3797
-        },
         {
           "date": "2020-12-23",
           "close": 268.11,
@@ -614636,8 +614576,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 733.875,
-          "inr_close": 68088.9216
+          "close": 732.04,
+          "inr_close": 67918.6683
         }
       ]
     },
@@ -614650,11 +614590,6 @@
       "name": "Tesla",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 213.4467,
-          "inr_close": 15781.2442
-        },
         {
           "date": "2020-12-23",
           "close": 215.3267,
@@ -622182,8 +622117,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 388.985,
-          "inr_close": 36090.0265
+          "close": 392.16,
+          "inr_close": 36384.6047
         }
       ]
     },
@@ -622196,11 +622131,6 @@
       "name": "Palantir",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 28.04,
-          "inr_close": 2073.146
-        },
         {
           "date": "2020-12-23",
           "close": 28.69,
@@ -629728,8 +629658,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 204.835,
-          "inr_close": 19004.5917
+          "close": 205.75,
+          "inr_close": 19089.4847
         }
       ]
     },
@@ -629742,11 +629672,6 @@
       "name": "Oracle",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 65.15,
-          "inr_close": 4816.8851
-        },
         {
           "date": "2020-12-23",
           "close": 65.3,
@@ -637274,8 +637199,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 116.59,
-          "inr_close": 10817.2197
+          "close": 118.06,
+          "inr_close": 10953.6064
         }
       ]
     },
@@ -637288,11 +637213,6 @@
       "name": "Broadcom",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 43.31,
-          "inr_close": 3202.1381
-        },
         {
           "date": "2020-12-23",
           "close": 42.546,
@@ -644820,8 +644740,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 385.32,
-          "inr_close": 35749.9898
+          "close": 388.94,
+          "inr_close": 36085.853
         }
       ]
     },
@@ -644834,11 +644754,6 @@
       "name": "Intel",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 46.17,
-          "inr_close": 3413.5928
-        },
         {
           "date": "2020-12-23",
           "close": 46.57,
@@ -652366,8 +652281,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 55.7,
-          "inr_close": 5167.846
+          "close": 56.87,
+          "inr_close": 5276.3984
         }
       ]
     },
@@ -652380,11 +652295,6 @@
       "name": "Marvell",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 47.15,
-          "inr_close": 3486.0496
-        },
         {
           "date": "2020-12-23",
           "close": 46.41,
@@ -659912,8 +659822,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 158.6475,
-          "inr_close": 14719.3155
+          "close": 161.53,
+          "inr_close": 14986.7531
         }
       ]
     },
@@ -659926,11 +659836,6 @@
       "name": "AMD",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 93.16,
-          "inr_close": 6887.8131
-        },
         {
           "date": "2020-12-23",
           "close": 91.55,
@@ -667458,8 +667363,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 467.18,
-          "inr_close": 43344.9592
+          "close": 475.64,
+          "inr_close": 44129.88
         }
       ]
     },
@@ -667472,11 +667377,6 @@
       "name": "NVIDIA",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 13.2782,
-          "inr_close": 981.7314
-        },
         {
           "date": "2020-12-23",
           "close": 13.0092,
@@ -675004,8 +674904,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 134.56,
-          "inr_close": 12484.4764
+          "close": 134.93,
+          "inr_close": 12518.8046
         }
       ]
     },
@@ -675018,11 +674918,6 @@
       "name": "Qualcomm",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 146.34,
-          "inr_close": 10819.6919
-        },
         {
           "date": "2020-12-23",
           "close": 146.96,
@@ -682550,8 +682445,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 159.24,
-          "inr_close": 14774.2875
+          "close": 161.79,
+          "inr_close": 15010.8754
         }
       ]
     },
@@ -682564,11 +682459,6 @@
       "name": "TSMC",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 103.94,
-          "inr_close": 7684.8355
-        },
         {
           "date": "2020-12-23",
           "close": 103.76,
@@ -690096,8 +689986,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 342.45,
-          "inr_close": 31772.5117
+          "close": 347.09,
+          "inr_close": 32203.0094
         }
       ]
     },
@@ -690110,11 +690000,6 @@
       "name": "Micron",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 70.44,
-          "inr_close": 5208.0029
-        },
         {
           "date": "2020-12-23",
           "close": 69.95,
@@ -697642,8 +697527,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 768.02,
-          "inr_close": 71256.8965
+          "close": 773.915,
+          "inr_close": 71803.8307
         }
       ]
     },
@@ -699988,8 +699873,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 85.185,
-          "inr_close": 7903.464
+          "close": 86.34,
+          "inr_close": 8010.6248
         }
       ]
     },
@@ -700002,11 +699887,6 @@
       "name": "ASML",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 476.18,
-          "inr_close": 35206.5119
-        },
         {
           "date": "2020-12-23",
           "close": 474.62,
@@ -707534,8 +707414,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 1338.0001,
-          "inr_close": 124139.6497
+          "close": 1350.0,
+          "inr_close": 125252.9984
         }
       ]
     },
@@ -707548,11 +707428,6 @@
       "name": "Applied Materials",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 85.64,
-          "inr_close": 6331.8193
-        },
         {
           "date": "2020-12-23",
           "close": 84.03,
@@ -715080,8 +714955,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 294.37,
-          "inr_close": 27311.6478
+          "close": 299.945,
+          "inr_close": 27828.8974
         }
       ]
     },
@@ -715094,11 +714969,6 @@
       "name": "CrowdStrike",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 56.225,
-          "inr_close": 4157.0123
-        },
         {
           "date": "2020-12-23",
           "close": 55.875,
@@ -722626,8 +722496,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 252.21,
-          "inr_close": 23400.0441
+          "close": 253.46,
+          "inr_close": 23516.0191
         }
       ]
     },
@@ -722640,11 +722510,6 @@
       "name": "Walmart",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 48.0667,
-          "inr_close": 3553.8235
-        },
         {
           "date": "2020-12-23",
           "close": 47.74,
@@ -730172,8 +730037,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 122.215,
-          "inr_close": 11339.1072
+          "close": 122.94,
+          "inr_close": 11406.3733
         }
       ]
     },
@@ -730186,11 +730051,6 @@
       "name": "HP",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 24.16,
-          "inr_close": 1786.2769
-        },
         {
           "date": "2020-12-23",
           "close": 24.21,
@@ -737718,8 +737578,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 31.415,
-          "inr_close": 2914.6837
+          "close": 31.78,
+          "inr_close": 2948.5484
         }
       ]
     },
@@ -737732,11 +737592,6 @@
       "name": "Dell",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 36.8626,
-          "inr_close": 2725.4508
-        },
         {
           "date": "2020-12-23",
           "close": 37.2022,
@@ -745264,8 +745119,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 343.38,
-          "inr_close": 31858.7964
+          "close": 348.72,
+          "inr_close": 32354.2413
         }
       ]
     },
@@ -745278,11 +745133,6 @@
       "name": "Arista",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 18.1763,
-          "inr_close": 1343.8666
-        },
         {
           "date": "2020-12-23",
           "close": 17.9056,
@@ -752810,8 +752660,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 224.51,
-          "inr_close": 20830.037
+          "close": 226.3,
+          "inr_close": 20996.114
         }
       ]
     },
@@ -752824,11 +752674,6 @@
       "name": "Super Micro",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 2.98,
-          "inr_close": 220.3272
-        },
         {
           "date": "2020-12-23",
           "close": 3.019,
@@ -760356,8 +760201,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 25.905,
-          "inr_close": 2403.4659
+          "close": 25.98,
+          "inr_close": 2410.4243
         }
       ]
     },
@@ -760370,11 +760215,6 @@
       "name": "Cisco",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 44.69,
-          "inr_close": 3304.1686
-        },
         {
           "date": "2020-12-23",
           "close": 44.38,
@@ -767902,8 +767742,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 129.74,
-          "inr_close": 12037.2776
+          "close": 130.62,
+          "inr_close": 12118.923
         }
       ]
     },
@@ -767916,11 +767756,6 @@
       "name": "Eli Lilly",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 166.72,
-          "inr_close": 12326.4938
-        },
         {
           "date": "2020-12-23",
           "close": 165.48,
@@ -775448,8 +775283,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 1322.6801,
-          "inr_close": 122718.2538
+          "close": 1321.72,
+          "inr_close": 122629.1773
         }
       ]
     },
@@ -775462,11 +775297,6 @@
       "name": "AbbVie",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 102.8,
-          "inr_close": 7600.5493
-        },
         {
           "date": "2020-12-23",
           "close": 103.28,
@@ -782994,8 +782824,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 288.7841,
-          "inr_close": 26793.3873
+          "close": 288.17,
+          "inr_close": 26736.4135
         }
       ]
     },
@@ -783008,11 +782838,6 @@
       "name": "Merck",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 75.7824,
-          "inr_close": 5602.9977
-        },
         {
           "date": "2020-12-23",
           "close": 76.1069,
@@ -790540,8 +790365,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 136.895,
-          "inr_close": 12701.1183
+          "close": 136.19,
+          "inr_close": 12635.7083
         }
       ]
     },
@@ -790554,11 +790379,6 @@
       "name": "Pfizer",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 36.74,
-          "inr_close": 2716.3831
-        },
         {
           "date": "2020-12-23",
           "close": 37.44,
@@ -798086,8 +797906,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 26.3,
-          "inr_close": 2440.1139
+          "close": 26.27,
+          "inr_close": 2437.3306
         }
       ]
     },
@@ -798100,11 +797920,6 @@
       "name": "Johnson & Johnson",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 152.72,
-          "inr_close": 11291.3995
-        },
         {
           "date": "2020-12-23",
           "close": 151.94,
@@ -805632,8 +805447,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 255.893,
-          "inr_close": 23741.7527
+          "close": 254.42,
+          "inr_close": 23605.0871
         }
       ]
     },
@@ -805646,11 +805461,6 @@
       "name": "Novo Nordisk",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 35.31,
-          "inr_close": 2610.6556
-        },
         {
           "date": "2020-12-23",
           "close": 34.81,
@@ -813178,8 +812988,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 38.945,
-          "inr_close": 3613.317
+          "close": 38.77,
+          "inr_close": 3597.0806
         }
       ]
     },
@@ -813192,11 +813002,6 @@
       "name": "Amgen",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 220.99,
-          "inr_close": 16338.963
-        },
         {
           "date": "2020-12-23",
           "close": 222.94,
@@ -820724,8 +820529,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 468.475,
-          "inr_close": 43465.1105
+          "close": 466.96,
+          "inr_close": 43324.5474
         }
       ]
     },
@@ -820738,11 +820543,6 @@
       "name": "Gilead Sciences",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 57.0,
-          "inr_close": 4214.3123
-        },
         {
           "date": "2020-12-23",
           "close": 57.38,
@@ -828270,8 +828070,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 161.99,
-          "inr_close": 15029.4325
+          "close": 161.51,
+          "inr_close": 14984.8971
         }
       ]
     },
@@ -828284,11 +828084,6 @@
       "name": "Regeneron",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 490.06,
-          "inr_close": 36232.7343
-        },
         {
           "date": "2020-12-23",
           "close": 492.19,
@@ -835816,8 +835611,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 1034.5601,
-          "inr_close": 95986.481
+          "close": 1032.1899,
+          "inr_close": 95766.5815
         }
       ]
     },
@@ -835830,11 +835625,6 @@
       "name": "Vertex Pharmaceuticals",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 234.9,
-          "inr_close": 17367.4022
-        },
         {
           "date": "2020-12-23",
           "close": 235.84,
@@ -843362,8 +843152,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 514.31,
-          "inr_close": 47717.6809
+          "close": 517.44,
+          "inr_close": 48008.0828
         }
       ]
     },
@@ -843376,11 +843166,6 @@
       "name": "Moderna",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 125.88,
-          "inr_close": 9306.9757
-        },
         {
           "date": "2020-12-23",
           "close": 130.34,
@@ -850908,8 +850693,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 245.755,
-          "inr_close": 22801.1491
+          "close": 249.31,
+          "inr_close": 23130.9813
         }
       ]
     },
@@ -984666,8 +984451,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 119.5299,
-          "inr_close": 11089.9839
+          "close": 119.515,
+          "inr_close": 11088.6015
         }
       ]
     },
@@ -992084,11 +991869,6 @@
           "date": "2026-12-21",
           "close": 276.9417,
           "inr_close": 25562.5508
-        },
-        {
-          "date": "2026-12-22",
-          "close": 274.4686,
-          "inr_close": 25465.1992
         }
       ]
     },
@@ -999500,11 +999280,6 @@
           "date": "2026-12-21",
           "close": 783.1208,
           "inr_close": 72284.3984
-        },
-        {
-          "date": "2026-12-22",
-          "close": 774.155,
-          "inr_close": 71826.1016
         }
       ]
     },
@@ -1006916,11 +1006691,6 @@
           "date": "2026-12-21",
           "close": 681.5266,
           "inr_close": 62906.9492
-        },
-        {
-          "date": "2026-12-22",
-          "close": 676.2126,
-          "inr_close": 62739.0
         }
       ]
     },
@@ -1014302,11 +1014072,6 @@
           "date": "2026-12-21",
           "close": 286.0243,
           "inr_close": 26400.9004
-        },
-        {
-          "date": "2026-12-22",
-          "close": 283.3429,
-          "inr_close": 26288.5508
         }
       ]
     },
@@ -1021688,11 +1021453,6 @@
           "date": "2026-12-21",
           "close": 259.1086,
           "inr_close": 23916.5
-        },
-        {
-          "date": "2026-12-22",
-          "close": 256.4044,
-          "inr_close": 23789.1992
         }
       ]
     },
@@ -1029099,11 +1028859,6 @@
           "date": "2026-12-21",
           "close": 244.4482,
           "inr_close": 22563.3008
-        },
-        {
-          "date": "2026-12-22",
-          "close": 241.6722,
-          "inr_close": 22422.3496
         }
       ]
     },
@@ -1036485,11 +1036240,6 @@
           "date": "2026-12-21",
           "close": 193.7109,
           "inr_close": 17880.0996
-        },
-        {
-          "date": "2026-12-22",
-          "close": 191.6324,
-          "inr_close": 17779.6504
         }
       ]
     },
@@ -1043901,11 +1043651,6 @@
           "date": "2026-12-21",
           "close": 354.7209,
           "inr_close": 32741.8008
-        },
-        {
-          "date": "2026-12-22",
-          "close": 353.2238,
-          "inr_close": 32772.1016
         }
       ]
     },
@@ -1051312,11 +1051057,6 @@
           "date": "2026-12-21",
           "close": 338.3151,
           "inr_close": 31227.5
-        },
-        {
-          "date": "2026-12-22",
-          "close": 339.0909,
-          "inr_close": 31460.8496
         }
       ]
     },
@@ -1051329,11 +1051069,6 @@
       "name": "S&P 500",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 3687.26,
-          "inr_close": 272618.6851
-        },
         {
           "date": "2020-12-23",
           "close": 3690.01,
@@ -1058861,8 +1058596,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 7290.5298,
-          "inr_close": 676415.3446
+          "close": 7318.0698,
+          "inr_close": 678970.5094
         }
       ]
     },
@@ -1058875,11 +1058610,6 @@
       "name": "NASDAQ-100",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 12717.5596,
-          "inr_close": 940276.6169
-        },
         {
           "date": "2020-12-23",
           "close": 12653.1396,
@@ -1066407,8 +1066137,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 27356.8301,
-          "inr_close": 2538166.6613
+          "close": 27528.2559,
+          "inr_close": 2554071.545
         }
       ]
     },
@@ -1066421,11 +1066151,6 @@
       "name": "Russell 2000",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-22",
-          "close": 1989.88,
-          "inr_close": 147122.3806
-        },
         {
           "date": "2020-12-23",
           "close": 2007.1,
@@ -1073953,8 +1073678,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 2669.9678,
-          "inr_close": 247719.6068
+          "close": 2676.8665,
+          "inr_close": 248359.6664
         }
       ]
     },
@@ -1081534,8 +1081259,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 13817.5963,
-          "inr_close": 1282531.4234
+          "close": 13815.2989,
+          "inr_close": 1281864.932
         }
       ]
     },
@@ -1089190,8 +1088915,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 27766.9975,
-          "inr_close": 2577702.7357
+          "close": 27769.9723,
+          "inr_close": 2576006.2858
         }
       ]
     },
@@ -1096751,8 +1096476,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 696.3605,
-          "inr_close": 64645.4598
+          "close": 696.4351,
+          "inr_close": 64602.915
         }
       ]
     },
@@ -1104312,8 +1104037,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 3604.8,
-          "inr_close": 334453.3441
+          "close": 3615.8,
+          "inr_close": 335473.9241
         }
       ]
     },
@@ -1111868,8 +1111593,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 41.265,
-          "inr_close": 3828.5666
+          "close": 41.76,
+          "inr_close": 3874.4926
         }
       ]
     },
@@ -1119429,8 +1119154,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 91.11,
-          "inr_close": 8453.1857
+          "close": 91.52,
+          "inr_close": 8491.2252
         }
       ]
     },
@@ -1126017,6 +1125742,11 @@
           "date": "2026-12-21",
           "close": 0.2005,
           "inr_close": 18.5025
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.198,
+          "inr_close": 18.3661
         }
       ]
     },
@@ -1131413,6 +1131143,11 @@
           "date": "2026-12-21",
           "close": 0.2184,
           "inr_close": 20.156
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.2163,
+          "inr_close": 20.064
         }
       ]
     },
@@ -1138959,6 +1138694,11 @@
           "date": "2026-12-21",
           "close": 2.6337,
           "inr_close": 243.103
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.6074,
+          "inr_close": 241.917
         }
       ]
     },
@@ -1142790,6 +1142530,11 @@
           "date": "2026-12-21",
           "close": 0.1874,
           "inr_close": 17.3
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1853,
+          "inr_close": 17.19
         }
       ]
     },
@@ -1150286,6 +1150031,11 @@
           "date": "2026-12-21",
           "close": 1.2815,
           "inr_close": 118.285
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.2715,
+          "inr_close": 117.9674
         }
       ]
     },
@@ -1157782,6 +1157532,11 @@
           "date": "2026-12-21",
           "close": 1.1021,
           "inr_close": 101.725
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.091,
+          "inr_close": 101.219
         }
       ]
     },
@@ -1165278,6 +1165033,11 @@
           "date": "2026-12-21",
           "close": 0.5078,
           "inr_close": 46.87
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.5031,
+          "inr_close": 46.68
         }
       ]
     },
@@ -1172774,6 +1172534,11 @@
           "date": "2026-12-21",
           "close": 2.9415,
           "inr_close": 271.508
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.9063,
+          "inr_close": 269.6438
         }
       ]
     },
@@ -1180270,6 +1180035,11 @@
           "date": "2026-12-21",
           "close": 1.2947,
           "inr_close": 119.5039
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.2801,
+          "inr_close": 118.7678
         }
       ]
     },
@@ -1181976,6 +1181746,11 @@
           "date": "2026-12-21",
           "close": 0.1163,
           "inr_close": 10.734
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1153,
+          "inr_close": 10.6932
         }
       ]
     },
@@ -1187947,6 +1187722,11 @@
           "date": "2026-12-21",
           "close": 0.2446,
           "inr_close": 22.58
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.2416,
+          "inr_close": 22.42
         }
       ]
     },
@@ -1189163,6 +1188943,11 @@
           "date": "2026-12-21",
           "close": 0.1248,
           "inr_close": 11.517
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1234,
+          "inr_close": 11.447
         }
       ]
     },
@@ -1193859,6 +1193644,11 @@
           "date": "2026-12-21",
           "close": 0.1952,
           "inr_close": 18.02
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1933,
+          "inr_close": 17.939
         }
       ]
     },
@@ -1201355,6 +1201145,11 @@
           "date": "2026-12-21",
           "close": 0.293,
           "inr_close": 27.0484
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.2894,
+          "inr_close": 26.8486
         }
       ]
     },
@@ -1208856,6 +1208651,11 @@
           "date": "2026-12-21",
           "close": 0.5159,
           "inr_close": 47.619
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.5105,
+          "inr_close": 47.368
         }
       ]
     },
@@ -1210312,6 +1210112,11 @@
           "date": "2026-12-21",
           "close": 0.1094,
           "inr_close": 10.0947
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1082,
+          "inr_close": 10.043
         }
       ]
     },
@@ -1217813,6 +1217618,11 @@
           "date": "2026-12-21",
           "close": 0.3214,
           "inr_close": 29.6631
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.3169,
+          "inr_close": 29.4043
         }
       ]
     },
@@ -1225309,6 +1225119,11 @@
           "date": "2026-12-21",
           "close": 24.7478,
           "inr_close": 2284.3
+        },
+        {
+          "date": "2026-12-22",
+          "close": 24.431,
+          "inr_close": 2266.71
         }
       ]
     },
@@ -1232845,6 +1232660,11 @@
           "date": "2026-12-21",
           "close": 1.4044,
           "inr_close": 129.6342
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.3872,
+          "inr_close": 128.706
         }
       ]
     },
@@ -1240341,6 +1240161,11 @@
           "date": "2026-12-21",
           "close": 4.0013,
           "inr_close": 369.3323
+        },
+        {
+          "date": "2026-12-22",
+          "close": 3.9563,
+          "inr_close": 367.0663
         }
       ]
     },
@@ -1247032,6 +1246857,11 @@
           "date": "2026-12-21",
           "close": 0.2476,
           "inr_close": 22.85
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.2444,
+          "inr_close": 22.68
         }
       ]
     },
@@ -1254528,6 +1254358,11 @@
           "date": "2026-12-21",
           "close": 0.4669,
           "inr_close": 43.1
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.4621,
+          "inr_close": 42.87
         }
       ]
     },
@@ -1262024,6 +1261859,11 @@
           "date": "2026-12-21",
           "close": 20.403,
           "inr_close": 1883.2616
+        },
+        {
+          "date": "2026-12-22",
+          "close": 20.1894,
+          "inr_close": 1873.1684
         }
       ]
     },
@@ -1277011,6 +1276851,11 @@
           "date": "2026-12-21",
           "close": 4.5072,
           "inr_close": 416.03
+        },
+        {
+          "date": "2026-12-22",
+          "close": 4.457,
+          "inr_close": 413.52
         }
       ]
     },
@@ -1284507,6 +1284352,11 @@
           "date": "2026-12-21",
           "close": 0.7897,
           "inr_close": 72.8881
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.7799,
+          "inr_close": 72.356
         }
       ]
     },
@@ -1292043,6 +1291893,11 @@
           "date": "2026-12-21",
           "close": 0.3612,
           "inr_close": 33.34
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.3572,
+          "inr_close": 33.14
         }
       ]
     },
@@ -1299539,6 +1299394,11 @@
           "date": "2026-12-21",
           "close": 1.3174,
           "inr_close": 121.601
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.303,
+          "inr_close": 120.896
         }
       ]
     },
@@ -1307035,6 +1306895,11 @@
           "date": "2026-12-21",
           "close": 26.5195,
           "inr_close": 2447.828
+        },
+        {
+          "date": "2026-12-22",
+          "close": 26.2389,
+          "inr_close": 2434.444
         }
       ]
     },
@@ -1313601,6 +1313466,11 @@
           "date": "2026-12-21",
           "close": 0.1952,
           "inr_close": 18.0206
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1935,
+          "inr_close": 17.9496
         }
       ]
     },
@@ -1318307,6 +1318177,11 @@
           "date": "2026-12-21",
           "close": 0.2471,
           "inr_close": 22.8043
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.245,
+          "inr_close": 22.7308
         }
       ]
     },
@@ -1323648,6 +1323523,11 @@
           "date": "2026-12-21",
           "close": 0.1856,
           "inr_close": 17.1311
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1839,
+          "inr_close": 17.0653
         }
       ]
     },
@@ -1331139,6 +1331019,11 @@
           "date": "2026-12-21",
           "close": 0.6878,
           "inr_close": 63.49
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.6802,
+          "inr_close": 63.11
         }
       ]
     },
@@ -1338635,6 +1338520,11 @@
           "date": "2026-12-21",
           "close": 1.35,
           "inr_close": 124.6086
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.3346,
+          "inr_close": 123.8207
         }
       ]
     },
@@ -1344621,6 +1344511,11 @@
           "date": "2026-12-21",
           "close": 0.1056,
           "inr_close": 9.75
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1036,
+          "inr_close": 9.61
         }
       ]
     },
@@ -1349907,6 +1349802,11 @@
           "date": "2026-12-21",
           "close": 0.1716,
           "inr_close": 15.8422
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1696,
+          "inr_close": 15.7377
         }
       ]
     },
@@ -1353188,6 +1353088,11 @@
           "date": "2026-12-21",
           "close": 0.1493,
           "inr_close": 13.78
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1481,
+          "inr_close": 13.74
         }
       ]
     },
@@ -1357314,6 +1357219,11 @@
           "date": "2026-12-21",
           "close": 0.1866,
           "inr_close": 17.224
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1846,
+          "inr_close": 17.125
         }
       ]
     },
@@ -1358315,6 +1358225,11 @@
           "date": "2026-12-21",
           "close": 0.1204,
           "inr_close": 11.11
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1194,
+          "inr_close": 11.08
         }
       ]
     },
@@ -1362366,6 +1362281,11 @@
           "date": "2026-12-21",
           "close": 0.1507,
           "inr_close": 13.91
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.149,
+          "inr_close": 13.82
         }
       ]
     },
@@ -1369862,6 +1369782,11 @@
           "date": "2026-12-21",
           "close": 0.2546,
           "inr_close": 23.5009
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.2516,
+          "inr_close": 23.3463
         }
       ]
     },
@@ -1377343,6 +1377268,11 @@
           "date": "2026-12-21",
           "close": 2.9223,
           "inr_close": 269.74
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.8799,
+          "inr_close": 267.2
         }
       ]
     },
@@ -1384844,6 +1384774,11 @@
           "date": "2026-12-21",
           "close": 1.3847,
           "inr_close": 127.809
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.3684,
+          "inr_close": 126.964
         }
       ]
     },
@@ -1387030,6 +1386965,11 @@
           "date": "2026-12-21",
           "close": 0.1595,
           "inr_close": 14.72
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1571,
+          "inr_close": 14.58
         }
       ]
     },
@@ -1394526,6 +1394466,11 @@
           "date": "2026-12-21",
           "close": 2.6018,
           "inr_close": 240.1519
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.5709,
+          "inr_close": 238.5284
         }
       ]
     },
@@ -1402022,6 +1401967,11 @@
           "date": "2026-12-21",
           "close": 3.7935,
           "inr_close": 350.1554
+        },
+        {
+          "date": "2026-12-22",
+          "close": 3.7415,
+          "inr_close": 347.1378
         }
       ]
     },
@@ -1409513,6 +1409463,11 @@
           "date": "2026-12-21",
           "close": 0.6281,
           "inr_close": 57.98
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.6194,
+          "inr_close": 57.47
         }
       ]
     },
@@ -1417009,6 +1416964,11 @@
           "date": "2026-12-21",
           "close": 2.8218,
           "inr_close": 260.46
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.792,
+          "inr_close": 259.04
         }
       ]
     },
@@ -1421190,6 +1421150,11 @@
           "date": "2026-12-21",
           "close": 0.3869,
           "inr_close": 35.7086
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.3819,
+          "inr_close": 35.4304
         }
       ]
     },
@@ -1428736,6 +1428701,11 @@
           "date": "2026-12-21",
           "close": 2.8839,
           "inr_close": 266.1928
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.8436,
+          "inr_close": 263.8318
         }
       ]
     },
@@ -1433752,6 +1433722,11 @@
           "date": "2026-12-21",
           "close": 5.9738,
           "inr_close": 551.4008
+        },
+        {
+          "date": "2026-12-22",
+          "close": 5.8927,
+          "inr_close": 546.7214
         }
       ]
     },
@@ -1441248,6 +1441223,11 @@
           "date": "2026-12-21",
           "close": 4.1151,
           "inr_close": 379.84
+        },
+        {
+          "date": "2026-12-22",
+          "close": 4.0508,
+          "inr_close": 375.83
         }
       ]
     },
@@ -1446529,6 +1446509,11 @@
           "date": "2026-12-21",
           "close": 0.2578,
           "inr_close": 23.793
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.2549,
+          "inr_close": 23.652
         }
       ]
     },
@@ -1454025,6 +1454010,11 @@
           "date": "2026-12-21",
           "close": 0.4401,
           "inr_close": 40.619
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.4348,
+          "inr_close": 40.3422
         }
       ]
     },
@@ -1459911,6 +1459901,11 @@
           "date": "2026-12-21",
           "close": 1.4365,
           "inr_close": 132.5913
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.4198,
+          "inr_close": 131.7272
         }
       ]
     },
@@ -1464932,6 +1464927,11 @@
           "date": "2026-12-21",
           "close": 0.2497,
           "inr_close": 23.0525
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.247,
+          "inr_close": 22.9164
         }
       ]
     },
@@ -1472428,6 +1472428,11 @@
           "date": "2026-12-21",
           "close": 53.6923,
           "inr_close": 4955.9621
+        },
+        {
+          "date": "2026-12-22",
+          "close": 52.9854,
+          "inr_close": 4915.9817
         }
       ]
     },
@@ -1479924,6 +1479929,11 @@
           "date": "2026-12-21",
           "close": 0.4708,
           "inr_close": 43.46
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.4659,
+          "inr_close": 43.228
         }
       ]
     },
@@ -1487420,6 +1487430,11 @@
           "date": "2026-12-21",
           "close": 1.7927,
           "inr_close": 165.475
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.7679,
+          "inr_close": 164.026
         }
       ]
     },
@@ -1492816,6 +1492831,11 @@
           "date": "2026-12-21",
           "close": 0.2274,
           "inr_close": 20.992
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.2247,
+          "inr_close": 20.846
         }
       ]
     },
@@ -1499937,6 +1499957,11 @@
           "date": "2026-12-21",
           "close": 0.2722,
           "inr_close": 25.1276
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.2687,
+          "inr_close": 24.9298
         }
       ]
     },
@@ -1507428,6 +1507453,11 @@
           "date": "2026-12-21",
           "close": 17.561,
           "inr_close": 1620.9301
+        },
+        {
+          "date": "2026-12-22",
+          "close": 17.3721,
+          "inr_close": 1611.7824
         }
       ]
     },
@@ -1514924,6 +1514954,11 @@
           "date": "2026-12-21",
           "close": 5.8562,
           "inr_close": 540.5477
+        },
+        {
+          "date": "2026-12-22",
+          "close": 5.7844,
+          "inr_close": 536.6786
         }
       ]
     },
@@ -1522420,6 +1522455,11 @@
           "date": "2026-12-21",
           "close": 2.5238,
           "inr_close": 232.951
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.4969,
+          "inr_close": 231.66
         }
       ]
     },
@@ -1529956,6 +1529996,11 @@
           "date": "2026-12-21",
           "close": 1.6102,
           "inr_close": 148.63
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.5922,
+          "inr_close": 147.72
         }
       ]
     },
@@ -1537452,6 +1537497,11 @@
           "date": "2026-12-21",
           "close": 1.8569,
           "inr_close": 171.394
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.8324,
+          "inr_close": 170.014
         }
       ]
     },
@@ -1542438,6 +1542488,11 @@
           "date": "2026-12-21",
           "close": 0.216,
           "inr_close": 19.94
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.2132,
+          "inr_close": 19.78
         }
       ]
     },
@@ -1549934,6 +1549989,11 @@
           "date": "2026-12-21",
           "close": 10.2863,
           "inr_close": 949.46
+        },
+        {
+          "date": "2026-12-22",
+          "close": 10.1284,
+          "inr_close": 939.71
         }
       ]
     },
@@ -1557430,6 +1557490,11 @@
           "date": "2026-12-21",
           "close": 0.8566,
           "inr_close": 79.07
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.8461,
+          "inr_close": 78.5
         }
       ]
     },
@@ -1564926,6 +1564991,11 @@
           "date": "2026-12-21",
           "close": 34.3921,
           "inr_close": 3174.4978
+        },
+        {
+          "date": "2026-12-22",
+          "close": 33.9663,
+          "inr_close": 3151.3903
         }
       ]
     },
@@ -1572407,6 +1572477,11 @@
           "date": "2026-12-21",
           "close": 1.508,
           "inr_close": 139.19
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.4803,
+          "inr_close": 137.34
         }
       ]
     },
@@ -1579903,6 +1579978,11 @@
           "date": "2026-12-21",
           "close": 1.3125,
           "inr_close": 121.1493
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.3009,
+          "inr_close": 120.696
         }
       ]
     },
@@ -1581539,6 +1581619,11 @@
           "date": "2026-12-21",
           "close": 0.1155,
           "inr_close": 10.66
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.114,
+          "inr_close": 10.58
         }
       ]
     },
@@ -1584175,6 +1584260,11 @@
           "date": "2026-12-21",
           "close": 0.158,
           "inr_close": 14.58
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1567,
+          "inr_close": 14.54
         }
       ]
     },
@@ -1591666,6 +1591756,11 @@
           "date": "2026-12-21",
           "close": 0.7552,
           "inr_close": 69.71
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.7448,
+          "inr_close": 69.1
         }
       ]
     },
@@ -1599162,6 +1599257,11 @@
           "date": "2026-12-21",
           "close": 0.6998,
           "inr_close": 64.59
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.6922,
+          "inr_close": 64.22
         }
       ]
     },
@@ -1602838,6 +1602938,11 @@
           "date": "2026-12-21",
           "close": 0.1944,
           "inr_close": 17.9421
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1924,
+          "inr_close": 17.8474
         }
       ]
     },
@@ -1610329,6 +1610434,11 @@
           "date": "2026-12-21",
           "close": 3.4809,
           "inr_close": 321.3009
+        },
+        {
+          "date": "2026-12-22",
+          "close": 3.43,
+          "inr_close": 318.2398
         }
       ]
     },
@@ -1617820,6 +1617930,11 @@
           "date": "2026-12-21",
           "close": 0.4261,
           "inr_close": 39.33
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.4222,
+          "inr_close": 39.1728
         }
       ]
     },
@@ -1622001,6 +1622116,11 @@
           "date": "2026-12-21",
           "close": 0.4372,
           "inr_close": 40.3559
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.4322,
+          "inr_close": 40.1027
         }
       ]
     },
@@ -1626957,6 +1627077,11 @@
           "date": "2026-12-21",
           "close": 0.2603,
           "inr_close": 24.0298
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.2567,
+          "inr_close": 23.8186
         }
       ]
     },
@@ -1634453,6 +1634578,11 @@
           "date": "2026-12-21",
           "close": 1.2723,
           "inr_close": 117.4406
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.255,
+          "inr_close": 116.4348
         }
       ]
     },
@@ -1641949,6 +1642079,11 @@
           "date": "2026-12-21",
           "close": 0.6431,
           "inr_close": 59.36
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.6342,
+          "inr_close": 58.84
         }
       ]
     },
@@ -1648595,6 +1648730,11 @@
           "date": "2026-12-21",
           "close": 0.2244,
           "inr_close": 20.71
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.2217,
+          "inr_close": 20.57
         }
       ]
     },
@@ -1656091,6 +1656231,11 @@
           "date": "2026-12-21",
           "close": 3.3502,
           "inr_close": 309.2343
+        },
+        {
+          "date": "2026-12-22",
+          "close": 3.2786,
+          "inr_close": 304.1845
         }
       ]
     },
@@ -1659182,6 +1659327,11 @@
           "date": "2026-12-21",
           "close": 0.1302,
           "inr_close": 12.0163
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1281,
+          "inr_close": 11.8878
         }
       ]
     },
@@ -1666678,6 +1666828,11 @@
           "date": "2026-12-21",
           "close": 2.7167,
           "inr_close": 250.761
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.6841,
+          "inr_close": 249.032
         }
       ]
     },
@@ -1669004,6 +1669159,11 @@
           "date": "2026-12-21",
           "close": 0.1387,
           "inr_close": 12.798
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1369,
+          "inr_close": 12.705
         }
       ]
     },
@@ -1672850,6 +1673010,11 @@
           "date": "2026-12-21",
           "close": 0.147,
           "inr_close": 13.57
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1454,
+          "inr_close": 13.49
         }
       ]
     },
@@ -1680391,6 +1680556,11 @@
           "date": "2026-12-21",
           "close": 0.6112,
           "inr_close": 56.415
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.6021,
+          "inr_close": 55.866
         }
       ]
     },
@@ -1687887,6 +1688057,11 @@
           "date": "2026-12-21",
           "close": 2.2306,
           "inr_close": 205.8907
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.2025,
+          "inr_close": 204.3515
         }
       ]
     },
@@ -1695388,6 +1695563,11 @@
           "date": "2026-12-21",
           "close": 0.5728,
           "inr_close": 52.873
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.5649,
+          "inr_close": 52.409
         }
       ]
     },
@@ -1699259,6 +1699439,11 @@
           "date": "2026-12-21",
           "close": 0.16,
           "inr_close": 14.7721
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1587,
+          "inr_close": 14.7206
         }
       ]
     },
@@ -1706795,6 +1706980,11 @@
           "date": "2026-12-21",
           "close": 1.5052,
           "inr_close": 138.93
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.4854,
+          "inr_close": 137.82
         }
       ]
     },
@@ -1711811,6 +1712001,11 @@
           "date": "2026-12-21",
           "close": 1.1281,
           "inr_close": 104.1253
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.1131,
+          "inr_close": 103.2694
         }
       ]
     },
@@ -1719357,6 +1719552,11 @@
           "date": "2026-12-21",
           "close": 2.3046,
           "inr_close": 212.7239
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.2751,
+          "inr_close": 211.0802
         }
       ]
     },
@@ -1726853,6 +1727053,11 @@
           "date": "2026-12-21",
           "close": 1.1007,
           "inr_close": 101.6
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.0839,
+          "inr_close": 100.56
         }
       ]
     },
@@ -1734244,6 +1734449,11 @@
           "date": "2026-12-21",
           "close": 0.3211,
           "inr_close": 29.6431
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.3172,
+          "inr_close": 29.4331
         }
       ]
     },
@@ -1741740,6 +1741950,11 @@
           "date": "2026-12-21",
           "close": 0.4851,
           "inr_close": 44.78
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.4788,
+          "inr_close": 44.42
         }
       ]
     },
@@ -1749236,6 +1749451,11 @@
           "date": "2026-12-21",
           "close": 2.1521,
           "inr_close": 198.641
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2.1234,
+          "inr_close": 197.0048
         }
       ]
     },
@@ -1756732,6 +1756952,11 @@
           "date": "2026-12-21",
           "close": 3.5245,
           "inr_close": 325.322
+        },
+        {
+          "date": "2026-12-22",
+          "close": 3.476,
+          "inr_close": 322.504
         }
       ]
     },
@@ -1764228,6 +1764453,11 @@
           "date": "2026-12-21",
           "close": 1.6839,
           "inr_close": 155.428
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1.6717,
+          "inr_close": 155.104
         }
       ]
     },
@@ -1771724,6 +1771954,11 @@
           "date": "2026-12-21",
           "close": 0.4524,
           "inr_close": 41.7571
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.4468,
+          "inr_close": 41.4568
         }
       ]
     },
@@ -1773475,6 +1773710,11 @@
           "date": "2026-12-21",
           "close": 0.1236,
           "inr_close": 11.412
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1221,
+          "inr_close": 11.326
         }
       ]
     },
@@ -1774796,6 +1775036,11 @@
           "date": "2026-12-21",
           "close": 0.1303,
           "inr_close": 12.03
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1292,
+          "inr_close": 11.99
         }
       ]
     },
@@ -1776082,6 +1776327,11 @@
           "date": "2026-12-21",
           "close": 0.1418,
           "inr_close": 13.09
+        },
+        {
+          "date": "2026-12-22",
+          "close": 0.1399,
+          "inr_close": 12.98
         }
       ]
     }
@@ -1788585,7 +1788835,7 @@
         },
         {
           "date": "2026-12-22",
-          "rate": 99.372
+          "rate": 99.3066
         }
       ]
     },
@@ -1794836,7 +1795086,7 @@
         },
         {
           "date": "2026-12-22",
-          "rate": 118.7274
+          "rate": 118.6657
         }
       ]
     }
