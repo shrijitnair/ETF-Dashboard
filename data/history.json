@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-22T03:57:41.469013Z",
+  "built_at": "2026-12-22T11:10:54.763045Z",
   "series": {
     "sifs:SIF-9": {
       "item_id": "sifs:SIF-9",
@@ -10258,6 +10258,11 @@
           "date": "2026-09-23",
           "close": 0.1112,
           "inr_close": 10.6442
+        },
+        {
+          "date": "2026-12-21",
+          "close": 0.1199,
+          "inr_close": 11.0708
         }
       ]
     },
@@ -11018,6 +11023,11 @@
           "date": "2026-09-23",
           "close": 0.1095,
           "inr_close": 10.48
+        },
+        {
+          "date": "2026-12-21",
+          "close": 0.1114,
+          "inr_close": 10.28
         }
       ]
     },
@@ -14828,6 +14838,11 @@
           "date": "2026-12-18",
           "close": 0.1136,
           "inr_close": 10.4853
+        },
+        {
+          "date": "2026-12-21",
+          "close": 0.1136,
+          "inr_close": 10.4867
         }
       ]
     },
@@ -16488,6 +16503,11 @@
           "date": "2026-12-18",
           "close": 0.1416,
           "inr_close": 13.0729
+        },
+        {
+          "date": "2026-12-21",
+          "close": 0.1409,
+          "inr_close": 13.0051
         }
       ]
     },
@@ -21913,6 +21933,11 @@
           "date": "2026-09-23",
           "close": 0.1092,
           "inr_close": 10.4491
+        },
+        {
+          "date": "2026-12-21",
+          "close": 0.1146,
+          "inr_close": 10.5768
         }
       ]
     },
@@ -22278,6 +22303,11 @@
           "date": "2026-09-23",
           "close": 0.1136,
           "inr_close": 10.87
+        },
+        {
+          "date": "2026-12-21",
+          "close": 0.1195,
+          "inr_close": 11.03
         }
       ]
     },
@@ -26688,6 +26718,11 @@
           "date": "2026-12-18",
           "close": 0.1097,
           "inr_close": 10.1238
+        },
+        {
+          "date": "2026-12-21",
+          "close": 0.11,
+          "inr_close": 10.1537
         }
       ]
     },
@@ -27178,6 +27213,636 @@
           "date": "2026-12-21",
           "close": 0.109,
           "inr_close": 10.0569
+        }
+      ]
+    },
+    "sifs:SIF-163": {
+      "item_id": "sifs:SIF-163",
+      "ticker": "SIF-163",
+      "scheme_code": "SIF-163",
+      "source_ticker": "SIF-163",
+      "name": "Altiva Equity Long-Short Fund",
+      "currency": "INR",
+      "points": [
+        {
+          "date": "2026-10-05",
+          "close": 0.104,
+          "inr_close": 10.0196
+        },
+        {
+          "date": "2026-10-06",
+          "close": 0.1049,
+          "inr_close": 10.1081
+        },
+        {
+          "date": "2026-10-07",
+          "close": 0.1043,
+          "inr_close": 10.0553
+        },
+        {
+          "date": "2026-10-08",
+          "close": 0.1024,
+          "inr_close": 9.904
+        },
+        {
+          "date": "2026-10-09",
+          "close": 0.1035,
+          "inr_close": 10.0165
+        },
+        {
+          "date": "2026-10-12",
+          "close": 0.1032,
+          "inr_close": 9.9909
+        },
+        {
+          "date": "2026-10-13",
+          "close": 0.1056,
+          "inr_close": 10.114
+        },
+        {
+          "date": "2026-10-14",
+          "close": 0.1057,
+          "inr_close": 10.0727
+        },
+        {
+          "date": "2026-10-15",
+          "close": 0.1068,
+          "inr_close": 10.1626
+        },
+        {
+          "date": "2026-10-16",
+          "close": 0.1081,
+          "inr_close": 10.221
+        },
+        {
+          "date": "2026-10-19",
+          "close": 0.1066,
+          "inr_close": 10.1293
+        },
+        {
+          "date": "2026-10-21",
+          "close": 0.1062,
+          "inr_close": 10.0633
+        },
+        {
+          "date": "2026-10-22",
+          "close": 0.1061,
+          "inr_close": 10.0048
+        },
+        {
+          "date": "2026-10-23",
+          "close": 0.1047,
+          "inr_close": 9.917
+        },
+        {
+          "date": "2026-10-26",
+          "close": 0.1054,
+          "inr_close": 10.0025
+        },
+        {
+          "date": "2026-10-28",
+          "close": 0.1055,
+          "inr_close": 10.0371
+        },
+        {
+          "date": "2026-10-29",
+          "close": 0.1063,
+          "inr_close": 10.1186
+        },
+        {
+          "date": "2026-10-30",
+          "close": 0.1062,
+          "inr_close": 10.1072
+        },
+        {
+          "date": "2026-11-02",
+          "close": 0.108,
+          "inr_close": 10.2493
+        },
+        {
+          "date": "2026-11-03",
+          "close": 0.1096,
+          "inr_close": 10.3858
+        },
+        {
+          "date": "2026-11-04",
+          "close": 0.1104,
+          "inr_close": 10.4585
+        },
+        {
+          "date": "2026-11-05",
+          "close": 0.1129,
+          "inr_close": 10.6667
+        },
+        {
+          "date": "2026-11-06",
+          "close": 0.1145,
+          "inr_close": 10.8158
+        },
+        {
+          "date": "2026-11-09",
+          "close": 0.1157,
+          "inr_close": 10.8613
+        },
+        {
+          "date": "2026-11-11",
+          "close": 0.1165,
+          "inr_close": 10.9468
+        },
+        {
+          "date": "2026-11-12",
+          "close": 0.1172,
+          "inr_close": 10.9831
+        },
+        {
+          "date": "2026-11-13",
+          "close": 0.1165,
+          "inr_close": 10.9584
+        },
+        {
+          "date": "2026-11-16",
+          "close": 0.1166,
+          "inr_close": 10.9878
+        },
+        {
+          "date": "2026-11-17",
+          "close": 0.1172,
+          "inr_close": 11.0131
+        },
+        {
+          "date": "2026-11-18",
+          "close": 0.1171,
+          "inr_close": 10.9491
+        },
+        {
+          "date": "2026-11-19",
+          "close": 0.1183,
+          "inr_close": 11.0566
+        },
+        {
+          "date": "2026-11-20",
+          "close": 0.1196,
+          "inr_close": 11.1597
+        },
+        {
+          "date": "2026-11-23",
+          "close": 0.1188,
+          "inr_close": 11.0101
+        },
+        {
+          "date": "2026-11-25",
+          "close": 0.1202,
+          "inr_close": 11.1529
+        },
+        {
+          "date": "2026-11-26",
+          "close": 0.1214,
+          "inr_close": 11.1992
+        },
+        {
+          "date": "2026-11-27",
+          "close": 0.1204,
+          "inr_close": 11.1265
+        },
+        {
+          "date": "2026-11-30",
+          "close": 0.1222,
+          "inr_close": 11.3634
+        },
+        {
+          "date": "2026-12-01",
+          "close": 0.1224,
+          "inr_close": 11.2913
+        },
+        {
+          "date": "2026-12-02",
+          "close": 0.121,
+          "inr_close": 11.1983
+        },
+        {
+          "date": "2026-12-03",
+          "close": 0.1206,
+          "inr_close": 11.2105
+        },
+        {
+          "date": "2026-12-04",
+          "close": 0.1219,
+          "inr_close": 11.2438
+        },
+        {
+          "date": "2026-12-07",
+          "close": 0.1216,
+          "inr_close": 11.3085
+        },
+        {
+          "date": "2026-12-08",
+          "close": 0.122,
+          "inr_close": 11.3141
+        },
+        {
+          "date": "2026-12-09",
+          "close": 0.1224,
+          "inr_close": 11.3289
+        },
+        {
+          "date": "2026-12-10",
+          "close": 0.122,
+          "inr_close": 11.283
+        },
+        {
+          "date": "2026-12-11",
+          "close": 0.1226,
+          "inr_close": 11.3744
+        },
+        {
+          "date": "2026-12-14",
+          "close": 0.123,
+          "inr_close": 11.3661
+        },
+        {
+          "date": "2026-12-16",
+          "close": 0.1223,
+          "inr_close": 11.2544
+        },
+        {
+          "date": "2026-12-17",
+          "close": 0.1227,
+          "inr_close": 11.2995
+        },
+        {
+          "date": "2026-12-18",
+          "close": 0.1233,
+          "inr_close": 11.3795
+        },
+        {
+          "date": "2026-12-21",
+          "close": 0.1224,
+          "inr_close": 11.2998
+        }
+      ]
+    },
+    "sifs:SIF-167": {
+      "item_id": "sifs:SIF-167",
+      "ticker": "SIF-167",
+      "scheme_code": "SIF-167",
+      "source_ticker": "SIF-167",
+      "name": "Titanium Active Asset Allocator Long-Short Fund",
+      "currency": "INR",
+      "points": [
+        {
+          "date": "2026-10-16",
+          "close": 0.106,
+          "inr_close": 10.0208
+        },
+        {
+          "date": "2026-10-19",
+          "close": 0.1055,
+          "inr_close": 10.0217
+        },
+        {
+          "date": "2026-10-21",
+          "close": 0.1057,
+          "inr_close": 10.0096
+        },
+        {
+          "date": "2026-10-22",
+          "close": 0.106,
+          "inr_close": 9.9974
+        },
+        {
+          "date": "2026-10-23",
+          "close": 0.1055,
+          "inr_close": 9.9889
+        },
+        {
+          "date": "2026-10-26",
+          "close": 0.1054,
+          "inr_close": 10.002
+        },
+        {
+          "date": "2026-10-27",
+          "close": 0.1053,
+          "inr_close": 10.0194
+        },
+        {
+          "date": "2026-10-28",
+          "close": 0.1054,
+          "inr_close": 10.0352
+        },
+        {
+          "date": "2026-10-29",
+          "close": 0.1056,
+          "inr_close": 10.0521
+        },
+        {
+          "date": "2026-10-30",
+          "close": 0.1057,
+          "inr_close": 10.0587
+        },
+        {
+          "date": "2026-11-02",
+          "close": 0.1062,
+          "inr_close": 10.0765
+        },
+        {
+          "date": "2026-11-03",
+          "close": 0.1064,
+          "inr_close": 10.0822
+        },
+        {
+          "date": "2026-11-04",
+          "close": 0.1065,
+          "inr_close": 10.0908
+        },
+        {
+          "date": "2026-11-05",
+          "close": 0.1067,
+          "inr_close": 10.0855
+        },
+        {
+          "date": "2026-11-06",
+          "close": 0.1068,
+          "inr_close": 10.0928
+        },
+        {
+          "date": "2026-11-09",
+          "close": 0.1076,
+          "inr_close": 10.0995
+        },
+        {
+          "date": "2026-11-11",
+          "close": 0.1076,
+          "inr_close": 10.1092
+        },
+        {
+          "date": "2026-11-12",
+          "close": 0.108,
+          "inr_close": 10.1183
+        },
+        {
+          "date": "2026-11-13",
+          "close": 0.1076,
+          "inr_close": 10.1192
+        },
+        {
+          "date": "2026-11-16",
+          "close": 0.1077,
+          "inr_close": 10.1501
+        },
+        {
+          "date": "2026-11-17",
+          "close": 0.108,
+          "inr_close": 10.1486
+        },
+        {
+          "date": "2026-11-18",
+          "close": 0.1087,
+          "inr_close": 10.1649
+        },
+        {
+          "date": "2026-11-19",
+          "close": 0.1087,
+          "inr_close": 10.1617
+        },
+        {
+          "date": "2026-11-20",
+          "close": 0.1091,
+          "inr_close": 10.1788
+        },
+        {
+          "date": "2026-11-23",
+          "close": 0.1097,
+          "inr_close": 10.1647
+        },
+        {
+          "date": "2026-11-25",
+          "close": 0.1096,
+          "inr_close": 10.1714
+        },
+        {
+          "date": "2026-11-26",
+          "close": 0.1103,
+          "inr_close": 10.1701
+        },
+        {
+          "date": "2026-11-27",
+          "close": 0.11,
+          "inr_close": 10.1733
+        },
+        {
+          "date": "2026-11-30",
+          "close": 0.1098,
+          "inr_close": 10.2065
+        },
+        {
+          "date": "2026-12-01",
+          "close": 0.1103,
+          "inr_close": 10.1727
+        },
+        {
+          "date": "2026-12-02",
+          "close": 0.11,
+          "inr_close": 10.1807
+        },
+        {
+          "date": "2026-12-03",
+          "close": 0.1094,
+          "inr_close": 10.1761
+        },
+        {
+          "date": "2026-12-04",
+          "close": 0.1102,
+          "inr_close": 10.1668
+        },
+        {
+          "date": "2026-12-07",
+          "close": 0.1097,
+          "inr_close": 10.2001
+        },
+        {
+          "date": "2026-12-08",
+          "close": 0.1099,
+          "inr_close": 10.1905
+        },
+        {
+          "date": "2026-12-09",
+          "close": 0.1103,
+          "inr_close": 10.2038
+        },
+        {
+          "date": "2026-12-10",
+          "close": 0.1101,
+          "inr_close": 10.1885
+        },
+        {
+          "date": "2026-12-11",
+          "close": 0.1101,
+          "inr_close": 10.2112
+        },
+        {
+          "date": "2026-12-15",
+          "close": 0.1108,
+          "inr_close": 10.2173
+        },
+        {
+          "date": "2026-12-16",
+          "close": 0.111,
+          "inr_close": 10.2125
+        },
+        {
+          "date": "2026-12-17",
+          "close": 0.111,
+          "inr_close": 10.2238
+        },
+        {
+          "date": "2026-12-18",
+          "close": 0.1108,
+          "inr_close": 10.2294
+        },
+        {
+          "date": "2026-12-21",
+          "close": 0.1107,
+          "inr_close": 10.2185
+        }
+      ]
+    },
+    "sifs:SIF-194": {
+      "item_id": "sifs:SIF-194",
+      "ticker": "SIF-194",
+      "scheme_code": "SIF-194",
+      "source_ticker": "SIF-194",
+      "name": "H-SIF Hybrid Long-Short Fund",
+      "currency": "INR",
+      "points": [
+        {
+          "date": "2026-12-01",
+          "close": 0.1084,
+          "inr_close": 10.0021
+        },
+        {
+          "date": "2026-12-02",
+          "close": 0.1081,
+          "inr_close": 9.998
+        },
+        {
+          "date": "2026-12-03",
+          "close": 0.1073,
+          "inr_close": 9.9813
+        },
+        {
+          "date": "2026-12-04",
+          "close": 0.1082,
+          "inr_close": 9.9798
+        },
+        {
+          "date": "2026-12-07",
+          "close": 0.1078,
+          "inr_close": 10.0186
+        },
+        {
+          "date": "2026-12-08",
+          "close": 0.108,
+          "inr_close": 10.0104
+        },
+        {
+          "date": "2026-12-09",
+          "close": 0.1082,
+          "inr_close": 10.0138
+        },
+        {
+          "date": "2026-12-10",
+          "close": 0.1081,
+          "inr_close": 10.0019
+        },
+        {
+          "date": "2026-12-11",
+          "close": 0.1079,
+          "inr_close": 10.0106
+        },
+        {
+          "date": "2026-12-14",
+          "close": 0.1082,
+          "inr_close": 9.9987
+        },
+        {
+          "date": "2026-12-16",
+          "close": 0.1083,
+          "inr_close": 9.9623
+        },
+        {
+          "date": "2026-12-17",
+          "close": 0.1083,
+          "inr_close": 9.9746
+        },
+        {
+          "date": "2026-12-18",
+          "close": 0.1081,
+          "inr_close": 9.9766
+        },
+        {
+          "date": "2026-12-21",
+          "close": 0.1078,
+          "inr_close": 9.9531
+        }
+      ]
+    },
+    "sifs:SIF-196": {
+      "item_id": "sifs:SIF-196",
+      "ticker": "SIF-196",
+      "scheme_code": "SIF-196",
+      "source_ticker": "SIF-196",
+      "name": "Infinity Equity Long-Short Fund",
+      "currency": "INR",
+      "points": [
+        {
+          "date": "2026-12-10",
+          "close": 0.1083,
+          "inr_close": 10.015
+        },
+        {
+          "date": "2026-12-11",
+          "close": 0.108,
+          "inr_close": 10.019
+        },
+        {
+          "date": "2026-12-14",
+          "close": 0.1086,
+          "inr_close": 10.028
+        },
+        {
+          "date": "2026-12-16",
+          "close": 0.1089,
+          "inr_close": 10.022
+        },
+        {
+          "date": "2026-12-17",
+          "close": 0.1085,
+          "inr_close": 9.994
+        },
+        {
+          "date": "2026-12-18",
+          "close": 0.11,
+          "inr_close": 10.151
+        },
+        {
+          "date": "2026-12-21",
+          "close": 0.1094,
+          "inr_close": 10.102
+        }
+      ]
+    },
+    "sifs:SIF-202": {
+      "item_id": "sifs:SIF-202",
+      "ticker": "SIF-202",
+      "scheme_code": "SIF-202",
+      "source_ticker": "SIF-202",
+      "name": "MSIF Hybrid Long-Short Fund",
+      "currency": "INR",
+      "points": [
+        {
+          "date": "2026-12-21",
+          "close": 0.1085,
+          "inr_close": 10.0167
         }
       ]
     },
@@ -322019,11 +322684,6 @@
       "currency": "USD",
       "points": [
         {
-          "date": "2020-12-21",
-          "close": 369.42,
-          "inr_close": 27313.1805
-        },
-        {
           "date": "2020-12-22",
           "close": 371.95,
           "inr_close": 27500.2368
@@ -329572,6 +330232,11 @@
           "date": "2026-12-17",
           "close": 774.32,
           "inr_close": 71311.1556
+        },
+        {
+          "date": "2026-12-22",
+          "close": 792.07,
+          "inr_close": 73496.1767
         }
       ]
     },
@@ -329584,11 +330249,6 @@
       "name": "Vanguard S&P 500 UCITS ETF USD Accumulation",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 66.26,
-          "inr_close": 4898.9533
-        },
         {
           "date": "2020-12-22",
           "close": 66.785,
@@ -337143,6 +337803,11 @@
           "date": "2026-12-17",
           "close": 138.88,
           "inr_close": 12790.1818
+        },
+        {
+          "date": "2026-12-22",
+          "close": 142.02,
+          "inr_close": 13178.0363
         }
       ]
     },
@@ -341119,6 +341784,11 @@
           "date": "2026-12-17",
           "close": 17.776,
           "inr_close": 1637.0842
+        },
+        {
+          "date": "2026-12-22",
+          "close": 18.1827,
+          "inr_close": 1687.1727
         }
       ]
     },
@@ -341131,11 +341801,6 @@
       "name": "Invesco S&P 500 UCITS ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 6.8059,
-          "inr_close": 503.1963
-        },
         {
           "date": "2020-12-22",
           "close": 6.8516,
@@ -348695,6 +349360,11 @@
           "date": "2026-12-17",
           "close": 14.423,
           "inr_close": 1328.2891
+        },
+        {
+          "date": "2026-12-22",
+          "close": 14.7595,
+          "inr_close": 1369.534
         }
       ]
     },
@@ -348707,11 +349377,6 @@
       "name": "iShares NASDAQ 100 UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 708.16,
-          "inr_close": 52358.022
-        },
         {
           "date": "2020-12-22",
           "close": 715.05,
@@ -356236,6 +356901,11 @@
           "date": "2026-12-17",
           "close": 1564.8,
           "inr_close": 144110.5728
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1586.0,
+          "inr_close": 147164.9415
         }
       ]
     },
@@ -363712,6 +364382,11 @@
           "date": "2026-12-17",
           "close": 63.22,
           "inr_close": 5822.2586
+        },
+        {
+          "date": "2026-12-22",
+          "close": 64.08,
+          "inr_close": 5945.9834
         }
       ]
     },
@@ -363724,11 +364399,6 @@
       "name": "Xtrackers Russell 2000 UCITS ETF 1C",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 275.35,
-          "inr_close": 20358.0861
-        },
         {
           "date": "2020-12-22",
           "close": 280.73,
@@ -371288,6 +371958,11 @@
           "date": "2026-12-17",
           "close": 395.79,
           "inr_close": 36450.3598
+        },
+        {
+          "date": "2026-12-22",
+          "close": 400.68,
+          "inr_close": 37179.0969
         }
       ]
     },
@@ -371300,11 +371975,6 @@
       "name": "iShares Core MSCI World UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 71.51,
-          "inr_close": 5287.1137
-        },
         {
           "date": "2020-12-22",
           "close": 72.08,
@@ -378864,6 +379534,11 @@
           "date": "2026-12-17",
           "close": 136.77,
           "inr_close": 12595.8608
+        },
+        {
+          "date": "2026-12-22",
+          "close": 139.8,
+          "inr_close": 12972.0424
         }
       ]
     },
@@ -378876,11 +379551,6 @@
       "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 97.46,
-          "inr_close": 7205.7345
-        },
         {
           "date": "2020-12-22",
           "close": 97.94,
@@ -386435,6 +387105,11 @@
           "date": "2026-12-17",
           "close": 178.22,
           "inr_close": 16413.2066
+        },
+        {
+          "date": "2026-12-22",
+          "close": 181.44,
+          "inr_close": 16835.818
         }
       ]
     },
@@ -390866,6 +391541,11 @@
           "date": "2026-12-18",
           "close": 8.7892,
           "inr_close": 811.2038
+        },
+        {
+          "date": "2026-12-22",
+          "close": 8.952,
+          "inr_close": 830.6561
         }
       ]
     },
@@ -390878,11 +391558,6 @@
       "name": "iShares Core MSCI EM IMI UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 34.66,
-          "inr_close": 2562.5976
-        },
         {
           "date": "2020-12-22",
           "close": 34.38,
@@ -398442,6 +399117,11 @@
           "date": "2026-12-17",
           "close": 47.83,
           "inr_close": 4404.9136
+        },
+        {
+          "date": "2026-12-22",
+          "close": 47.16,
+          "inr_close": 4375.9764
         }
       ]
     },
@@ -398454,11 +399134,6 @@
       "name": "Xtrackers MSCI Emerging Markets UCITS ETF 1C",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 60.07,
-          "inr_close": 4441.2936
-        },
         {
           "date": "2020-12-22",
           "close": 59.66,
@@ -406018,6 +406693,11 @@
           "date": "2026-12-17",
           "close": 81.04,
           "inr_close": 7463.3951
+        },
+        {
+          "date": "2026-12-22",
+          "close": 79.89,
+          "inr_close": 7412.9931
         }
       ]
     },
@@ -406030,11 +406710,6 @@
       "name": "Vanguard FTSE Emerging Markets UCITS ETF USD Accumulation",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 62.3,
-          "inr_close": 4606.1693
-        },
         {
           "date": "2020-12-22",
           "close": 61.98,
@@ -413589,6 +414264,11 @@
           "date": "2026-12-17",
           "close": 79.25,
           "inr_close": 7298.5446
+        },
+        {
+          "date": "2026-12-22",
+          "close": 78.3,
+          "inr_close": 7265.4574
         }
       ]
     },
@@ -417130,6 +417810,11 @@
           "date": "2026-12-17",
           "close": 42.53,
           "inr_close": 3916.8087
+        },
+        {
+          "date": "2026-12-22",
+          "close": 43.33,
+          "inr_close": 4020.5909
         }
       ]
     },
@@ -417142,11 +417827,6 @@
       "name": "iShares MSCI World Small Cap UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 6.2595,
-          "inr_close": 462.798
-        },
         {
           "date": "2020-12-22",
           "close": 6.329,
@@ -424706,6 +425386,11 @@
           "date": "2026-12-17",
           "close": 9.79,
           "inr_close": 901.612
+        },
+        {
+          "date": "2026-12-22",
+          "close": 9.916,
+          "inr_close": 920.1057
         }
       ]
     },
@@ -424718,11 +425403,6 @@
       "name": "VanEck Semiconductor UCITS ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 20.1225,
-          "inr_close": 1487.7631
-        },
         {
           "date": "2020-12-22",
           "close": 20.155,
@@ -432277,6 +432957,11 @@
           "date": "2026-12-17",
           "close": 88.0,
           "inr_close": 8104.3776
+        },
+        {
+          "date": "2026-12-22",
+          "close": 85.22,
+          "inr_close": 7907.564
         }
       ]
     },
@@ -432289,11 +432974,6 @@
       "name": "State Street SPDR S&P U.S. Technology Select Sector UCITS ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 65.075,
-          "inr_close": 4811.3396
-        },
         {
           "date": "2020-12-22",
           "close": 66.56,
@@ -439848,6 +440528,11 @@
           "date": "2026-12-17",
           "close": 163.59,
           "inr_close": 15065.8534
+        },
+        {
+          "date": "2026-12-22",
+          "close": 165.9758,
+          "inr_close": 15400.8946
         }
       ]
     },
@@ -439860,11 +440545,6 @@
       "name": "Xtrackers MSCI World Information Technology UCITS ETF 1C",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 50.83,
-          "inr_close": 3758.1316
-        },
         {
           "date": "2020-12-22",
           "close": 51.965,
@@ -447424,6 +448104,11 @@
           "date": "2026-12-17",
           "close": 126.57,
           "inr_close": 11656.4894
+        },
+        {
+          "date": "2026-12-22",
+          "close": 128.13,
+          "inr_close": 11889.1833
         }
       ]
     },
@@ -447436,11 +448121,6 @@
       "name": "iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 15.86,
-          "inr_close": 1172.6139
-        },
         {
           "date": "2020-12-22",
           "close": 16.175,
@@ -455000,6 +455680,11 @@
           "date": "2026-12-17",
           "close": 44.72,
           "inr_close": 4118.4974
+        },
+        {
+          "date": "2026-12-22",
+          "close": 45.3711,
+          "inr_close": 4209.9845
         }
       ]
     },
@@ -455012,11 +455697,6 @@
       "name": "iShares S&P 500 Health Care Sector UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 8.27,
-          "inr_close": 611.445
-        },
         {
           "date": "2020-12-22",
           "close": 8.3675,
@@ -462576,6 +463256,11 @@
           "date": "2026-12-17",
           "close": 14.345,
           "inr_close": 1321.1057
+        },
+        {
+          "date": "2026-12-22",
+          "close": 14.63,
+          "inr_close": 1357.5177
         }
       ]
     },
@@ -462588,11 +463273,6 @@
       "name": "iShares Nasdaq US Biotechnology UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 6.9425,
-          "inr_close": 513.2958
-        },
         {
           "date": "2020-12-22",
           "close": 7.0363,
@@ -470152,6 +470832,11 @@
           "date": "2026-12-17",
           "close": 11.045,
           "inr_close": 1017.1915
+        },
+        {
+          "date": "2026-12-22",
+          "close": 10.94,
+          "inr_close": 1015.1226
         }
       ]
     },
@@ -470164,11 +470849,6 @@
       "name": "iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 58.06,
-          "inr_close": 4292.6838
-        },
         {
           "date": "2020-12-22",
           "close": 58.24,
@@ -477728,6 +478408,11 @@
           "date": "2026-12-17",
           "close": 99.87,
           "inr_close": 9197.5478
+        },
+        {
+          "date": "2026-12-22",
+          "close": 100.51,
+          "inr_close": 9326.3232
         }
       ]
     },
@@ -479744,6 +480429,11 @@
           "date": "2026-12-17",
           "close": 24.525,
           "inr_close": 2258.6347
+        },
+        {
+          "date": "2026-12-22",
+          "close": 25.435,
+          "inr_close": 2360.1136
         }
       ]
     },
@@ -484650,6 +485340,11 @@
           "date": "2026-12-17",
           "close": 38.43,
           "inr_close": 3539.2185
+        },
+        {
+          "date": "2026-12-22",
+          "close": 39.5,
+          "inr_close": 3665.205
         }
       ]
     },
@@ -490541,6 +491236,11 @@
           "date": "2026-12-17",
           "close": 17.134,
           "inr_close": 1577.9592
+        },
+        {
+          "date": "2026-12-22",
+          "close": 17.494,
+          "inr_close": 1623.2682
         }
       ]
     },
@@ -497157,6 +497857,11 @@
           "date": "2026-12-17",
           "close": 9.032,
           "inr_close": 831.8038
+        },
+        {
+          "date": "2026-12-22",
+          "close": 9.138,
+          "inr_close": 847.915
         }
       ]
     },
@@ -503568,6 +504273,11 @@
           "date": "2026-12-17",
           "close": 47.635,
           "inr_close": 4386.9547
+        },
+        {
+          "date": "2026-12-22",
+          "close": 47.15,
+          "inr_close": 4375.0487
         }
       ]
     },
@@ -503580,11 +504290,6 @@
       "name": "VanEck Gold Miners UCITS ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 39.07,
-          "inr_close": 2888.6523
-        },
         {
           "date": "2020-12-22",
           "close": 37.6,
@@ -511139,6 +511844,11 @@
           "date": "2026-12-17",
           "close": 86.7,
           "inr_close": 7984.6535
+        },
+        {
+          "date": "2026-12-22",
+          "close": 86.16,
+          "inr_close": 7994.7868
         }
       ]
     },
@@ -516985,6 +517695,11 @@
           "date": "2026-12-17",
           "close": 31.7825,
           "inr_close": 2927.0156
+        },
+        {
+          "date": "2026-12-22",
+          "close": 31.74,
+          "inr_close": 2945.1546
         }
       ]
     },
@@ -516997,11 +517712,6 @@
       "name": "iShares Global Clean Energy Transition UCITS ETF USD (Dist)",
       "currency": "GBP",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 15.0231,
-          "inr_close": 1115.0879
-        },
         {
           "date": "2020-12-22",
           "close": 15.783,
@@ -524546,6 +525256,11 @@
           "date": "2026-12-17",
           "close": 8.5304,
           "inr_close": 785.5382
+        },
+        {
+          "date": "2026-12-22",
+          "close": 8.4948,
+          "inr_close": 788.2452
         }
       ]
     },
@@ -524558,11 +525273,6 @@
       "name": "iShares Physical Gold ETC",
       "currency": "GBP",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 37.0535,
-          "inr_close": 2750.284
-        },
         {
           "date": "2020-12-22",
           "close": 36.7778,
@@ -532122,6 +532832,11 @@
           "date": "2026-12-17",
           "close": 71.2034,
           "inr_close": 6556.9236
+        },
+        {
+          "date": "2026-12-22",
+          "close": 69.6246,
+          "inr_close": 6460.5918
         }
       ]
     },
@@ -532134,11 +532849,6 @@
       "name": "iShares VII PLC - iShares MSCI Mexico Capped ETF USD Acc",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 104.285,
-          "inr_close": 7710.3433
-        },
         {
           "date": "2020-12-22",
           "close": 102.95,
@@ -539688,6 +540398,11 @@
           "date": "2026-12-17",
           "close": 198.83,
           "inr_close": 18311.2887
+        },
+        {
+          "date": "2026-12-22",
+          "close": 205.35,
+          "inr_close": 19054.4273
         }
       ]
     },
@@ -539700,11 +540415,6 @@
       "name": "iShares MSCI India UCITS ETF USD Acc",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 5.907,
-          "inr_close": 436.7358
-        },
         {
           "date": "2020-12-22",
           "close": 5.98,
@@ -547264,6 +547974,11 @@
           "date": "2026-12-17",
           "close": 9.518,
           "inr_close": 876.5621
+        },
+        {
+          "date": "2026-12-22",
+          "close": 9.318,
+          "inr_close": 864.6172
         }
       ]
     },
@@ -547276,11 +547991,6 @@
       "name": "iShares VII PLC - iShares MSCI Korea ETF USD Acc",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 206.07,
-          "inr_close": 15235.8484
-        },
         {
           "date": "2020-12-22",
           "close": 204.045,
@@ -554830,6 +555540,11 @@
           "date": "2026-12-17",
           "close": 393.3,
           "inr_close": 36221.0409
+        },
+        {
+          "date": "2026-12-22",
+          "close": 386.45,
+          "inr_close": 35858.697
         }
       ]
     },
@@ -554842,11 +555557,6 @@
       "name": "Franklin FTSE Korea UCITS ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 39.505,
-          "inr_close": 2920.8142
-        },
         {
           "date": "2020-12-22",
           "close": 39.1825,
@@ -562401,6 +563111,11 @@
           "date": "2026-12-17",
           "close": 80.28,
           "inr_close": 7393.4025
+        },
+        {
+          "date": "2026-12-22",
+          "close": 78.66,
+          "inr_close": 7298.8618
         }
       ]
     },
@@ -568402,6 +569117,11 @@
           "date": "2026-12-17",
           "close": 58.65,
           "inr_close": 5401.3836
+        },
+        {
+          "date": "2026-12-22",
+          "close": 56.0,
+          "inr_close": 5196.2401
         }
       ]
     },
@@ -568414,11 +569134,6 @@
       "name": "Franklin FTSE China UCITS ETF",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 37.6175,
-          "inr_close": 2781.2613
-        },
         {
           "date": "2020-12-22",
           "close": 37.3525,
@@ -575973,6 +576688,11 @@
           "date": "2026-12-17",
           "close": 25.625,
           "inr_close": 2359.9395
+        },
+        {
+          "date": "2026-12-22",
+          "close": 25.74,
+          "inr_close": 2388.4146
         }
       ]
     },
@@ -849803,11 +850523,6 @@
       "currency": "USD",
       "points": [
         {
-          "date": "2020-12-21",
-          "close": 104.6525,
-          "inr_close": 7737.514
-        },
-        {
           "date": "2020-12-22",
           "close": 104.6575,
           "inr_close": 7737.884
@@ -857361,6 +858076,11 @@
           "date": "2026-12-17",
           "close": 127.405,
           "inr_close": 11733.3888
+        },
+        {
+          "date": "2026-12-22",
+          "close": 127.315,
+          "inr_close": 11813.5592
         }
       ]
     },
@@ -857373,11 +858093,6 @@
       "name": "iShares $ Ultrashort Bond UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 5.283,
-          "inr_close": 390.6002
-        },
         {
           "date": "2020-12-22",
           "close": 5.281,
@@ -864937,6 +865652,11 @@
           "date": "2026-12-17",
           "close": 6.499,
           "inr_close": 598.5267
+        },
+        {
+          "date": "2026-12-22",
+          "close": 6.5,
+          "inr_close": 603.135
         }
       ]
     },
@@ -864949,11 +865669,6 @@
       "name": "iShares $ Short Duration Corp Bond UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 5.64,
-          "inr_close": 416.9951
-        },
         {
           "date": "2020-12-22",
           "close": 5.634,
@@ -872513,6 +873228,11 @@
           "date": "2026-12-17",
           "close": 6.409,
           "inr_close": 590.2381
+        },
+        {
+          "date": "2026-12-22",
+          "close": 6.409,
+          "inr_close": 594.6911
         }
       ]
     },
@@ -872525,11 +873245,6 @@
       "name": "iShares $ Treasury Bond 20+yr UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 7.023,
-          "inr_close": 519.2476
-        },
         {
           "date": "2020-12-22",
           "close": 7.066,
@@ -880089,6 +880804,11 @@
           "date": "2026-12-17",
           "close": 4.4465,
           "inr_close": 409.5013
+        },
+        {
+          "date": "2026-12-22",
+          "close": 4.4245,
+          "inr_close": 410.5494
         }
       ]
     },
@@ -880101,11 +880821,6 @@
       "name": "iShares $ High Yield Corp Bond UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 5.965,
-          "inr_close": 441.0241
-        },
         {
           "date": "2020-12-22",
           "close": 5.976,
@@ -887665,6 +888380,11 @@
           "date": "2026-12-17",
           "close": 7.317,
           "inr_close": 673.8606
+        },
+        {
+          "date": "2026-12-22",
+          "close": 7.367,
+          "inr_close": 683.5839
         }
       ]
     },
@@ -887677,11 +888397,6 @@
       "name": "iShares $ Short Duration High Yield Corp Bond UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 5.601,
-          "inr_close": 414.1116
-        },
         {
           "date": "2020-12-22",
           "close": 5.604,
@@ -895241,6 +895956,11 @@
           "date": "2026-12-17",
           "close": 7.143,
           "inr_close": 657.836
+        },
+        {
+          "date": "2026-12-22",
+          "close": 7.183,
+          "inr_close": 666.5106
         }
       ]
     },
@@ -895253,11 +895973,6 @@
       "name": "iShares $ Corp Bond UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 6.5035,
-          "inr_close": 480.8382
-        },
         {
           "date": "2020-12-22",
           "close": 6.5195,
@@ -902817,6 +903532,11 @@
           "date": "2026-12-17",
           "close": 6.165,
           "inr_close": 567.7669
+        },
+        {
+          "date": "2026-12-22",
+          "close": 6.161,
+          "inr_close": 571.6792
         }
       ]
     },
@@ -902829,11 +903549,6 @@
       "name": "Vanguard U.S. Treasury 0-1 Year Bond UCITS ETF USD Accumulating",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 50.01,
-          "inr_close": 3697.5044
-        },
         {
           "date": "2020-12-22",
           "close": 50.01,
@@ -910388,6 +911103,11 @@
           "date": "2026-12-17",
           "close": 60.188,
           "inr_close": 5543.0258
+        },
+        {
+          "date": "2026-12-22",
+          "close": 60.198,
+          "inr_close": 5585.7726
         }
       ]
     },
@@ -910400,11 +911120,6 @@
       "name": "Vanguard USD Corporate Bond UCITS ETF USD Accumulation",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 60.46,
-          "inr_close": 4470.1283
-        },
         {
           "date": "2020-12-22",
           "close": 60.6,
@@ -917959,6 +918674,11 @@
           "date": "2026-12-17",
           "close": 60.5,
           "inr_close": 5571.7596
+        },
+        {
+          "date": "2026-12-22",
+          "close": 60.586,
+          "inr_close": 5621.7749
         }
       ]
     },
@@ -917971,11 +918691,6 @@
       "name": "iShares Global Corp Bond UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 6.038,
-          "inr_close": 446.4214
-        },
         {
           "date": "2020-12-22",
           "close": 6.0395,
@@ -925535,6 +926250,11 @@
           "date": "2026-12-17",
           "close": 5.788,
           "inr_close": 533.047
+        },
+        {
+          "date": "2026-12-22",
+          "close": 5.791,
+          "inr_close": 537.3469
         }
       ]
     },
@@ -925547,11 +926267,6 @@
       "name": "iShares $ Treasury Bond 0-1yr UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 102.097,
-          "inr_close": 7548.572
-        },
         {
           "date": "2020-12-22",
           "close": 102.0871,
@@ -933111,6 +933826,11 @@
           "date": "2026-12-17",
           "close": 123.08,
           "inr_close": 11335.0773
+        },
+        {
+          "date": "2026-12-22",
+          "close": 123.08,
+          "inr_close": 11420.5935
         }
       ]
     },
@@ -933123,11 +933843,6 @@
       "name": "iShares $ Treasury Bond 3-7yr UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 141.71,
-          "inr_close": 10477.3722
-        },
         {
           "date": "2020-12-22",
           "close": 141.8,
@@ -940677,6 +941392,11 @@
           "date": "2026-12-17",
           "close": 142.66,
           "inr_close": 13138.3015
+        },
+        {
+          "date": "2026-12-22",
+          "close": 142.465,
+          "inr_close": 13219.3271
         }
       ]
     },
@@ -940689,11 +941409,6 @@
       "name": "Vanguard USD Treasury Bond UCITS ETF USD Accumulation",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 28.5975,
-          "inr_close": 2114.3648
-        },
         {
           "date": "2020-12-22",
           "close": 28.625,
@@ -948248,6 +948963,11 @@
           "date": "2026-12-17",
           "close": 27.0735,
           "inr_close": 2493.3394
+        },
+        {
+          "date": "2026-12-22",
+          "close": 27.021,
+          "inr_close": 2507.2786
         }
       ]
     },
@@ -948260,11 +948980,6 @@
       "name": "iShares VII PLC - iShares $ Treasury Bd 7-10y ETF USD Acc",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 167.92,
-          "inr_close": 12415.2159
-        },
         {
           "date": "2020-12-22",
           "close": 167.99,
@@ -955814,6 +956529,11 @@
           "date": "2026-12-17",
           "close": 152.38,
           "inr_close": 14033.467
+        },
+        {
+          "date": "2026-12-22",
+          "close": 152.09,
+          "inr_close": 14112.4309
         }
       ]
     },
@@ -955826,11 +956546,6 @@
       "name": "Vanguard USD Corporate 1-3 Year Bond UCITS ETF USD Accuimulation",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 54.1,
-          "inr_close": 3999.8998
-        },
         {
           "date": "2020-12-22",
           "close": 54.11,
@@ -963385,6 +964100,11 @@
           "date": "2026-12-17",
           "close": 62.316,
           "inr_close": 5739.0046
+        },
+        {
+          "date": "2026-12-22",
+          "close": 62.3274,
+          "inr_close": 5783.3595
         }
       ]
     },
@@ -963397,11 +964117,6 @@
       "name": "iShares US Aggregate Bond UCITS ETF USD (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 5.878,
-          "inr_close": 434.5917
-        },
         {
           "date": "2020-12-22",
           "close": 5.899,
@@ -970961,6 +971676,11 @@
           "date": "2026-12-17",
           "close": 5.698,
           "inr_close": 524.7584
+        },
+        {
+          "date": "2026-12-22",
+          "close": 5.686,
+          "inr_close": 527.6039
         }
       ]
     },
@@ -970973,11 +971693,6 @@
       "name": "iShares Core Global Aggregate Bond UCITS ETF USD Hedged (Acc)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 5.779,
-          "inr_close": 427.2721
-        },
         {
           "date": "2020-12-22",
           "close": 5.78,
@@ -978537,6 +979252,11 @@
           "date": "2026-12-17",
           "close": 5.863,
           "inr_close": 539.9541
+        },
+        {
+          "date": "2026-12-22",
+          "close": 5.853,
+          "inr_close": 543.0999
         }
       ]
     },
@@ -990962,8 +991682,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 275.4612,
-          "inr_close": 25474.6504
+          "close": 274.439,
+          "inr_close": 25465.1992
         }
       ]
     },
@@ -998378,8 +999098,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 778.6959,
-          "inr_close": 72013.7969
+          "close": 774.0716,
+          "inr_close": 71826.1016
         }
       ]
     },
@@ -1005794,8 +1006514,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 676.849,
-          "inr_close": 62595.0
+          "close": 676.1397,
+          "inr_close": 62739.0
         }
       ]
     },
@@ -1013180,8 +1013900,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 284.4507,
-          "inr_close": 26306.0
+          "close": 283.3123,
+          "inr_close": 26288.5508
         }
       ]
     },
@@ -1020566,8 +1021286,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 257.5459,
-          "inr_close": 23817.8496
+          "close": 256.3768,
+          "inr_close": 23789.1992
         }
       ]
     },
@@ -1027977,8 +1028697,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 242.8725,
-          "inr_close": 22460.8496
+          "close": 241.6462,
+          "inr_close": 22422.3496
         }
       ]
     },
@@ -1035363,8 +1036083,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 192.6757,
-          "inr_close": 17818.6504
+          "close": 191.6117,
+          "inr_close": 17779.6504
         }
       ]
     },
@@ -1042779,8 +1043499,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 352.1453,
-          "inr_close": 32566.4004
+          "close": 353.1857,
+          "inr_close": 32772.1016
         }
       ]
     },
@@ -1050190,8 +1050910,8 @@
         },
         {
           "date": "2026-12-22",
-          "close": 339.7551,
-          "inr_close": 31420.5508
+          "close": 339.0543,
+          "inr_close": 31460.8496
         }
       ]
     },
@@ -1065272,8 +1065992,8 @@
         },
         {
           "date": "2026-12-21",
-          "close": 27897.916,
-          "inr_close": 2575061.3812
+          "close": 27897.9199,
+          "inr_close": 2575061.7417
         }
       ]
     },
@@ -1072813,8 +1073533,8 @@
         },
         {
           "date": "2026-12-21",
-          "close": 2695.6587,
-          "inr_close": 248817.388
+          "close": 2695.6599,
+          "inr_close": 248817.5007
         }
       ]
     },
@@ -1072827,11 +1073547,6 @@
       "name": "FTSE 100",
       "currency": "GBP",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 8597.4809,
-          "inr_close": 635896.0783
-        },
         {
           "date": "2020-12-23",
           "close": 8704.0065,
@@ -1080396,6 +1081111,11 @@
           "date": "2026-12-21",
           "close": 13746.7085,
           "inr_close": 1268112.5094
+        },
+        {
+          "date": "2026-12-22",
+          "close": 13794.7199,
+          "inr_close": 1280036.7518
         }
       ]
     },
@@ -1080408,11 +1081128,6 @@
       "name": "DAX",
       "currency": "EUR",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 16209.3729,
-          "inr_close": 1198949.1017
-        },
         {
           "date": "2020-12-22",
           "close": 16419.6159,
@@ -1088052,6 +1088767,11 @@
           "date": "2026-12-21",
           "close": 27541.9438,
           "inr_close": 2536896.3341
+        },
+        {
+          "date": "2026-12-22",
+          "close": 27824.213,
+          "inr_close": 2583009.75
         }
       ]
     },
@@ -1088064,11 +1088784,6 @@
       "name": "STOXX Europe 600",
       "currency": "EUR",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 473.1889,
-          "inr_close": 35000.0859
-        },
         {
           "date": "2020-12-22",
           "close": 478.769,
@@ -1095613,6 +1096328,11 @@
           "date": "2026-12-21",
           "close": 691.1394,
           "inr_close": 63661.0471
+        },
+        {
+          "date": "2026-12-22",
+          "close": 696.437,
+          "inr_close": 64652.4495
         }
       ]
     },
@@ -1095625,11 +1096345,6 @@
       "name": "Gold (per troy oz)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 1882.8,
-          "inr_close": 139205.3916
-        },
         {
           "date": "2020-12-22",
           "close": 1870.3,
@@ -1103172,8 +1103887,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": 3630.3,
-          "inr_close": 335087.5905
+          "close": 3635.8999,
+          "inr_close": 335604.4738
+        },
+        {
+          "date": "2026-12-22",
+          "close": 3606.8,
+          "inr_close": 334674.9798
         }
       ]
     },
@@ -1103186,11 +1103906,6 @@
       "name": "Silver (per troy oz)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 26.278,
-          "inr_close": 1942.8719
-        },
         {
           "date": "2020-12-22",
           "close": 25.434,
@@ -1110728,8 +1111443,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": 41.985,
-          "inr_close": 3875.3416
+          "close": 41.925,
+          "inr_close": 3869.8033
+        },
+        {
+          "date": "2026-12-22",
+          "close": 41.3,
+          "inr_close": 3832.227
         }
       ]
     },
@@ -1110742,11 +1111462,6 @@
       "name": "Brent Crude (per barrel)",
       "currency": "USD",
       "points": [
-        {
-          "date": "2020-12-21",
-          "close": 50.91,
-          "inr_close": 3764.0463
-        },
         {
           "date": "2020-12-22",
           "close": 50.08,
@@ -1118289,8 +1119004,13 @@
         },
         {
           "date": "2026-12-21",
-          "close": 88.14,
-          "inr_close": 8135.5865
+          "close": 90.61,
+          "inr_close": 8363.575
+        },
+        {
+          "date": "2026-12-22",
+          "close": 89.72,
+          "inr_close": 8325.119
         }
       ]
     },
@@ -1268370,6 +1269090,11 @@
           "date": "2026-12-18",
           "close": 1.0459,
           "inr_close": 96.5337
+        },
+        {
+          "date": "2026-12-21",
+          "close": 1.0446,
+          "inr_close": 96.4192
         }
       ]
     },
@@ -1781189,7 +1781914,7 @@
         },
         {
           "date": "2026-12-22",
-          "rate": 92.48
+          "rate": 92.79
         }
       ]
     },
@@ -1787440,7 +1788165,7 @@
         },
         {
           "date": "2026-12-22",
-          "rate": 98.8334
+          "rate": 99.3293
         }
       ]
     },
@@ -1793691,7 +1794416,7 @@
         },
         {
           "date": "2026-12-22",
-          "rate": 117.9984
+          "rate": 118.5777
         }
       ]
     }
