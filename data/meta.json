@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-25T07:59:54.904531Z",
+  "built_at": "2026-12-25T15:37:50.753996Z",
   "return_basis": "inr_adjusted",
   "return_basis_label": "INR-adjusted",
   "period_basis": "yahoo_style_calendar",
@@ -172,36 +172,5 @@
       ]
     }
   ],
-  "failures": [
-    {
-      "source_ticker": "141925",
-      "stage": "mfapi",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "source_ticker": "119076",
-      "stage": "mfapi",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "source_ticker": "149104",
-      "stage": "mfapi",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "source_ticker": "151379",
-      "stage": "mfapi",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "source_ticker": "150387",
-      "stage": "mfapi",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "source_ticker": "120264",
-      "stage": "mfapi",
-      "error": "HTTP Error 502: Bad Gateway"
-    }
-  ]
+  "failures": []
 }
