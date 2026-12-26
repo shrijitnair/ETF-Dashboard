@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-26T14:02:08.515362Z",
+  "built_at": "2026-12-26T18:48:39.068612Z",
   "tabs": [
     {
       "id": "us-etfs",
@@ -6220,7 +6220,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Available",
+              "data_status": "Stale",
               "data_date": "2026-12-24"
             },
             {
@@ -6714,7 +6714,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Available",
+              "data_status": "Stale",
               "data_date": "2026-12-24"
             },
             {
@@ -6904,7 +6904,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Available",
+              "data_status": "Stale",
               "data_date": "2026-12-24"
             },
             {
@@ -8252,7 +8252,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Available",
+              "data_status": "Stale",
               "data_date": "2026-12-24"
             },
             {
