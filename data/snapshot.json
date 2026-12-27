@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-27T15:03:40.205291Z",
+  "built_at": "2026-12-27T19:40:42.987971Z",
   "tabs": [
     {
       "id": "us-etfs",
@@ -6372,7 +6372,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Available",
+              "data_status": "Stale",
               "data_date": "2026-12-24"
             },
             {
@@ -7910,7 +7910,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Available",
+              "data_status": "Stale",
               "data_date": "2026-12-24"
             },
             {
@@ -8214,7 +8214,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Available",
+              "data_status": "Stale",
               "data_date": "2026-12-24"
             },
             {
@@ -8290,7 +8290,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Available",
+              "data_status": "Stale",
               "data_date": "2026-12-24"
             },
             {
@@ -9068,7 +9068,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Available",
+              "data_status": "Stale",
               "data_date": "2026-12-24"
             },
             {
@@ -9334,7 +9334,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Available",
+              "data_status": "Stale",
               "data_date": "2026-12-24"
             },
             {
@@ -9448,7 +9448,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Available",
+              "data_status": "Stale",
               "data_date": "2026-12-24"
             },
             {

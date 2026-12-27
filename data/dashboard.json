@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-27T15:03:40.205291Z",
+  "built_at": "2026-12-27T19:40:42.987971Z",
   "snapshot": {
-    "built_at": "2026-12-27T15:03:40.205291Z",
+    "built_at": "2026-12-27T19:40:42.987971Z",
     "tabs": [
       {
         "id": "us-etfs",
@@ -6374,7 +6374,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -7912,7 +7912,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -8216,7 +8216,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -8292,7 +8292,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9070,7 +9070,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9336,7 +9336,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9450,7 +9450,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -11884,7 +11884,7 @@
     ]
   },
   "history": {
-    "built_at": "2026-12-27T15:03:40.205291Z",
+    "built_at": "2026-12-27T19:40:42.987971Z",
     "series": {
       "sifs:SIF-9": {
         "item_id": "sifs:SIF-9",
@@ -1143761,11 +1143761,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 1.4219,
-            "inr_close": 104.78
-          },
-          {
             "date": "2020-12-01",
             "close": 1.4349,
             "inr_close": 105.74
@@ -1155148,11 +1155143,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.4664,
-            "inr_close": 34.3672
-          },
-          {
             "date": "2020-12-01",
             "close": 0.4761,
             "inr_close": 35.0844
@@ -1162638,11 +1162628,6 @@
         "name": "Kotak Flexi Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.5793,
-            "inr_close": 42.691
-          },
           {
             "date": "2020-12-01",
             "close": 0.5853,
@@ -1170130,11 +1170115,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.2587,
-            "inr_close": 19.06
-          },
-          {
             "date": "2020-12-01",
             "close": 0.2622,
             "inr_close": 19.32
@@ -1177621,11 +1177601,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 1.3711,
-            "inr_close": 101.0366
-          },
-          {
             "date": "2020-12-01",
             "close": 1.3852,
             "inr_close": 102.0708
@@ -1185111,11 +1185086,6 @@
         "name": "JM Flexi Cap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.5354,
-            "inr_close": 39.4541
-          },
           {
             "date": "2020-12-01",
             "close": 0.5382,
@@ -1206252,11 +1206222,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.1702,
-            "inr_close": 12.5425
-          },
-          {
             "date": "2020-12-01",
             "close": 0.1713,
             "inr_close": 12.6194
@@ -1213742,11 +1213707,6 @@
         "name": "Edelweiss Flexi Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.235,
-            "inr_close": 17.32
-          },
           {
             "date": "2020-12-01",
             "close": 0.2371,
@@ -1222710,11 +1222670,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.1625,
-            "inr_close": 11.9781
-          },
-          {
             "date": "2020-12-01",
             "close": 0.1642,
             "inr_close": 12.0988
@@ -1230206,11 +1230161,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 12.0928,
-            "inr_close": 891.11
-          },
-          {
             "date": "2020-12-01",
             "close": 12.2303,
             "inr_close": 901.24
@@ -1237696,11 +1237646,6 @@
         "name": "SBI FLEXICAP FUND - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.7893,
-            "inr_close": 58.1655
-          },
           {
             "date": "2020-12-01",
             "close": 0.7995,
@@ -1245227,11 +1245172,6 @@
         "name": "UTI - Flexi Cap Fund. - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 2.5829,
-            "inr_close": 190.328
-          },
           {
             "date": "2020-12-01",
             "close": 2.6094,
@@ -1259425,11 +1259365,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.1766,
-            "inr_close": 13.01
-          },
-          {
             "date": "2020-12-01",
             "close": 0.1779,
             "inr_close": 13.11
@@ -1266915,11 +1266850,6 @@
         "name": "Franklin India Flexi Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 9.3649,
-            "inr_close": 690.0929
-          },
           {
             "date": "2020-12-01",
             "close": 9.5077,
@@ -1274407,11 +1274337,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.4809,
-            "inr_close": 35.4388
-          },
-          {
             "date": "2020-12-01",
             "close": 0.4819,
             "inr_close": 35.5085
@@ -1281892,11 +1281817,6 @@
         "name": "Canara Robeco Flexi Cap Fund - Direct Plan - GROWTH OPTION",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 2.34,
-            "inr_close": 172.43
-          },
           {
             "date": "2020-12-01",
             "close": 2.3572,
@@ -1289384,11 +1289304,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.4078,
-            "inr_close": 30.0519
-          },
-          {
             "date": "2020-12-01",
             "close": 0.4107,
             "inr_close": 30.2639
@@ -1296874,11 +1296789,6 @@
         "name": "Axis Flexi Cap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.2002,
-            "inr_close": 14.75
-          },
           {
             "date": "2020-12-01",
             "close": 0.2021,
@@ -1304406,11 +1304316,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.6835,
-            "inr_close": 50.363
-          },
-          {
             "date": "2020-12-01",
             "close": 0.6893,
             "inr_close": 50.797
@@ -1311896,11 +1311801,6 @@
         "name": "HDFC Flexi Cap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 9.3991,
-            "inr_close": 692.612
-          },
           {
             "date": "2020-12-01",
             "close": 9.5383,
@@ -1336046,11 +1335946,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.3334,
-            "inr_close": 24.57
-          },
-          {
             "date": "2020-12-01",
             "close": 0.3374,
             "inr_close": 24.86
@@ -1343531,11 +1343426,6 @@
         "name": "LIC MF Flexi Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.7539,
-            "inr_close": 55.556
-          },
           {
             "date": "2020-12-01",
             "close": 0.7578,
@@ -1374844,11 +1374734,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.1614,
-            "inr_close": 11.8905
-          },
-          {
             "date": "2020-12-01",
             "close": 0.1627,
             "inr_close": 11.9858
@@ -1382335,11 +1382220,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 1.573,
-            "inr_close": 115.91
-          },
-          {
             "date": "2020-12-01",
             "close": 1.5871,
             "inr_close": 116.95
@@ -1389810,11 +1389690,6 @@
         "name": "Edelweiss Mid Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.4818,
-            "inr_close": 35.503
-          },
           {
             "date": "2020-12-01",
             "close": 0.4859,
@@ -1399508,11 +1399383,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.9855,
-            "inr_close": 72.6231
-          },
-          {
             "date": "2020-12-01",
             "close": 1.01,
             "inr_close": 74.4241
@@ -1406998,11 +1406868,6 @@
         "name": "UTI - Mid Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 1.8029,
-            "inr_close": 132.8541
-          },
           {
             "date": "2020-12-01",
             "close": 1.8128,
@@ -1414490,11 +1414355,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.2388,
-            "inr_close": 17.6
-          },
-          {
             "date": "2020-12-01",
             "close": 0.2392,
             "inr_close": 17.63
@@ -1421975,11 +1421835,6 @@
         "name": "Invesco India Mid Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.9085,
-            "inr_close": 66.95
-          },
           {
             "date": "2020-12-01",
             "close": 0.9151,
@@ -1433662,11 +1433517,6 @@
         "name": "SBI MIDCAP FUND - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 1.2585,
-            "inr_close": 92.7407
-          },
           {
             "date": "2020-12-01",
             "close": 1.2727,
@@ -1446234,11 +1446084,6 @@
         "name": "ICICI Prudential Mid Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 1.5479,
-            "inr_close": 114.06
-          },
           {
             "date": "2020-12-01",
             "close": 1.5609,
@@ -1459021,11 +1458866,6 @@
         "name": "Mahindra Manulife Mid Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.1563,
-            "inr_close": 11.518
-          },
           {
             "date": "2020-12-01",
             "close": 0.1574,
@@ -1477450,11 +1477290,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 18.8976,
-            "inr_close": 1392.5437
-          },
-          {
             "date": "2020-12-01",
             "close": 18.9915,
             "inr_close": 1399.4622
@@ -1484941,11 +1484776,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.1829,
-            "inr_close": 13.477
-          },
-          {
             "date": "2020-12-01",
             "close": 0.1849,
             "inr_close": 13.628
@@ -1492431,11 +1492261,6 @@
         "name": "Kotak Mid Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.7019,
-            "inr_close": 51.723
-          },
           {
             "date": "2020-12-01",
             "close": 0.71,
@@ -1512469,11 +1512294,6 @@
         "name": "Sundaram Mid Cap Fund - Direct Plan - GROWTH",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 6.9856,
-            "inr_close": 514.7603
-          },
           {
             "date": "2020-12-01",
             "close": 7.0029,
@@ -1534938,11 +1534758,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.7123,
-            "inr_close": 52.49
-          },
-          {
             "date": "2020-12-01",
             "close": 0.7153,
             "inr_close": 52.71
@@ -1542468,11 +1542283,6 @@
         "name": "DSP Midcap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.9961,
-            "inr_close": 73.401
-          },
           {
             "date": "2020-12-01",
             "close": 1.0008,
@@ -1562452,11 +1562262,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.3737,
-            "inr_close": 27.54
-          },
-          {
             "date": "2020-12-01",
             "close": 0.3762,
             "inr_close": 27.72
@@ -1569942,11 +1569747,6 @@
         "name": "Franklin India Mid Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 15.9001,
-            "inr_close": 1171.6607
-          },
           {
             "date": "2020-12-01",
             "close": 16.0537,
@@ -1577434,11 +1577234,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.7344,
-            "inr_close": 54.12
-          },
-          {
             "date": "2020-12-01",
             "close": 0.7378,
             "inr_close": 54.37
@@ -1584909,11 +1584704,6 @@
         "name": "Motilal Oswal Midcap Fund",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.4139,
-            "inr_close": 30.4977
-          },
           {
             "date": "2020-12-01",
             "close": 0.4166,
@@ -1596703,11 +1596493,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.2429,
-            "inr_close": 17.9
-          },
-          {
             "date": "2020-12-01",
             "close": 0.2459,
             "inr_close": 18.12
@@ -1604188,11 +1603973,6 @@
         "name": "BANK OF INDIA SMALL CAP FUND - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.212,
-            "inr_close": 15.62
-          },
           {
             "date": "2020-12-01",
             "close": 0.2125,
@@ -1615371,11 +1615151,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 1.2612,
-            "inr_close": 92.939
-          },
-          {
             "date": "2020-12-01",
             "close": 1.2665,
             "inr_close": 93.3305
@@ -1622856,11 +1622631,6 @@
         "name": "ITI Small Cap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.146,
-            "inr_close": 10.7555
-          },
           {
             "date": "2020-12-01",
             "close": 0.1481,
@@ -1639510,11 +1639280,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.5086,
-            "inr_close": 37.4751
-          },
-          {
             "date": "2020-12-01",
             "close": 0.5151,
             "inr_close": 37.9606
@@ -1647000,11 +1646765,6 @@
         "name": "Invesco India Small Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.1741,
-            "inr_close": 12.83
-          },
           {
             "date": "2020-12-01",
             "close": 0.177,
@@ -1661153,11 +1660913,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.9038,
-            "inr_close": 66.6018
-          },
-          {
             "date": "2020-12-01",
             "close": 0.9187,
             "inr_close": 67.6987
@@ -1671749,11 +1671504,6 @@
         "name": "DSP Small Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.9625,
-            "inr_close": 70.927
-          },
           {
             "date": "2020-12-01",
             "close": 0.9711,
@@ -1685443,11 +1685193,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.1896,
-            "inr_close": 13.97
-          },
-          {
             "date": "2020-12-01",
             "close": 0.1912,
             "inr_close": 14.09
@@ -1692979,11 +1692724,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.6828,
-            "inr_close": 50.3139
-          },
-          {
             "date": "2020-12-01",
             "close": 0.6907,
             "inr_close": 50.8939
@@ -1700469,11 +1700209,6 @@
         "name": "Edelweiss Small Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.1964,
-            "inr_close": 14.472
-          },
           {
             "date": "2020-12-01",
             "close": 0.1978,
@@ -1731955,11 +1731690,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.4244,
-            "inr_close": 31.27
-          },
-          {
             "date": "2020-12-01",
             "close": 0.4273,
             "inr_close": 31.49
@@ -1746852,11 +1746582,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.1783,
-            "inr_close": 13.14
-          },
-          {
             "date": "2020-12-01",
             "close": 0.1789,
             "inr_close": 13.18
@@ -1754342,11 +1754067,6 @@
         "name": "Franklin India Small Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.8082,
-            "inr_close": 59.5559
-          },
           {
             "date": "2020-12-01",
             "close": 0.816,
@@ -1761834,11 +1761554,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 1.3848,
-            "inr_close": 102.044
-          },
-          {
             "date": "2020-12-01",
             "close": 1.4081,
             "inr_close": 103.762
@@ -1769325,11 +1769040,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-27",
-            "close": 0.6296,
-            "inr_close": 46.393
-          },
-          {
             "date": "2020-12-01",
             "close": 0.6387,
             "inr_close": 47.065
@@ -1776815,11 +1776525,6 @@
         "name": "Tata Small Cap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-27",
-            "close": 0.1741,
-            "inr_close": 12.8298
-          },
           {
             "date": "2020-12-01",
             "close": 0.1758,
@@ -1807458,7 +1807163,7 @@
     }
   },
   "meta": {
-    "built_at": "2026-12-27T15:03:40.205291Z",
+    "built_at": "2026-12-27T19:40:42.987971Z",
     "return_basis": "inr_adjusted",
     "return_basis_label": "INR-adjusted",
     "period_basis": "yahoo_style_calendar",
@@ -1807631,6 +1807336,42 @@
         ]
       }
     ],
-    "failures": []
+    "failures": [
+      {
+        "source_ticker": "152135",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "119178",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "118989",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "119620",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "152128",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "125354",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "125497",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      }
+    ]
   }
 }
