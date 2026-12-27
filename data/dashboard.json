@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-27T07:52:16.786714Z",
+  "built_at": "2026-12-27T15:03:40.205291Z",
   "snapshot": {
-    "built_at": "2026-12-27T07:52:16.786714Z",
+    "built_at": "2026-12-27T15:03:40.205291Z",
     "tabs": [
       {
         "id": "us-etfs",
@@ -6184,7 +6184,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -6450,7 +6450,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -7210,7 +7210,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -7248,7 +7248,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -7476,7 +7476,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -7514,7 +7514,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -9602,7 +9602,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -9678,7 +9678,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -9716,7 +9716,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -9868,7 +9868,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -10020,7 +10020,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -11884,7 +11884,7 @@
     ]
   },
   "history": {
-    "built_at": "2026-12-27T07:52:16.786714Z",
+    "built_at": "2026-12-27T15:03:40.205291Z",
     "series": {
       "sifs:SIF-9": {
         "item_id": "sifs:SIF-9",
@@ -1807458,7 +1807458,7 @@
     }
   },
   "meta": {
-    "built_at": "2026-12-27T07:52:16.786714Z",
+    "built_at": "2026-12-27T15:03:40.205291Z",
     "return_basis": "inr_adjusted",
     "return_basis_label": "INR-adjusted",
     "period_basis": "yahoo_style_calendar",
@@ -1807631,62 +1807631,6 @@
         ]
       }
     ],
-    "failures": [
-      {
-        "source_ticker": "154043",
-        "stage": "mfapi",
-        "error": "The read operation timed out"
-      },
-      {
-        "source_ticker": "144546",
-        "stage": "mfapi",
-        "error": "The read operation timed out"
-      },
-      {
-        "source_ticker": "153859",
-        "stage": "mfapi",
-        "error": "The read operation timed out"
-      },
-      {
-        "source_ticker": "148404",
-        "stage": "mfapi",
-        "error": "The read operation timed out"
-      },
-      {
-        "source_ticker": "118535",
-        "stage": "mfapi",
-        "error": "The read operation timed out"
-      },
-      {
-        "source_ticker": "118275",
-        "stage": "mfapi",
-        "error": "The read operation timed out"
-      },
-      {
-        "source_ticker": "120828",
-        "stage": "mfapi",
-        "error": "The read operation timed out"
-      },
-      {
-        "source_ticker": "119212",
-        "stage": "mfapi",
-        "error": "The read operation timed out"
-      },
-      {
-        "source_ticker": "147946",
-        "stage": "mfapi",
-        "error": "The read operation timed out"
-      },
-      {
-        "source_ticker": "118778",
-        "stage": "mfapi",
-        "error": "The read operation timed out"
-      },
-      {
-        "source_ticker": "146196",
-        "stage": "mfapi",
-        "error": "The read operation timed out"
-      }
-    ]
+    "failures": []
   }
 }
