@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-27T01:50:18.927237Z",
+  "built_at": "2026-12-27T07:52:16.786714Z",
   "snapshot": {
-    "built_at": "2026-12-27T01:50:18.927237Z",
+    "built_at": "2026-12-27T07:52:16.786714Z",
     "tabs": [
       {
         "id": "us-etfs",
@@ -5942,44 +5942,6 @@
             "label": "Commodities",
             "rows": [
               {
-                "item_id": "indices:BRENT",
-                "ticker": "BRENT",
-                "isin": null,
-                "scheme_code": null,
-                "source_ticker": "BZ=F",
-                "name": "Brent Crude (per barrel)",
-                "asset_type": "index",
-                "exchange": "NY Mercantile",
-                "currency": "USD",
-                "last_price": 90.80000305175781,
-                "last_price_inr": 8430.689394680783,
-                "daily_usd_pct": 0.16547327452176575,
-                "five_day_usd_pct": 1.2714692650968473,
-                "one_month_usd_pct": -0.656453461821016,
-                "three_month_usd_pct": -14.821759520192668,
-                "one_year_usd_pct": 45.88689042913687,
-                "three_year_usd_pct": 3.8504933225807614,
-                "five_year_usd_pct": 2.927794057586053,
-                "ytd_usd_pct": 49.21940070446207,
-                "since_2024_09_26_usd_pct": 26.815649422920472,
-                "daily_pct": 0.27422676337836016,
-                "five_day_pct": 2.100376493809697,
-                "one_month_pct": -0.7272337894562164,
-                "three_month_pct": -17.394871864345973,
-                "one_year_pct": 51.33247778410741,
-                "three_year_pct": 7.731175401241286,
-                "five_year_pct": 7.327697222230212,
-                "ytd_pct": 54.33846891052725,
-                "since_2024_09_26_pct": 40.805176345565755,
-                "aum": null,
-                "aum_display": "",
-                "ter": null,
-                "ter_display": "N/A",
-                "data_source": "Yahoo Finance via yfinance",
-                "data_status": "Available",
-                "data_date": "2026-12-24"
-              },
-              {
                 "item_id": "indices:GOLD",
                 "ticker": "GOLD",
                 "isin": null,
@@ -5989,26 +5951,64 @@
                 "asset_type": "index",
                 "exchange": "COMEX",
                 "currency": "USD",
-                "last_price": 3646.699951171875,
-                "last_price_inr": 338592.440205127,
-                "daily_usd_pct": 0.7765393455282599,
-                "five_day_usd_pct": -2.3536695813706876,
-                "one_month_usd_pct": 2.3807532820427024,
-                "three_month_usd_pct": -15.153560931319799,
-                "one_year_usd_pct": -19.012611944781753,
-                "three_year_usd_pct": 20.77875432757834,
-                "five_year_usd_pct": 15.054045556312246,
-                "ytd_usd_pct": -15.99594874256136,
-                "since_2024_09_26_usd_pct": 35.318567788003776,
-                "daily_pct": 0.8859562922109099,
-                "five_day_pct": -1.554434123164683,
-                "one_month_pct": 2.307809004197181,
-                "three_month_pct": -17.716650031250524,
-                "one_year_pct": -15.98955829679266,
-                "three_year_pct": 25.292011149056172,
-                "five_year_pct": 19.972315337408553,
-                "ytd_pct": -13.114135346029176,
-                "since_2024_09_26_pct": 50.2460846663894,
+                "last_price": 3651.5,
+                "last_price_inr": 339038.11993408203,
+                "daily_usd_pct": 0.9091886767222279,
+                "five_day_usd_pct": -2.2251404563610855,
+                "one_month_usd_pct": 2.5155141950309323,
+                "three_month_usd_pct": -15.041879944160074,
+                "one_year_usd_pct": -18.90601051819538,
+                "three_year_usd_pct": 20.831723655545463,
+                "five_year_usd_pct": 15.084318104148654,
+                "ytd_usd_pct": -15.885376566842202,
+                "since_2024_09_26_usd_pct": 35.49668382207059,
+                "daily_pct": 1.0187496458618162,
+                "five_day_pct": -1.424852986946068,
+                "one_month_pct": 2.44247390267911,
+                "three_month_pct": -17.60834276635894,
+                "one_year_pct": -15.878977709509034,
+                "three_year_pct": 25.34695983326114,
+                "five_year_pct": 20.003881960186032,
+                "ytd_pct": -12.999769920192893,
+                "since_2024_09_26_pct": 50.44384937209312,
+                "aum": null,
+                "aum_display": "",
+                "ter": null,
+                "ter_display": "N/A",
+                "data_source": "Yahoo Finance via yfinance",
+                "data_status": "Available",
+                "data_date": "2026-12-24"
+              },
+              {
+                "item_id": "indices:BRENT",
+                "ticker": "BRENT",
+                "isin": null,
+                "scheme_code": null,
+                "source_ticker": "BZ=F",
+                "name": "Brent Crude (per barrel)",
+                "asset_type": "index",
+                "exchange": "NY Mercantile",
+                "currency": "USD",
+                "last_price": 87.94000244140625,
+                "last_price_inr": 8165.14120080322,
+                "daily_usd_pct": -2.989519072097313,
+                "five_day_usd_pct": -1.9183595253744135,
+                "one_month_usd_pct": -3.785556922001798,
+                "three_month_usd_pct": -17.504686960426984,
+                "one_year_usd_pct": 41.29177389118048,
+                "three_year_usd_pct": 2.7484866445774525,
+                "five_year_usd_pct": 2.2710670364155305,
+                "ytd_usd_pct": 44.51931741429094,
+                "since_2024_09_26_usd_pct": 22.821235077527334,
+                "daily_pct": -2.884191079210474,
+                "five_day_pct": -1.1155610532735283,
+                "one_month_pct": -3.8541078248194416,
+                "three_month_pct": -19.99675191881548,
+                "one_year_pct": 46.565837208315244,
+                "three_year_pct": 6.587988971182246,
+                "five_year_pct": 6.642896780024943,
+                "ytd_pct": 49.47714621835484,
+                "since_2024_09_26_pct": 36.370122636818316,
                 "aum": null,
                 "aum_display": "",
                 "ter": null,
@@ -6027,26 +6027,26 @@
                 "asset_type": "index",
                 "exchange": "COMEX",
                 "currency": "USD",
-                "last_price": 42.42399978637695,
-                "last_price_inr": 3939.0259147356264,
-                "daily_usd_pct": 2.3226677727120837,
-                "five_day_usd_pct": -2.072847142129308,
-                "one_month_usd_pct": 4.082437520525284,
-                "three_month_usd_pct": -33.14528058887378,
-                "one_year_usd_pct": -40.27396370100455,
-                "three_year_usd_pct": 20.670413768852548,
-                "five_year_usd_pct": 13.04623350270655,
-                "ytd_usd_pct": -39.51008332350659,
-                "since_2024_09_26_usd_pct": 32.47149965658793,
-                "daily_pct": 2.433763410216816,
-                "five_day_pct": -1.271313151557174,
-                "one_month_pct": 4.008280826049515,
-                "three_month_pct": -35.164865670846154,
-                "one_year_pct": -38.044542352207586,
-                "three_year_pct": 25.179622123624192,
-                "five_year_pct": 17.878674390941065,
-                "ytd_pct": -37.43493754632007,
-                "since_2024_09_26_pct": 47.08494538952508,
+                "last_price": 42.810001373291016,
+                "last_price_inr": 3974.8657757020555,
+                "daily_usd_pct": 3.253667026352236,
+                "five_day_usd_pct": -1.1818411880595958,
+                "one_month_usd_pct": 5.0294483223146,
+                "three_month_usd_pct": -32.53699216922138,
+                "one_year_usd_pct": -39.730536751457414,
+                "three_year_usd_pct": 21.035289094706357,
+                "five_year_usd_pct": 13.25120274411249,
+                "ytd_usd_pct": -38.95970608545739,
+                "since_2024_09_26_usd_pct": 33.676812907243495,
+                "daily_pct": 3.365773485387047,
+                "five_day_pct": -0.3730143115294071,
+                "one_month_pct": 4.954616901224362,
+                "three_month_pct": -34.574952770957914,
+                "one_year_pct": -37.480830653865695,
+                "three_year_pct": 25.55813209956661,
+                "five_year_pct": 18.092405549593682,
+                "ytd_pct": -36.86567926058311,
+                "since_2024_09_26_pct": 48.423221427084286,
                 "aum": null,
                 "aum_display": "",
                 "ter": null,
@@ -6184,7 +6184,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -6450,7 +6450,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -7210,7 +7210,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -7248,7 +7248,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -7476,7 +7476,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -7514,7 +7514,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9602,7 +9602,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9678,7 +9678,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9716,7 +9716,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9868,7 +9868,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -10020,7 +10020,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -11884,7 +11884,7 @@
     ]
   },
   "history": {
-    "built_at": "2026-12-27T01:50:18.927237Z",
+    "built_at": "2026-12-27T07:52:16.786714Z",
     "series": {
       "sifs:SIF-9": {
         "item_id": "sifs:SIF-9",
@@ -1116627,8 +1116627,8 @@
           },
           {
             "date": "2026-12-24",
-            "close": 3646.7,
-            "inr_close": 338592.4402
+            "close": 3651.5,
+            "inr_close": 339038.1199
           }
         ]
       },
@@ -1124178,8 +1124178,8 @@
           },
           {
             "date": "2026-12-24",
-            "close": 42.424,
-            "inr_close": 3939.0259
+            "close": 42.81,
+            "inr_close": 3974.8658
           }
         ]
       },
@@ -1131734,8 +1131734,8 @@
           },
           {
             "date": "2026-12-24",
-            "close": 90.8,
-            "inr_close": 8430.6894
+            "close": 87.94,
+            "inr_close": 8165.1412
           }
         ]
       },
@@ -1213742,11 +1213742,6 @@
         "name": "Edelweiss Flexi Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-26",
-            "close": 0.2338,
-            "inr_close": 17.225
-          },
           {
             "date": "2020-11-27",
             "close": 0.235,
@@ -1336050,11 +1336045,6 @@
         "name": "Union Flexi Cap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-11-26",
-            "close": 0.3321,
-            "inr_close": 24.47
-          },
           {
             "date": "2020-11-27",
             "close": 0.3334,
@@ -1569953,11 +1569943,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-11-26",
-            "close": 15.5203,
-            "inr_close": 1143.6747
-          },
-          {
             "date": "2020-11-27",
             "close": 15.9001,
             "inr_close": 1171.6607
@@ -1794963,7 +1794948,7 @@
             "rate": 92.849
           },
           {
-            "date": "2026-12-26",
+            "date": "2026-12-27",
             "rate": 92.93
           }
         ]
@@ -1801214,7 +1801199,7 @@
             "rate": 99.053
           },
           {
-            "date": "2026-12-26",
+            "date": "2026-12-27",
             "rate": 99.4165
           }
         ]
@@ -1807465,7 +1807450,7 @@
             "rate": 118.3785
           },
           {
-            "date": "2026-12-26",
+            "date": "2026-12-27",
             "rate": 118.9411
           }
         ]
@@ -1807473,7 +1807458,7 @@
     }
   },
   "meta": {
-    "built_at": "2026-12-27T01:50:18.927237Z",
+    "built_at": "2026-12-27T07:52:16.786714Z",
     "return_basis": "inr_adjusted",
     "return_basis_label": "INR-adjusted",
     "period_basis": "yahoo_style_calendar",
@@ -1807646,6 +1807631,62 @@
         ]
       }
     ],
-    "failures": []
+    "failures": [
+      {
+        "source_ticker": "154043",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "144546",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "153859",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "148404",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "118535",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "118275",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "120828",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "119212",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "147946",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "118778",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "146196",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      }
+    ]
   }
 }

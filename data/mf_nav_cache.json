@@ -1,5 +1,5 @@
 {
-  "refresh_key": "2026-12-26-pm",
+  "refresh_key": "2026-12-27-am",
   "attempted_codes": [
     "118275",
     "118424",
@@ -65714,10 +65714,6 @@
       "fund_house": "Edelweiss Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-26",
-          "close": 17.225
-        },
         {
           "date": "2020-11-27",
           "close": 17.32
@@ -163564,10 +163560,6 @@
       "fund_house": "Union Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-11-26",
-          "close": 24.47
-        },
         {
           "date": "2020-11-27",
           "close": 24.57
@@ -350693,10 +350685,6 @@
       "fund_house": "Franklin Templeton Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-26",
-          "close": 1143.6747
-        },
         {
           "date": "2020-11-27",
           "close": 1171.6607
