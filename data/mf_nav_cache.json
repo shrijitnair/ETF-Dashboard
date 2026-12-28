@@ -1,5 +1,5 @@
 {
-  "refresh_key": "2026-12-28-am",
+  "refresh_key": "2026-12-28-pm",
   "attempted_codes": [
     "118275",
     "118424",
@@ -338539,10 +338539,6 @@
       "fund_house": "Aditya Birla Sun Life Mutual Fund",
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-11-27",
-          "close": 319.54
-        },
         {
           "date": "2020-12-01",
           "close": 322.63
