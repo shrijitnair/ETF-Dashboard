@@ -1,7 +1,7 @@
 {
-  "built_at": "2027-01-01T11:28:59.763157Z",
+  "built_at": "2027-01-01T18:59:31.913060Z",
   "snapshot": {
-    "built_at": "2027-01-01T11:28:59.763157Z",
+    "built_at": "2027-01-01T18:59:31.913060Z",
     "tabs": [
       {
         "id": "us-etfs",
@@ -5363,109 +5363,33 @@
                 "asset_type": "index",
                 "exchange": "NSE",
                 "currency": "INR",
-                "last_price": 333.63155671860113,
-                "last_price_inr": 31212.900390625,
-                "daily_usd_pct": -0.11301656679708616,
-                "five_day_usd_pct": -1.5863897650971737,
-                "one_month_usd_pct": 3.98736021196322,
-                "three_month_usd_pct": 21.635962658895025,
-                "one_year_usd_pct": 31.69347339866222,
-                "three_year_usd_pct": 18.10625262228531,
-                "five_year_usd_pct": 11.920644161445315,
-                "ytd_usd_pct": -0.11301656679708616,
-                "since_2024_09_26_usd_pct": 19.993798536262595,
-                "daily_pct": -0.24767979646314053,
-                "five_day_pct": -0.838076528582965,
-                "one_month_pct": 5.436339786625566,
-                "three_month_pct": 18.628128954176937,
-                "one_year_pct": 36.953344780816025,
-                "three_year_pct": 22.791862084159686,
-                "five_year_pct": 17.1321885172234,
-                "ytd_pct": -0.24767979646314053,
-                "since_2024_09_26_pct": 34.24383514717717,
+                "last_price": 334.0090422709676,
+                "last_price_inr": 31290.400390625,
+                "daily_usd_pct": -1.1643326410346932,
+                "five_day_usd_pct": -2.122026829522461,
+                "one_month_usd_pct": 4.52627244427688,
+                "three_month_usd_pct": 21.347308508723618,
+                "one_year_usd_pct": 31.949714599647038,
+                "three_year_usd_pct": 18.15077938554208,
+                "five_year_usd_pct": 11.8161165403192,
+                "ytd_usd_pct": 31.949714599647038,
+                "since_2024_09_26_usd_pct": 20.129564846159997,
+                "daily_pct": -1.0494180818094834,
+                "five_day_pct": -1.1374263691989017,
+                "one_month_pct": 5.305597647144977,
+                "three_month_pct": 18.35388603761632,
+                "one_year_pct": 37.699708685600754,
+                "three_year_pct": 22.893406678684226,
+                "five_year_pct": 17.080341919850085,
+                "ytd_pct": 37.699708685600754,
+                "since_2024_09_26_pct": 34.57715557218424,
                 "aum": null,
                 "aum_display": "",
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "Yahoo Finance via yfinance",
                 "data_status": "Available",
-                "data_date": "2027-01-01"
-              },
-              {
-                "item_id": "indices:NIFTYBANK",
-                "ticker": "NIFTYBANK",
-                "isin": null,
-                "scheme_code": null,
-                "source_ticker": "^NSEBANK",
-                "name": "Nifty Bank",
-                "asset_type": "index",
-                "exchange": "NSE",
-                "currency": "INR",
-                "last_price": 671.6690694780917,
-                "last_price_inr": 62838.0,
-                "daily_usd_pct": -0.05832474071723048,
-                "five_day_usd_pct": -0.9738472734361014,
-                "one_month_usd_pct": -3.4185459765805115,
-                "three_month_usd_pct": 18.32943854262208,
-                "one_year_usd_pct": 0.9776661600685577,
-                "three_year_usd_pct": 5.0490413854538785,
-                "five_year_usd_pct": 6.562867465424049,
-                "ytd_usd_pct": -0.05832474071723048,
-                "since_2024_09_26_usd_pct": 3.296290761454368,
-                "daily_pct": -0.19306170349328022,
-                "five_day_pct": -0.22087641229717736,
-                "one_month_pct": -2.0727617015891098,
-                "three_month_pct": 15.403369099599185,
-                "one_year_pct": 5.235920316662979,
-                "three_year_pct": 9.216634305793804,
-                "five_year_pct": 11.524928885244478,
-                "ytd_pct": -0.19306170349328022,
-                "since_2024_09_26_pct": 15.563390753939089,
-                "aum": null,
-                "aum_display": "",
-                "ter": null,
-                "ter_display": "N/A",
-                "data_source": "Yahoo Finance via yfinance",
-                "data_status": "Available",
-                "data_date": "2027-01-01"
-              },
-              {
-                "item_id": "indices:NIFTY50",
-                "ticker": "NIFTY50",
-                "isin": null,
-                "scheme_code": null,
-                "source_ticker": "^NSEI",
-                "name": "Nifty 50",
-                "asset_type": "index",
-                "exchange": "NSE",
-                "currency": "INR",
-                "last_price": 270.1672803971085,
-                "last_price_inr": 25275.5,
-                "daily_usd_pct": -0.0011026294054361507,
-                "five_day_usd_pct": -0.773875547246694,
-                "one_month_usd_pct": -3.727239782779801,
-                "three_month_usd_pct": 15.58479495804843,
-                "one_year_usd_pct": -7.243003933388548,
-                "three_year_usd_pct": 1.1356001690087991,
-                "five_year_usd_pct": 2.6938943549316363,
-                "ytd_usd_pct": -0.0011026294054361507,
-                "since_2024_09_26_usd_pct": -13.821895644711113,
-                "daily_pct": -0.13591673651052183,
-                "five_day_pct": -0.0193841495754854,
-                "one_month_pct": -2.385756905757297,
-                "three_month_pct": 12.726595504300597,
-                "one_year_pct": -3.3314175492495157,
-                "three_year_pct": 5.147935795300906,
-                "five_year_pct": 7.475798439814296,
-                "ytd_pct": -0.13591673651052183,
-                "since_2024_09_26_pct": -3.587690568263213,
-                "aum": null,
-                "aum_display": "",
-                "ter": null,
-                "ter_display": "N/A",
-                "data_source": "Yahoo Finance via yfinance",
-                "data_status": "Available",
-                "data_date": "2027-01-01"
+                "data_date": "2026-12-31"
               },
               {
                 "item_id": "indices:NIFTYIT",
@@ -5477,33 +5401,109 @@
                 "asset_type": "index",
                 "exchange": "NSE",
                 "currency": "INR",
-                "last_price": 340.84817142035587,
-                "last_price_inr": 31888.05078125,
-                "daily_usd_pct": -0.5170316133519925,
-                "five_day_usd_pct": 0.20553007313885985,
-                "one_month_usd_pct": -5.538357828659635,
-                "three_month_usd_pct": 15.51642629697161,
-                "one_year_usd_pct": -19.84140951254989,
-                "three_year_usd_pct": -7.365408652830608,
-                "five_year_usd_pct": -8.27846164325119,
-                "ytd_usd_pct": -0.5170316133519925,
-                "since_2024_09_26_usd_pct": -32.39441630403086,
-                "daily_pct": -0.6511501677346931,
-                "five_day_pct": 0.9674686337370453,
-                "one_month_pct": -4.2221114135535975,
-                "three_month_pct": 12.659917474502835,
-                "one_year_pct": -16.461101132389345,
-                "three_year_pct": -3.690332117286854,
-                "five_year_pct": -4.00748135084984,
-                "ytd_pct": -0.6511501677346931,
-                "since_2024_09_26_pct": -24.36581770542351,
+                "last_price": 342.6196231857738,
+                "last_price_inr": 32097.05078125,
+                "daily_usd_pct": 0.9770993087514723,
+                "five_day_usd_pct": -1.7794662132773587,
+                "one_month_usd_pct": -4.7370191282454455,
+                "three_month_usd_pct": 18.78393923360424,
+                "one_year_usd_pct": -18.81343758520071,
+                "three_year_usd_pct": -7.205206095481687,
+                "five_year_usd_pct": -8.004010025317909,
+                "ytd_usd_pct": -18.81343758520071,
+                "since_2024_09_26_usd_pct": -32.04305742746338,
+                "daily_pct": 1.0945036746951908,
+                "five_day_pct": -0.7914197749720575,
+                "one_month_pct": -4.026759017006166,
+                "three_month_pct": 15.85375052749911,
+                "one_year_pct": -15.275557604479207,
+                "three_year_pct": -3.4803798647803807,
+                "five_year_pct": -3.672902487120022,
+                "ytd_pct": -15.275557604479207,
+                "since_2024_09_26_pct": -23.870097719024685,
                 "aum": null,
                 "aum_display": "",
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "Yahoo Finance via yfinance",
                 "data_status": "Available",
-                "data_date": "2027-01-01"
+                "data_date": "2026-12-31"
+              },
+              {
+                "item_id": "indices:NIFTYBANK",
+                "ticker": "NIFTYBANK",
+                "isin": null,
+                "scheme_code": null,
+                "source_ticker": "^NSEBANK",
+                "name": "Nifty Bank",
+                "asset_type": "index",
+                "exchange": "NSE",
+                "currency": "INR",
+                "last_price": 672.0610473414151,
+                "last_price_inr": 62959.55078125,
+                "daily_usd_pct": 0.37186231913330925,
+                "five_day_usd_pct": -1.0445722346922537,
+                "one_month_usd_pct": -3.5401102224124403,
+                "three_month_usd_pct": 18.155459598427992,
+                "one_year_usd_pct": 1.256534402621945,
+                "three_year_usd_pct": 5.069472523912544,
+                "five_year_usd_pct": 7.1104551682138695,
+                "ytd_usd_pct": 1.256534402621945,
+                "since_2024_09_26_usd_pct": 3.3565732147961214,
+                "daily_pct": 0.4885629862631635,
+                "five_day_pct": -0.0491331530151351,
+                "one_month_pct": -2.8209262181265404,
+                "three_month_pct": 15.240774368136956,
+                "one_year_pct": 5.669006803534571,
+                "three_year_pct": 9.287010069237734,
+                "five_year_pct": 12.153141267102828,
+                "ytd_pct": 5.669006803534571,
+                "since_2024_09_26_pct": 15.786930975302592,
+                "aum": null,
+                "aum_display": "",
+                "ter": null,
+                "ter_display": "N/A",
+                "data_source": "Yahoo Finance via yfinance",
+                "data_status": "Available",
+                "data_date": "2026-12-31"
+              },
+              {
+                "item_id": "indices:NIFTY50",
+                "ticker": "NIFTY50",
+                "isin": null,
+                "scheme_code": null,
+                "source_ticker": "^NSEI",
+                "name": "Nifty 50",
+                "asset_type": "index",
+                "exchange": "NSE",
+                "currency": "INR",
+                "last_price": 270.1702593738331,
+                "last_price_inr": 25309.900390625,
+                "daily_usd_pct": 0.8048949151362672,
+                "five_day_usd_pct": -1.8340832821175934,
+                "one_month_usd_pct": -3.9309267002555215,
+                "three_month_usd_pct": 14.719391992761267,
+                "one_year_usd_pct": -7.181805832284072,
+                "three_year_usd_pct": 1.135971888696874,
+                "five_year_usd_pct": 2.990777592965288,
+                "ytd_usd_pct": -7.181805832284072,
+                "since_2024_09_26_usd_pct": -13.820945409113872,
+                "daily_pct": 0.9220990619433378,
+                "five_day_pct": -0.8465862625362419,
+                "one_month_pct": -3.2146565388127435,
+                "three_month_pct": 11.889468444533469,
+                "one_year_pct": -3.1370523506066283,
+                "three_year_pct": 5.195616887166388,
+                "five_year_pct": 7.839512122812886,
+                "ytd_pct": -3.1370523506066283,
+                "since_2024_09_26_pct": -3.4564717553609903,
+                "aum": null,
+                "aum_display": "",
+                "ter": null,
+                "ter_display": "N/A",
+                "data_source": "Yahoo Finance via yfinance",
+                "data_status": "Available",
+                "data_date": "2026-12-31"
               },
               {
                 "item_id": "indices:NIFTY100",
@@ -5515,33 +5515,33 @@
                 "asset_type": "index",
                 "exchange": "NSE",
                 "currency": "INR",
-                "last_price": 278.9792133556443,
-                "last_price_inr": 26099.900390625,
-                "daily_usd_pct": -0.022437444945289098,
-                "five_day_usd_pct": -0.8228430141518195,
-                "one_month_usd_pct": -3.8785917196470288,
-                "three_month_usd_pct": 13.79953315417033,
-                "one_year_usd_pct": -6.788414494828865,
-                "three_year_usd_pct": 2.0120392825198286,
-                "five_year_usd_pct": 3.0664606774525316,
-                "ytd_usd_pct": -0.022437444945289098,
-                "since_2024_09_26_usd_pct": -14.407207298683577,
-                "daily_pct": -0.15722278939214185,
-                "five_day_pct": -0.06872395322912173,
-                "one_month_pct": -2.5392178091821815,
-                "three_month_pct": 10.985479942274567,
-                "one_year_pct": -3.0655196661713235,
-                "three_year_pct": 6.078686664322874,
-                "five_year_pct": 7.86571317852629,
-                "ytd_pct": -0.15722278939214185,
-                "since_2024_09_26_pct": -4.242511751891764,
+                "last_price": 279.0418232111016,
+                "last_price_inr": 26141.0,
+                "daily_usd_pct": 0.8119272222770757,
+                "five_day_usd_pct": -1.847315930885296,
+                "one_month_usd_pct": -3.9342858707667294,
+                "three_month_usd_pct": 12.923957686203536,
+                "one_year_usd_pct": -6.144347195632882,
+                "three_year_usd_pct": 2.0196700556991853,
+                "five_year_usd_pct": 3.3450294041621698,
+                "ytd_usd_pct": -6.144347195632882,
+                "since_2024_09_26_usd_pct": -14.38799815290258,
+                "daily_pct": 0.9291395454287255,
+                "five_day_pct": -0.859952024727173,
+                "one_month_pct": -3.218040754570284,
+                "three_month_pct": 10.13832431189634,
+                "one_year_pct": -2.054384210901461,
+                "three_year_pct": 6.134338295927355,
+                "five_year_pct": 8.210441864105622,
+                "ytd_pct": -2.054384210901461,
+                "since_2024_09_26_pct": -4.091722082091264,
                 "aum": null,
                 "aum_display": "",
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "Yahoo Finance via yfinance",
                 "data_status": "Available",
-                "data_date": "2027-01-01"
+                "data_date": "2026-12-31"
               },
               {
                 "item_id": "indices:NIFTY500",
@@ -5553,33 +5553,33 @@
                 "asset_type": "index",
                 "exchange": "NSE",
                 "currency": "INR",
-                "last_price": 252.3980496216047,
-                "last_price_inr": 23613.099609375,
-                "daily_usd_pct": 0.008996866996824338,
-                "five_day_usd_pct": -0.9683233041303918,
-                "one_month_usd_pct": -3.959819837035994,
-                "three_month_usd_pct": 10.769924774473626,
-                "one_year_usd_pct": -5.779460565530448,
-                "three_year_usd_pct": 2.6446877183868622,
-                "five_year_usd_pct": 4.344495953057215,
-                "ytd_usd_pct": 0.008996866996824338,
-                "since_2024_09_26_usd_pct": -13.839876323059762,
-                "daily_pct": -0.12583085580429865,
-                "five_day_pct": -0.21531044006789513,
-                "one_month_pct": -2.621577774545225,
-                "three_month_pct": 8.03078820727201,
-                "one_year_pct": -2.016267856031373,
-                "three_year_pct": 6.736555242081144,
-                "five_year_pct": 9.203259704954835,
-                "ytd_pct": -0.12583085580429865,
-                "since_2024_09_26_pct": -3.607806568002503,
+                "last_price": 252.37534374759497,
+                "last_price_inr": 23642.849609375,
+                "daily_usd_pct": 0.7351500976211289,
+                "five_day_usd_pct": -1.9719462165719848,
+                "one_month_usd_pct": -3.7799512467582175,
+                "three_month_usd_pct": 9.825654033909426,
+                "one_year_usd_pct": -5.093792263944641,
+                "three_year_usd_pct": 2.6416096343280016,
+                "five_year_usd_pct": 4.607817391204794,
+                "ytd_usd_pct": -5.093792263944641,
+                "since_2024_09_26_usd_pct": -13.847627337442825,
+                "daily_pct": 0.8522731533081807,
+                "five_day_pct": -0.985836024939013,
+                "one_month_pct": -3.0625554450991244,
+                "three_month_pct": 7.116450305130151,
+                "one_year_pct": -0.9580490767890693,
+                "three_year_pct": 6.781362008136771,
+                "five_year_pct": 9.532681035611045,
+                "ytd_pct": -0.9580490767890693,
+                "since_2024_09_26_pct": -3.4863626321346652,
                 "aum": null,
                 "aum_display": "",
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "Yahoo Finance via yfinance",
                 "data_status": "Available",
-                "data_date": "2027-01-01"
+                "data_date": "2026-12-31"
               },
               {
                 "item_id": "indices:NIFTYMIDCAP50",
@@ -5591,33 +5591,33 @@
                 "asset_type": "index",
                 "exchange": "NSE",
                 "currency": "INR",
-                "last_price": 189.02410702730396,
-                "last_price_inr": 17684.150390625,
-                "daily_usd_pct": -0.0007161838235902884,
-                "five_day_usd_pct": -0.8947423131297816,
-                "one_month_usd_pct": -3.8929507946357966,
-                "three_month_usd_pct": 7.673148434607824,
-                "one_year_usd_pct": -2.860392062269257,
-                "three_year_usd_pct": 6.017644884752271,
-                "five_year_usd_pct": 10.56534873497672,
-                "ytd_usd_pct": -0.0007161838235902884,
-                "since_2024_09_26_usd_pct": -6.728682155762344,
-                "daily_pct": -0.13553081191758354,
-                "five_day_pct": -0.14116995704793744,
-                "one_month_pct": -2.553776966241772,
-                "three_month_pct": 5.010589452253744,
-                "one_year_pct": 1.019388998091908,
-                "three_year_pct": 10.243973277242091,
-                "five_year_pct": 15.713784248921868,
-                "ytd_pct": -0.13553081191758354,
-                "since_2024_09_26_pct": 4.347887719029742,
+                "last_price": 189.02546079707665,
+                "last_price_inr": 17708.150390625,
+                "daily_usd_pct": 0.6872929839222275,
+                "five_day_usd_pct": -1.748567446786109,
+                "one_month_usd_pct": -3.6868588411880343,
+                "three_month_usd_pct": 6.6201656909953055,
+                "one_year_usd_pct": -1.6538046128747652,
+                "three_year_usd_pct": 6.017897979701625,
+                "five_year_usd_pct": 10.837856466964624,
+                "ytd_usd_pct": -1.6538046128747652,
+                "since_2024_09_26_usd_pct": -6.728014156887796,
+                "daily_pct": 0.8043603969523971,
+                "five_day_pct": -0.7602101832897556,
+                "one_month_pct": -2.9687689627561076,
+                "three_month_pct": 3.990035663598235,
+                "one_year_pct": 2.6318434733510365,
+                "three_year_pct": 10.293823176035467,
+                "five_year_pct": 16.05602603928922,
+                "ytd_pct": 2.6318434733510365,
+                "since_2024_09_26_pct": 4.489503191073241,
                 "aum": null,
                 "aum_display": "",
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "Yahoo Finance via yfinance",
                 "data_status": "Available",
-                "data_date": "2027-01-01"
+                "data_date": "2026-12-31"
               },
               {
                 "item_id": "indices:NIFTYNEXT50",
@@ -5629,33 +5629,33 @@
                 "asset_type": "index",
                 "exchange": "NSE",
                 "currency": "INR",
-                "last_price": 763.2077195723102,
-                "last_price_inr": 71401.8984375,
-                "daily_usd_pct": -0.12308086284583686,
-                "five_day_usd_pct": -1.051479676806255,
-                "one_month_usd_pct": -4.580497640272663,
-                "three_month_usd_pct": 6.133472952158803,
-                "one_year_usd_pct": -1.6687356211860904,
-                "three_year_usd_pct": 5.9577933139594474,
-                "five_year_usd_pct": 5.973333614524323,
-                "ytd_usd_pct": -0.12308086284583686,
-                "since_2024_09_26_usd_pct": -17.20705531864435,
-                "daily_pct": -0.25773052427142673,
-                "five_day_pct": -0.29909911364424113,
-                "one_month_pct": -3.250904219862061,
-                "three_month_pct": 3.508987313487011,
-                "one_year_pct": 2.4779190915552585,
-                "three_year_pct": 10.161438996453477,
-                "five_year_pct": 10.907943603590265,
-                "ytd_pct": -0.25773052427142673,
-                "since_2024_09_26_pct": -7.374859761653085,
+                "last_price": 764.1482398193011,
+                "last_price_inr": 71586.3984375,
+                "daily_usd_pct": 0.8446748714151742,
+                "five_day_usd_pct": -1.9092700152848585,
+                "one_month_usd_pct": -3.949832509483997,
+                "three_month_usd_pct": 5.233229563508335,
+                "one_year_usd_pct": -1.1062860911728478,
+                "three_year_usd_pct": 6.00130027342638,
+                "five_year_usd_pct": 6.141984502958775,
+                "ytd_usd_pct": -1.1062860911728478,
+                "since_2024_09_26_usd_pct": -17.105027471200074,
+                "daily_pct": 0.9619252697047775,
+                "five_day_pct": -0.9225293343329999,
+                "one_month_pct": -3.233703305651847,
+                "three_month_pct": 2.637312785840784,
+                "one_year_pct": 3.2032212983586605,
+                "three_year_pct": 10.256241818457145,
+                "five_year_pct": 11.139075673199628,
+                "ytd_pct": 3.2032212983586605,
+                "since_2024_09_26_pct": -7.135519649584021,
                 "aum": null,
                 "aum_display": "",
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "Yahoo Finance via yfinance",
                 "data_status": "Available",
-                "data_date": "2027-01-01"
+                "data_date": "2026-12-31"
               },
               {
                 "item_id": "indices:NIFTYMIDCAP150",
@@ -5667,33 +5667,33 @@
                 "asset_type": "index",
                 "exchange": "NSE",
                 "currency": "INR",
-                "last_price": 237.9600185640037,
-                "last_price_inr": 22262.349609375,
-                "daily_usd_pct": -0.023532279817151114,
-                "five_day_usd_pct": -0.9024278070441705,
-                "one_month_usd_pct": -4.309169778259525,
-                "three_month_usd_pct": 5.465594979225319,
-                "one_year_usd_pct": -5.18939296083667,
-                "three_year_usd_pct": 4.874479431690082,
-                "five_year_usd_pct": 8.719712700838954,
-                "ytd_usd_pct": -0.023532279817151114,
-                "since_2024_09_26_usd_pct": -11.036632166229765,
-                "daily_pct": -0.15831614825587703,
-                "five_day_pct": -0.14891388959505925,
-                "one_month_pct": -2.9757956240242467,
-                "three_month_pct": 2.857624734798092,
-                "one_year_pct": -1.40263279862054,
-                "three_year_pct": 9.035146985048348,
-                "five_year_pct": 13.78220683972684,
-                "ytd_pct": -0.15831614825587703,
-                "since_2024_09_26_pct": -0.47165910823980806,
+                "last_price": 238.01602916199576,
+                "last_price_inr": 22297.650390625,
+                "daily_usd_pct": 0.6125952534654422,
+                "five_day_usd_pct": -1.8958923062775912,
+                "one_month_usd_pct": -3.928625586285084,
+                "three_month_usd_pct": 4.546041275556756,
+                "one_year_usd_pct": -4.086492633233085,
+                "three_year_usd_pct": 4.8827071744930395,
+                "five_year_usd_pct": 8.944263407132368,
+                "ytd_usd_pct": -4.086492633233085,
+                "since_2024_09_26_usd_pct": -11.015692129908416,
+                "daily_pct": 0.729575816707495,
+                "five_day_pct": -0.9090170526734997,
+                "one_month_pct": -3.212338268235948,
+                "three_month_pct": 1.9670762118440654,
+                "one_year_pct": 0.09314581308956793,
+                "three_year_pct": 9.092747871738371,
+                "five_year_pct": 14.073283928743185,
+                "ytd_pct": 0.09314581308956793,
+                "since_2024_09_26_pct": -0.3138398190972169,
                 "aum": null,
                 "aum_display": "",
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "Yahoo Finance via yfinance",
                 "data_status": "Available",
-                "data_date": "2027-01-01"
+                "data_date": "2026-12-31"
               }
             ]
           },
@@ -6222,7 +6222,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -6374,7 +6374,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -6412,7 +6412,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -6602,7 +6602,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -6640,7 +6640,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -6754,7 +6754,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -6906,7 +6906,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -7058,7 +7058,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -7172,7 +7172,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -7210,7 +7210,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -7248,7 +7248,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -7400,7 +7400,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -7836,7 +7836,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -7874,7 +7874,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -7950,7 +7950,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -8102,7 +8102,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -8292,7 +8292,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -8330,7 +8330,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -8824,7 +8824,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -8918,7 +8918,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9032,7 +9032,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -9146,7 +9146,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9374,7 +9374,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9526,7 +9526,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9830,7 +9830,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               },
               {
@@ -10134,7 +10134,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Stale",
+                "data_status": "Available",
                 "data_date": "2026-12-24"
               }
             ]
@@ -11884,7 +11884,7 @@
     ]
   },
   "history": {
-    "built_at": "2027-01-01T11:28:59.763157Z",
+    "built_at": "2027-01-01T18:59:31.913060Z",
     "series": {
       "sifs:SIF-9": {
         "item_id": "sifs:SIF-9",
@@ -1005779,11 +1005779,6 @@
             "date": "2026-12-31",
             "close": 270.1703,
             "inr_close": 25309.9004
-          },
-          {
-            "date": "2027-01-01",
-            "close": 270.1673,
-            "inr_close": 25275.5
           }
         ]
       },
@@ -1013195,11 +1013190,6 @@
             "date": "2026-12-31",
             "close": 764.1482,
             "inr_close": 71586.3984
-          },
-          {
-            "date": "2027-01-01",
-            "close": 763.2077,
-            "inr_close": 71401.8984
           }
         ]
       },
@@ -1020611,11 +1020601,6 @@
             "date": "2026-12-31",
             "close": 672.061,
             "inr_close": 62959.5508
-          },
-          {
-            "date": "2027-01-01",
-            "close": 671.6691,
-            "inr_close": 62838.0
           }
         ]
       },
@@ -1027997,11 +1027982,6 @@
             "date": "2026-12-31",
             "close": 279.0418,
             "inr_close": 26141.0
-          },
-          {
-            "date": "2027-01-01",
-            "close": 278.9792,
-            "inr_close": 26099.9004
           }
         ]
       },
@@ -1035383,11 +1035363,6 @@
             "date": "2026-12-31",
             "close": 252.3753,
             "inr_close": 23642.8496
-          },
-          {
-            "date": "2027-01-01",
-            "close": 252.398,
-            "inr_close": 23613.0996
           }
         ]
       },
@@ -1042794,11 +1042769,6 @@
             "date": "2026-12-31",
             "close": 238.016,
             "inr_close": 22297.6504
-          },
-          {
-            "date": "2027-01-01",
-            "close": 237.96,
-            "inr_close": 22262.3496
           }
         ]
       },
@@ -1050180,11 +1050150,6 @@
             "date": "2026-12-31",
             "close": 189.0255,
             "inr_close": 17708.1504
-          },
-          {
-            "date": "2027-01-01",
-            "close": 189.0241,
-            "inr_close": 17684.1504
           }
         ]
       },
@@ -1057596,11 +1057561,6 @@
             "date": "2026-12-31",
             "close": 342.6196,
             "inr_close": 32097.0508
-          },
-          {
-            "date": "2027-01-01",
-            "close": 340.8482,
-            "inr_close": 31888.0508
           }
         ]
       },
@@ -1065007,11 +1064967,6 @@
             "date": "2026-12-31",
             "close": 334.009,
             "inr_close": 31290.4004
-          },
-          {
-            "date": "2027-01-01",
-            "close": 333.6316,
-            "inr_close": 31212.9004
           }
         ]
       },
@@ -1145131,16 +1145086,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-01",
-            "close": 1.4467,
-            "inr_close": 105.74
-          },
-          {
-            "date": "2020-12-02",
-            "close": 1.4538,
-            "inr_close": 106.26
-          },
-          {
             "date": "2020-12-03",
             "close": 1.453,
             "inr_close": 106.2
@@ -1156513,11 +1156458,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.4867,
-            "inr_close": 35.5746
-          },
-          {
             "date": "2020-12-03",
             "close": 0.491,
             "inr_close": 35.8862
@@ -1163993,11 +1163933,6 @@
         "name": "Kotak Flexi Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.5913,
-            "inr_close": 43.221
-          },
           {
             "date": "2020-12-03",
             "close": 0.5919,
@@ -1171475,11 +1171410,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.2652,
-            "inr_close": 19.38
-          },
-          {
             "date": "2020-12-03",
             "close": 0.2665,
             "inr_close": 19.48
@@ -1178956,11 +1178886,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 1.3945,
-            "inr_close": 101.9222
-          },
-          {
             "date": "2020-12-03",
             "close": 1.3952,
             "inr_close": 101.9761
@@ -1186436,11 +1186361,6 @@
         "name": "JM Flexi Cap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.5452,
-            "inr_close": 39.8508
-          },
           {
             "date": "2020-12-03",
             "close": 0.5499,
@@ -1207567,11 +1207487,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.1729,
-            "inr_close": 12.6401
-          },
-          {
             "date": "2020-12-03",
             "close": 0.1737,
             "inr_close": 12.6953
@@ -1215047,11 +1214962,6 @@
         "name": "Edelweiss Flexi Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.239,
-            "inr_close": 17.468
-          },
           {
             "date": "2020-12-03",
             "close": 0.2387,
@@ -1224005,11 +1223915,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.1657,
-            "inr_close": 12.113
-          },
-          {
             "date": "2020-12-03",
             "close": 0.1659,
             "inr_close": 12.1279
@@ -1231491,11 +1231396,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 12.3538,
-            "inr_close": 902.93
-          },
-          {
             "date": "2020-12-03",
             "close": 12.3842,
             "inr_close": 905.15
@@ -1238971,11 +1238871,6 @@
         "name": "SBI FLEXICAP FUND - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.8094,
-            "inr_close": 59.1616
-          },
           {
             "date": "2020-12-03",
             "close": 0.8135,
@@ -1246492,11 +1246387,6 @@
         "name": "UTI - Flexi Cap Fund. - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 2.6302,
-            "inr_close": 192.2359
-          },
           {
             "date": "2020-12-03",
             "close": 2.6331,
@@ -1260680,11 +1260570,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.1798,
-            "inr_close": 13.14
-          },
-          {
             "date": "2020-12-03",
             "close": 0.1801,
             "inr_close": 13.16
@@ -1268160,11 +1268045,6 @@
         "name": "Franklin India Flexi Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 9.6155,
-            "inr_close": 702.7901
-          },
           {
             "date": "2020-12-03",
             "close": 9.6457,
@@ -1275642,11 +1275522,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.4888,
-            "inr_close": 35.7294
-          },
-          {
             "date": "2020-12-03",
             "close": 0.4904,
             "inr_close": 35.8443
@@ -1283117,11 +1282992,6 @@
         "name": "Canara Robeco Flexi Cap Fund - Direct Plan - GROWTH OPTION",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 2.3746,
-            "inr_close": 173.56
-          },
           {
             "date": "2020-12-03",
             "close": 2.3787,
@@ -1313081,11 +1312951,6 @@
         "name": "HDFC Flexi Cap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 9.6688,
-            "inr_close": 706.685
-          },
           {
             "date": "2020-12-03",
             "close": 9.8056,
@@ -1344697,11 +1344562,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.7625,
-            "inr_close": 55.733
-          },
-          {
             "date": "2020-12-03",
             "close": 0.7623,
             "inr_close": 55.7127
@@ -1375999,11 +1375859,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.1642,
-            "inr_close": 12.0029
-          },
-          {
             "date": "2020-12-03",
             "close": 0.1647,
             "inr_close": 12.0369
@@ -1383480,11 +1383335,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 1.6046,
-            "inr_close": 117.28
-          },
-          {
             "date": "2020-12-03",
             "close": 1.6064,
             "inr_close": 117.41
@@ -1390945,11 +1390795,6 @@
         "name": "Edelweiss Mid Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.4912,
-            "inr_close": 35.905
-          },
           {
             "date": "2020-12-03",
             "close": 0.4921,
@@ -1400633,11 +1400478,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 1.0296,
-            "inr_close": 75.2548
-          },
-          {
             "date": "2020-12-03",
             "close": 1.0366,
             "inr_close": 75.7648
@@ -1408113,11 +1407953,6 @@
         "name": "UTI - Mid Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 1.8428,
-            "inr_close": 134.6881
-          },
           {
             "date": "2020-12-03",
             "close": 1.8441,
@@ -1415595,11 +1415430,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.2433,
-            "inr_close": 17.78
-          },
-          {
             "date": "2020-12-03",
             "close": 0.2452,
             "inr_close": 17.92
@@ -1423070,11 +1422900,6 @@
         "name": "Invesco India Mid Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.9283,
-            "inr_close": 67.85
-          },
           {
             "date": "2020-12-03",
             "close": 0.9276,
@@ -1434747,11 +1434572,6 @@
         "name": "SBI MIDCAP FUND - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 1.2916,
-            "inr_close": 94.4008
-          },
           {
             "date": "2020-12-03",
             "close": 1.2931,
@@ -1447309,11 +1447129,6 @@
         "name": "ICICI Prudential Mid Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 1.587,
-            "inr_close": 115.99
-          },
           {
             "date": "2020-12-03",
             "close": 1.5931,
@@ -1460086,11 +1459901,6 @@
         "name": "Mahindra Manulife Mid Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.1591,
-            "inr_close": 11.6321
-          },
           {
             "date": "2020-12-03",
             "close": 0.1593,
@@ -1478504,11 +1478314,6 @@
         "name": "Nippon India Growth Mid Cap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 19.2776,
-            "inr_close": 1408.9866
-          },
           {
             "date": "2020-12-03",
             "close": 19.3439,
@@ -1513495,11 +1513300,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 7.0621,
-            "inr_close": 516.166
-          },
-          {
             "date": "2020-12-03",
             "close": 7.0901,
             "inr_close": 518.2071
@@ -1520970,11 +1520770,6 @@
         "name": "Tata Mid Cap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 2.4713,
-            "inr_close": 180.6254
-          },
           {
             "date": "2020-12-03",
             "close": 2.4775,
@@ -1528452,11 +1528247,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.9224,
-            "inr_close": 67.419
-          },
-          {
             "date": "2020-12-03",
             "close": 0.9253,
             "inr_close": 67.628
@@ -1535932,11 +1535722,6 @@
         "name": "Axis Midcap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.7234,
-            "inr_close": 52.87
-          },
           {
             "date": "2020-12-03",
             "close": 0.7225,
@@ -1543453,11 +1543238,6 @@
         "name": "DSP Midcap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 1.0141,
-            "inr_close": 74.12
-          },
           {
             "date": "2020-12-03",
             "close": 1.0107,
@@ -1555936,11 +1555716,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 4.4312,
-            "inr_close": 323.87
-          },
-          {
             "date": "2020-12-03",
             "close": 4.4481,
             "inr_close": 325.11
@@ -1563416,11 +1563191,6 @@
         "name": "PGIM India Midcap Fund - Direct Plan - Direct Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.3798,
-            "inr_close": 27.76
-          },
           {
             "date": "2020-12-03",
             "close": 0.3816,
@@ -1570898,11 +1570668,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 16.279,
-            "inr_close": 1189.8167
-          },
-          {
             "date": "2020-12-03",
             "close": 16.3214,
             "inr_close": 1192.9197
@@ -1578379,11 +1578144,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.7481,
-            "inr_close": 54.68
-          },
-          {
             "date": "2020-12-03",
             "close": 0.7507,
             "inr_close": 54.87
@@ -1585844,11 +1585604,6 @@
         "name": "Motilal Oswal Midcap Fund",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.4214,
-            "inr_close": 30.7974
-          },
           {
             "date": "2020-12-03",
             "close": 0.4211,
@@ -1597628,11 +1597383,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.2486,
-            "inr_close": 18.17
-          },
-          {
             "date": "2020-12-03",
             "close": 0.2498,
             "inr_close": 18.26
@@ -1605103,11 +1604853,6 @@
         "name": "BANK OF INDIA SMALL CAP FUND - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.2144,
-            "inr_close": 15.67
-          },
           {
             "date": "2020-12-03",
             "close": 0.2155,
@@ -1616276,11 +1616021,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 1.2775,
-            "inr_close": 93.3729
-          },
-          {
             "date": "2020-12-03",
             "close": 1.2854,
             "inr_close": 93.9493
@@ -1623751,11 +1623491,6 @@
         "name": "ITI Small Cap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.1495,
-            "inr_close": 10.93
-          },
           {
             "date": "2020-12-03",
             "close": 0.1518,
@@ -1662018,11 +1661753,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.9349,
-            "inr_close": 68.3326
-          },
-          {
             "date": "2020-12-03",
             "close": 0.9454,
             "inr_close": 69.0953
@@ -1672604,11 +1672334,6 @@
         "name": "DSP Small Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.9846,
-            "inr_close": 71.967
-          },
           {
             "date": "2020-12-03",
             "close": 0.9911,
@@ -1686288,11 +1686013,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.1926,
-            "inr_close": 14.08
-          },
-          {
             "date": "2020-12-03",
             "close": 0.1941,
             "inr_close": 14.19
@@ -1693814,11 +1693534,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.697,
-            "inr_close": 50.9452
-          },
-          {
             "date": "2020-12-03",
             "close": 0.7022,
             "inr_close": 51.3248
@@ -1701294,11 +1701009,6 @@
         "name": "Edelweiss Small Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.1997,
-            "inr_close": 14.593
-          },
           {
             "date": "2020-12-03",
             "close": 0.2006,
@@ -1712666,11 +1712376,6 @@
         "name": "Axis Small Cap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.5622,
-            "inr_close": 41.09
-          },
           {
             "date": "2020-12-03",
             "close": 0.5663,
@@ -1725219,11 +1724924,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 1.0138,
-            "inr_close": 74.0961
-          },
-          {
             "date": "2020-12-03",
             "close": 1.0196,
             "inr_close": 74.5188
@@ -1732749,11 +1732449,6 @@
         "name": "ICICI Prudential Small Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.4314,
-            "inr_close": 31.53
-          },
           {
             "date": "2020-12-03",
             "close": 0.4369,
@@ -1747637,11 +1747332,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.1809,
-            "inr_close": 13.22
-          },
-          {
             "date": "2020-12-03",
             "close": 0.182,
             "inr_close": 13.3
@@ -1755117,11 +1754807,6 @@
         "name": "Franklin India Small Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.8248,
-            "inr_close": 60.287
-          },
           {
             "date": "2020-12-03",
             "close": 0.8305,
@@ -1762599,11 +1762284,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 1.418,
-            "inr_close": 103.643
-          },
-          {
             "date": "2020-12-03",
             "close": 1.4271,
             "inr_close": 104.308
@@ -1770080,11 +1769760,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.6447,
-            "inr_close": 47.117
-          },
-          {
             "date": "2020-12-03",
             "close": 0.6506,
             "inr_close": 47.555
@@ -1777560,11 +1777235,6 @@
         "name": "Tata Small Cap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.1771,
-            "inr_close": 12.9473
-          },
           {
             "date": "2020-12-03",
             "close": 0.1781,
@@ -1808181,7 +1807851,7 @@
     }
   },
   "meta": {
-    "built_at": "2027-01-01T11:28:59.763157Z",
+    "built_at": "2027-01-01T18:59:31.913060Z",
     "return_basis": "inr_adjusted",
     "return_basis_label": "INR-adjusted",
     "period_basis": "yahoo_style_calendar",
@@ -1808356,62 +1808026,72 @@
     ],
     "failures": [
       {
-        "source_ticker": "118424",
+        "source_ticker": "149094",
         "stage": "mfapi",
         "error": "The read operation timed out"
       },
       {
-        "source_ticker": "133839",
+        "source_ticker": "152135",
         "stage": "mfapi",
         "error": "The read operation timed out"
       },
       {
-        "source_ticker": "120492",
+        "source_ticker": "129046",
         "stage": "mfapi",
         "error": "The read operation timed out"
       },
       {
-        "source_ticker": "154043",
+        "source_ticker": "141925",
         "stage": "mfapi",
         "error": "The read operation timed out"
       },
       {
-        "source_ticker": "144546",
+        "source_ticker": "119076",
         "stage": "mfapi",
         "error": "The read operation timed out"
       },
       {
-        "source_ticker": "140353",
+        "source_ticker": "119292",
         "stage": "mfapi",
         "error": "The read operation timed out"
       },
       {
-        "source_ticker": "119620",
+        "source_ticker": "151036",
         "stage": "mfapi",
         "error": "The read operation timed out"
       },
       {
-        "source_ticker": "125307",
+        "source_ticker": "147445",
         "stage": "mfapi",
         "error": "The read operation timed out"
       },
       {
-        "source_ticker": "127042",
+        "source_ticker": "119775",
         "stage": "mfapi",
         "error": "The read operation timed out"
       },
       {
-        "source_ticker": "146130",
+        "source_ticker": "150404",
         "stage": "mfapi",
         "error": "The read operation timed out"
       },
       {
-        "source_ticker": "145206",
+        "source_ticker": "152004",
         "stage": "mfapi",
         "error": "The read operation timed out"
       },
       {
-        "source_ticker": "153912",
+        "source_ticker": "150915",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "119556",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "145137",
         "stage": "mfapi",
         "error": "The read operation timed out"
       }

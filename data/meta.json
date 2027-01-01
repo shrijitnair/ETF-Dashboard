@@ -1,5 +1,5 @@
 {
-  "built_at": "2027-01-01T11:28:59.763157Z",
+  "built_at": "2027-01-01T18:59:31.913060Z",
   "return_basis": "inr_adjusted",
   "return_basis_label": "INR-adjusted",
   "period_basis": "yahoo_style_calendar",
@@ -174,62 +174,72 @@
   ],
   "failures": [
     {
-      "source_ticker": "118424",
+      "source_ticker": "149094",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "133839",
+      "source_ticker": "152135",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "120492",
+      "source_ticker": "129046",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "154043",
+      "source_ticker": "141925",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "144546",
+      "source_ticker": "119076",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "140353",
+      "source_ticker": "119292",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "119620",
+      "source_ticker": "151036",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "125307",
+      "source_ticker": "147445",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "127042",
+      "source_ticker": "119775",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "146130",
+      "source_ticker": "150404",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "145206",
+      "source_ticker": "152004",
       "stage": "mfapi",
       "error": "The read operation timed out"
     },
     {
-      "source_ticker": "153912",
+      "source_ticker": "150915",
+      "stage": "mfapi",
+      "error": "The read operation timed out"
+    },
+    {
+      "source_ticker": "119556",
+      "stage": "mfapi",
+      "error": "The read operation timed out"
+    },
+    {
+      "source_ticker": "145137",
       "stage": "mfapi",
       "error": "The read operation timed out"
     }
