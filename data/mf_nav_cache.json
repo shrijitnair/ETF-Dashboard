@@ -1,5 +1,5 @@
 {
-  "refresh_key": "2026-12-31-pm",
+  "refresh_key": "2027-01-01-am",
   "attempted_codes": [
     "118275",
     "118424",
@@ -276437,10 +276437,6 @@
       "scheme_category": "Equity Scheme - Mid Cap Fund",
       "history": [
         {
-          "date": "2020-12-01",
-          "close": 1399.4622
-        },
-        {
           "date": "2020-12-02",
           "close": 1408.9866
         },
@@ -288410,10 +288406,6 @@
       "fund_house": "Kotak Mahindra Mutual Fund",
       "scheme_category": "Equity Schemes - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-12-01",
-          "close": 52.32
-        },
         {
           "date": "2020-12-02",
           "close": 52.36
