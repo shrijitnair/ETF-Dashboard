@@ -1,5 +1,5 @@
 {
-  "built_at": "2027-01-02T07:03:24.989702Z",
+  "built_at": "2027-01-02T14:24:49.274533Z",
   "tabs": [
     {
       "id": "us-etfs",
@@ -6220,7 +6220,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -6258,7 +6258,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -6486,7 +6486,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -6600,7 +6600,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -6676,7 +6676,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -6866,7 +6866,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -7056,7 +7056,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -7550,7 +7550,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -7626,7 +7626,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -8138,7 +8138,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -8632,7 +8632,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -8708,7 +8708,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -8746,7 +8746,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -8916,7 +8916,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -9372,7 +9372,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -9524,7 +9524,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -9562,7 +9562,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -9714,7 +9714,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -10018,7 +10018,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
@@ -10056,7 +10056,7 @@
               "ter": null,
               "ter_display": "N/A",
               "data_source": "MFAPI / AMFI NAV",
-              "data_status": "Stale",
+              "data_status": "Available",
               "data_date": "2026-12-24"
             },
             {
