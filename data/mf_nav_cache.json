@@ -1,5 +1,5 @@
 {
-  "refresh_key": "2027-01-01-pm",
+  "refresh_key": "2027-01-02-am",
   "attempted_codes": [
     "118275",
     "118424",
@@ -126038,10 +126038,6 @@
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
         {
-          "date": "2020-12-02",
-          "close": 30.2446
-        },
-        {
           "date": "2020-12-03",
           "close": 30.3315
         },
@@ -132022,10 +132018,6 @@
       "fund_house": "Axis Mutual Fund",
       "scheme_category": "Equity Schemes - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-12-02",
-          "close": 14.87
-        },
         {
           "date": "2020-12-03",
           "close": 14.9
@@ -138039,10 +138031,6 @@
       "fund_house": "DSP Mutual Fund",
       "scheme_category": "Equity Scheme - Flexi Cap Fund",
       "history": [
-        {
-          "date": "2020-12-02",
-          "close": 50.865
-        },
         {
           "date": "2020-12-03",
           "close": 51.016
@@ -282302,10 +282290,6 @@
       "scheme_category": "Equity Schemes - Mid Cap Fund",
       "history": [
         {
-          "date": "2020-12-02",
-          "close": 13.676
-        },
-        {
           "date": "2020-12-03",
           "close": 13.782
         },
@@ -288286,10 +288270,6 @@
       "fund_house": "Kotak Mahindra Mutual Fund",
       "scheme_category": "Equity Schemes - Mid Cap Fund",
       "history": [
-        {
-          "date": "2020-12-02",
-          "close": 52.36
-        },
         {
           "date": "2020-12-03",
           "close": 52.445
@@ -405777,10 +405757,6 @@
       "fund_house": "Aditya Birla Sun Life Mutual Fund",
       "scheme_category": "Equity Scheme - Small Cap Fund",
       "history": [
-        {
-          "date": "2020-12-02",
-          "close": 37.8747
-        },
         {
           "date": "2020-12-03",
           "close": 38.0283

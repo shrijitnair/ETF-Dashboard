@@ -1,7 +1,7 @@
 {
-  "built_at": "2027-01-02T00:34:05.800114Z",
+  "built_at": "2027-01-02T07:03:24.989702Z",
   "snapshot": {
-    "built_at": "2027-01-02T00:34:05.800114Z",
+    "built_at": "2027-01-02T07:03:24.989702Z",
     "tabs": [
       {
         "id": "us-etfs",
@@ -5477,33 +5477,33 @@
                 "asset_type": "index",
                 "exchange": "NSE",
                 "currency": "INR",
-                "last_price": 270.1702593738331,
-                "last_price_inr": 25309.900390625,
-                "daily_usd_pct": 0.8048949151362672,
-                "five_day_usd_pct": -1.8340832821175934,
-                "one_month_usd_pct": -3.9309267002555215,
-                "three_month_usd_pct": 14.719391992761267,
-                "one_year_usd_pct": -7.181805832284072,
-                "three_year_usd_pct": 1.135971888696874,
-                "five_year_usd_pct": 2.990777592965288,
-                "ytd_usd_pct": -7.181805832284072,
-                "since_2024_09_26_usd_pct": -13.820945409113872,
-                "daily_pct": 0.9220990619433378,
-                "five_day_pct": -0.8465862625362419,
-                "one_month_pct": -3.2146565388127435,
-                "three_month_pct": 11.889468444533469,
-                "one_year_pct": -3.1370523506066283,
-                "three_year_pct": 5.195616887166388,
-                "five_year_pct": 7.839512122812886,
-                "ytd_pct": -3.1370523506066283,
-                "since_2024_09_26_pct": -3.4564717553609903,
+                "last_price": 269.8030527742702,
+                "last_price_inr": 25275.5,
+                "daily_usd_pct": -0.13591673651051073,
+                "five_day_usd_pct": -0.9076478359552387,
+                "one_month_usd_pct": -3.8570304759624197,
+                "three_month_usd_pct": 15.428968630589601,
+                "one_year_usd_pct": -7.368054828261183,
+                "three_year_usd_pct": 1.090130876407347,
+                "five_year_usd_pct": 2.666189934291463,
+                "ytd_usd_pct": -0.13591673651051073,
+                "since_2024_09_26_usd_pct": -13.938077167669416,
+                "daily_pct": -0.13591673651052183,
+                "five_day_pct": -0.0193841495754854,
+                "one_month_pct": -2.385756905757297,
+                "three_month_pct": 12.726595504300597,
+                "one_year_pct": -3.3314175492495157,
+                "three_year_pct": 5.147935795300906,
+                "five_year_pct": 7.475798439814296,
+                "ytd_pct": -0.13591673651052183,
+                "since_2024_09_26_pct": -3.587690568263213,
                 "aum": null,
                 "aum_display": "",
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "Yahoo Finance via yfinance",
                 "data_status": "Available",
-                "data_date": "2026-12-31"
+                "data_date": "2027-01-01"
               },
               {
                 "item_id": "indices:NIFTY100",
@@ -6222,7 +6222,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -6260,7 +6260,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -6488,7 +6488,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -6602,7 +6602,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -6678,7 +6678,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -6868,7 +6868,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -7058,7 +7058,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -7552,7 +7552,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -7628,7 +7628,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -8140,7 +8140,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -8634,7 +8634,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -8710,7 +8710,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -8748,7 +8748,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -8918,7 +8918,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9374,7 +9374,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9526,7 +9526,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9564,7 +9564,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -9716,7 +9716,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -10020,7 +10020,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -10058,7 +10058,7 @@
                 "ter": null,
                 "ter_display": "N/A",
                 "data_source": "MFAPI / AMFI NAV",
-                "data_status": "Available",
+                "data_status": "Stale",
                 "data_date": "2026-12-24"
               },
               {
@@ -11884,7 +11884,7 @@
     ]
   },
   "history": {
-    "built_at": "2027-01-02T00:34:05.800114Z",
+    "built_at": "2027-01-02T07:03:24.989702Z",
     "series": {
       "sifs:SIF-9": {
         "item_id": "sifs:SIF-9",
@@ -1005989,6 +1005989,11 @@
             "date": "2026-12-31",
             "close": 270.1703,
             "inr_close": 25309.9004
+          },
+          {
+            "date": "2027-01-01",
+            "close": 269.8031,
+            "inr_close": 25275.5
           }
         ]
       },
@@ -1290679,11 +1290684,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.4138,
-            "inr_close": 30.2446
-          },
-          {
             "date": "2020-12-03",
             "close": 0.415,
             "inr_close": 30.3315
@@ -1298159,11 +1298159,6 @@
         "name": "Axis Flexi Cap Fund - Direct Plan - Growth Option",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.2035,
-            "inr_close": 14.87
-          },
           {
             "date": "2020-12-03",
             "close": 0.2039,
@@ -1305680,11 +1305675,6 @@
         "name": "DSP Flexi Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.6959,
-            "inr_close": 50.865
-          },
           {
             "date": "2020-12-03",
             "close": 0.698,
@@ -1486001,11 +1485991,6 @@
         "currency": "INR",
         "points": [
           {
-            "date": "2020-12-02",
-            "close": 0.1871,
-            "inr_close": 13.676
-          },
-          {
             "date": "2020-12-03",
             "close": 0.1886,
             "inr_close": 13.782
@@ -1493481,11 +1493466,6 @@
         "name": "Kotak Mid Cap Fund - Direct Plan - Growth",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.7164,
-            "inr_close": 52.36
-          },
           {
             "date": "2020-12-03",
             "close": 0.7175,
@@ -1640339,11 +1640319,6 @@
         "name": "Aditya Birla Sun Life Small Cap Fund - Direct Plan - GROWTH",
         "currency": "INR",
         "points": [
-          {
-            "date": "2020-12-02",
-            "close": 0.5182,
-            "inr_close": 37.8747
-          },
           {
             "date": "2020-12-03",
             "close": 0.5203,
@@ -1795557,6 +1795532,10 @@
           {
             "date": "2026-12-31",
             "rate": 93.6813
+          },
+          {
+            "date": "2027-01-02",
+            "rate": 93.55
           }
         ]
       },
@@ -1801800,6 +1801779,10 @@
           {
             "date": "2026-12-31",
             "rate": 99.2
+          },
+          {
+            "date": "2027-01-02",
+            "rate": 98.6017
           }
         ]
       },
@@ -1808043,13 +1808026,17 @@
           {
             "date": "2026-12-31",
             "rate": 118.9793
+          },
+          {
+            "date": "2027-01-02",
+            "rate": 118.5746
           }
         ]
       }
     }
   },
   "meta": {
-    "built_at": "2027-01-02T00:34:05.800114Z",
+    "built_at": "2027-01-02T07:03:24.989702Z",
     "return_basis": "inr_adjusted",
     "return_basis_label": "INR-adjusted",
     "period_basis": "yahoo_style_calendar",
@@ -1808222,6 +1808209,107 @@
         ]
       }
     ],
-    "failures": []
+    "failures": [
+      {
+        "source_ticker": "149094",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "118424",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "143793",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "122639",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "119292",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "150571",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "152584",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "151895",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "154225",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "120381",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "142110",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "150815",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "148733",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "152004",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "150915",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "145137",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "120828",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "119212",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "120591",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      },
+      {
+        "source_ticker": "148618",
+        "stage": "mfapi",
+        "error": "The read operation timed out"
+      }
+    ]
   }
 }
